@@ -1,12 +1,12 @@
 {
   "questions": 1250,
-  "flashcards": 658,
-  "slides": 388,
-  "questionSlides": 388,
+  "flashcards": 663,
+  "slides": 392,
+  "questionSlides": 392,
   "decks": {
     "lt1": {
-      "questions": 187,
-      "flashcards": 91
+      "questions": 190,
+      "flashcards": 93
     },
     "lt2": {
       "questions": 173,
@@ -14,14 +14,14 @@
     },
     "lt3": {
       "questions": 134,
-      "flashcards": 77
+      "flashcards": 79
     },
     "lt4": {
-      "questions": 237,
+      "questions": 234,
       "flashcards": 135
     },
     "lt5": {
-      "questions": 97,
+      "questions": 96,
       "flashcards": 40
     },
     "th1": {
@@ -41,8 +41,8 @@
       "flashcards": 39
     },
     "th5": {
-      "questions": 93,
-      "flashcards": 39
+      "questions": 94,
+      "flashcards": 40
     },
     "th6": {
       "questions": 69,

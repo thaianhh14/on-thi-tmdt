@@ -147,7 +147,7 @@
     "points": [
       "MARKETING"
     ],
-    "core": false
+    "core": true
   },
   "lt1-13": {
     "caption": "Khái niệm “Thương mại điện tử”",
@@ -204,7 +204,7 @@
   "lt1-18": {
     "caption": "Sự khác biệt giữa TMĐT và Thương Mại Truyền Thống",
     "points": [],
-    "core": false
+    "core": true
   },
   "lt1-19": {
     "caption": "Sự khác biệt giữa TMĐT và Thương mại truyền thống",
@@ -1612,7 +1612,7 @@
   "lt3-23": {
     "caption": "Giới thiệu Chuẩn đầu ra CTĐT TMĐT",
     "points": [],
-    "core": false
+    "core": true
   },
   "lt3-24": {
     "caption": "Giới thiệu chuẩn đầu ra CTĐT TMĐT",
@@ -4119,7 +4119,7 @@
   "th5-14": {
     "caption": "Mô hình tạo video đỉnh cao của Google DeepMind",
     "points": [],
-    "core": false
+    "core": true
   },
   "th5-15": {
     "caption": "Video chất lượng điện ảnh",

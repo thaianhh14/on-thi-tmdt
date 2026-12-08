@@ -1,4 +1,8 @@
 {
+  "lt1-12": [
+    "Marketing: giao diện HP giới thiệu máy tính xách tay, danh mục sản phẩm, phụ kiện và các chương trình khuyến mãi.",
+    "Trang minh họa các nhóm khách hàng như hộ gia đình, doanh nghiệp nhỏ và vừa, doanh nghiệp lớn, khu vực chính phủ, y tế và giáo dục."
+  ],
   "lt1-13": [
     "Ảnh chụp giao diện eBay, minh họa việc tìm kiếm sản phẩm, duyệt danh mục và tiếp cận người bán trên sàn."
   ],
@@ -10,6 +14,9 @@
   ],
   "lt1-16": [
     "Sơ đồ hạ tầng và ứng dụng TMĐT. Ứng dụng minh họa gồm chính phủ điện tử, mua sắm điện tử, sàn B2B, thương mại di động, đấu giá và ngân hàng trực tuyến."
+  ],
+  "lt1-18": [
+    "Hình đối chiếu minh họa thương mại truyền thống bằng cửa hàng vật lý và thương mại điện tử bằng thiết bị có giao diện mua hàng."
   ],
   "lt1-30": [
     "Sơ đồ các mô hình B2B, B2C, C2B, C2C, D2C và B2G. Xác định người bán và người mua để phân biệt."
@@ -38,6 +45,13 @@
   "lt3-20": [
     "Sơ đồ nhu cầu tuyển dụng minh họa kỹ năng khai thác ứng dụng công nghệ và quản trị website hoặc sàn giao dịch TMĐT."
   ],
+  "lt3-23": [
+    "Kiến thức lập luận ngành: vận dụng kiến thức đại cương và cơ sở ngành để phân tích, giải quyết vấn đề trong hoạt động thương mại điện tử.",
+    "Kiến thức chuyên ngành gồm thanh toán điện tử, marketing điện tử, quản lý dự án TMĐT và chuỗi cung ứng, phân phối bán hàng, quản trị dữ liệu lớn, trí tuệ nhân tạo và blockchain.",
+    "Hình thành ý tưởng, thiết kế, thực hiện và vận hành: đánh giá nhu cầu ứng dụng, đề xuất cải tiến, phát triển chiến lược, tổ chức thực hiện giải pháp và vận hành hệ thống TMĐT hoặc thanh toán.",
+    "Kỹ năng nghề nghiệp: ứng dụng CNTT vào nghiệp vụ TMĐT, tuân theo nền tảng đạo đức và liêm chính, triển khai kế hoạch kinh doanh, phân tích và đề xuất giải pháp quản trị rủi ro.",
+    "Kỹ năng làm việc nhóm và giao tiếp: tiếng Anh bậc 3 theo Khung năng lực ngoại ngữ 6 bậc dùng cho Việt Nam hoặc tương đương, thuyết trình, đàm phán, phản hồi, xử lý thông tin và làm việc nhóm."
+  ],
   "lt4-29": [
     "Các đặc trưng của giao tiếp trong sơ đồ gồm tính xã hội, tính lịch sử, tính chủ thể, tính nhận thức và tự nhận thức, tính truyền cảm."
   ],
@@ -46,5 +60,8 @@
   ],
   "th3-6": [
     "Biểu đồ so sánh minh họa rủi ro ảo giác theo lĩnh vực, từ viết sáng tạo và lập trình cơ bản đến tư vấn y khoa và pháp lý. Các lĩnh vực đòi hỏi độ chính xác cao cần kiểm chứng chặt."
+  ],
+  "th5-14": [
+    "Veo: mô hình tạo video của Google DeepMind."
   ]
 }
