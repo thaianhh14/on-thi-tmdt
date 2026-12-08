@@ -1,0 +1,4544 @@
+{
+  "lt1-1": {
+    "caption": "NHẬP MÔN NGÀNH THƯƠNG MẠI ĐIỆN TỬ - ECOMMERCE",
+    "points": [
+      "NHẬP MÔN NGÀNH",
+      "THƯƠNG MẠI ĐIỆN TỬ - ECOMMERCE",
+      "ThS. Ngô Anh Thái",
+      "Khoa Thương mại điện tử & Công nghệ số"
+    ],
+    "core": false
+  },
+  "lt1-2": {
+    "caption": "Mục tiêu và chuẩn đầu ra của môn học",
+    "points": [
+      "Mục tiêu: cung cấp kiến thức tổng quan về thương mại điện tử, các công nghệ chủ chốt trong ngành thương mại điện tử và các kỹ năng cần thiết để phát triển nghề nghiệp trong lĩnh vực thương mại điện tử.",
+      "Chuẩn đầu ra:",
+      "Trình bày được các kiến thức tổng quan về thương mại điện tử, cơ hội nghề nghiệp, các kỹ năng nghề nghiệp cần thiết trong lĩnh vực thương mại điện tử.",
+      "Nhận biết các công nghệ chủ chốt sử dụng trong ngành thương mại điện tử."
+    ],
+    "core": true
+  },
+  "lt1-3": {
+    "caption": "Tài liệu",
+    "points": [
+      "Giáo trình:",
+      "[1]. Trần, Văn Hòe, (2015), Giáo trình thương mại điện tử căn bản /, Đại học Kinh tế Quốc dân.",
+      "Tài liệu tham khảo",
+      "[2]. Kenneth, C. L., & Carol Guercio, T. (2022). E-Commerce 2021-2022: Business, Technology, Society.",
+      "[3] George P. Boulden, (2006), Cẩm nang quản lý: Tư duy sáng tạo, Tổng hợp Thành phố Hồ Chí Minh.",
+      "[4] Hoàng Văn Hải, (2022), Giáo trình văn hóa doanh nghiệp và đạo đức kinh doanh , Đại học quốc gia Hà Nội."
+    ],
+    "core": true
+  },
+  "lt1-4": {
+    "caption": "Quy định đối với sinh viên",
+    "points": [
+      "Nhiệm vụ của sinh viên:",
+      "Đọc tài liệu và chuẩn bị cho mỗi buổi học trước khi dự lớp.",
+      "Hoàn thành các bài tập được giao.",
+      "Chuẩn bị nội dung thảo luận của học phần.",
+      "Quy định về thi cử, học vụ:",
+      "Sinh viên phải dự lớp đầy đủ, đảm bảo tối thiểu 80% các buổi học trên lớp.",
+      "Hoàn thành các nhiệm vụ được giao đối với học phần."
+    ],
+    "core": false
+  },
+  "lt1-5": {
+    "caption": "Đánh giá kết quả học tập",
+    "points": [
+      "Đánh giá chuyên cần: 10% (5% cc, 5% phát biểu xây dựng bài và chia sẻ và tương tác với fanpage)",
+      "Đánh giá giữa kỳ: 40% (Bài tập lớn/ Tiểu luận)",
+      "Đánh giá cuối kỳ: 50% (Bài tập lớn)"
+    ],
+    "core": false
+  },
+  "lt1-6": {
+    "caption": "Chương 1: Tổng quan về TMĐT",
+    "points": [
+      "Chương 1: Tổng quan về TMĐT",
+      "Chương 2: Các công nghệ chủ chốt trong ngành TMĐT",
+      "Chương 3: Giới thiệu chương trình đào tạo TMĐT",
+      "Chương 4: Những kỹ năng cần có để học tập và phát triển nghề nghiệp TMĐT",
+      "Chương 5: Đạo đức học đường và đạo đức nghề nghiệp trong TMĐT",
+      "Chương 6: Chủ đề thực hành TMĐT",
+      "Chương 7: Đi thăm quan doanh nghiệp"
+    ],
+    "core": true
+  },
+  "lt1-7": {
+    "caption": "Chương 1: Tổng quan về TMĐT",
+    "points": [
+      "1.1 Khái niệm “Thương mại điện tử”",
+      "1.2 Sự khác biệt giữa TMĐT và Thương mại truyền thống",
+      "1.3 Các mô hình TMĐT",
+      "1.4 Xu hướng phát triển ngành TMĐT",
+      "1.5 Lợi ích và tác động của TMĐT",
+      "1.6 Các điều kiện phát triển TMĐT",
+      "1.7 Cơ hội nghề nghiệp của cử nhân ngành TMĐT"
+    ],
+    "core": true
+  },
+  "lt1-8": {
+    "caption": "Quá trình phát triển của TMĐT",
+    "points": [
+      "Giai đoạn khởi đầu (1990-2000)",
+      "1991: Ra mắt World Wide Web - Đặt nền tảng cho các trang web và giao dịch trực tuyến.",
+      "1994: Lần đầu tiên sử dụng SSL - Cải thiện bảo mật cho các giao dịch trực tuyến.",
+      "1995: Amazon và eBay ra đời - Đầu tiên mở rộng thị trường thương mại điện tử với các mô hình bán lẻ và đấu giá.",
+      "Giai đoạn tăng trưởng (2000-2010)",
+      "2000: Bùng nổ các nền tảng Thương Mại Điện Tử - Các công ty như Alibaba và Etsy bắt đầu hoạt động.",
+      "2001: Ra mắt PayPal - Thúc đẩy thanh toán trực tuyến thuận tiện và an toàn.",
+      "2005: Phát triển mô hình B2C (Business to Consumer) - Các cửa hàng trực tuyến trở nên phổ biến.",
+      "2007: Ra mắt iPhone - Khởi đầu xu hướng mua sắm qua di động (m-commerce).",
+      "Giai đoạn cải tiến(2010-2010)",
+      "2010: Sự phát triển của nền tảng mạng xã hội - Facebook, Instagram trở thành công cụ quảng cáo quan trọng.",
+      "2014: Thương mại điện tử xuyên biên giới - Các công ty mở rộng thị trường toàn cầu.",
+      "2017: Sự gia tăng của trí tuệ nhân tạo (AI) - Cải thiện trải nghiệm khách hàng qua chatbot và gợi ý sản phẩm cá nhân hóa.",
+      "2019: COVID-19 thúc đẩy thương mại điện tử - Xu hướng mua sắm trực tuyến gia tăng mạnh mẽ trong thời kỳ đại dịch.",
+      "Giai đoạn hiện tại và tương lai(2020- nay)",
+      "2020: Tăng cường thanh toán kỹ thuật số - Sự phát triển của ví điện tử và thanh toán không tiếp xúc.",
+      "2022: Tăng trưởng thương mại điện tử bền vững - Các công ty chú trọng đến trách nhiệm xã hội và môi trường.",
+      "2024: Ứng dụng công nghệ mới - Blockchain, thực tế ảo (VR) và thực tế tăng cường (AR) đang trở thành xu hướng.",
+      "1.1 Khái niệm “Thương mại điện tử”"
+    ],
+    "core": true
+  },
+  "lt1-9": {
+    "caption": "Khái niệm “Thương mại điện tử”",
+    "points": [
+      "Thương mại điện tử theo nghĩa hẹp:",
+      "TMĐT là việc mua bán hàng hoá và dịch vụ thông qua các phương tiện điện tử và các mạng viễn thông, đặc biệt là qua máy tính và mạng Internet.",
+      "Thương mại điện tử theo nghĩa rộng:",
+      "OECD: Thương mại điện tử gồm các giao dịch thương mại liên quan đến các tổ chức và cá nhân dựa trên việc xử lý và truyền đi các dữ kiện đã được số hóa thông qua các mạng mở (như Internet) hoặc các mạng đóng có cổng thông với mạng mở.",
+      "WTO: Thương mại điện tử bao gồm việc sản xuất, quảng cáo, bán hàng và phân phối sản phẩm được mua bán và thanh toán trên mạng Internet, nhưng được giao nhận có thể hữu hình hoặc giao nhận qua internet dưới dạng số hoá."
+    ],
+    "core": true
+  },
+  "lt1-10": {
+    "caption": "Khái niệm “Thương mại điện tử”",
+    "points": [
+      "Thương mại điện tử là việc trao đổi thông tin thương mại thông qua các phương tiện điện tử, không cần phải in ra giấy bất cứ công đoạn nào của toàn bộ quá trình giao dịch.",
+      "UNCITRAL Model Law on Electronic Commerce, 1996"
+    ],
+    "core": true
+  },
+  "lt1-11": {
+    "caption": "Khái niệm “Thương mại điện tử”",
+    "points": [
+      "Hoạt động thương mại điện tử là việc tiến hành một phần hoặc toàn bộ quy trình của hoạt động thương mại bằng phương tiện điện tử có kết nối với mạng Internet, mạng viễn thông di động hoặc các mạng mở khác",
+      "Trên góc độ doanh nghiệp: MSDP",
+      "Trên góc độ cơ quan quản lý nhà nước: IMBSA",
+      "UNCTAD (United Nation Conference for Trade And Development):",
+      "Infrastructure",
+      "Message",
+      "Basic rules",
+      "Specific rules",
+      "Application",
+      "Marketing",
+      "Sales",
+      "Distribution",
+      "Payment"
+    ],
+    "core": true
+  },
+  "lt1-12": {
+    "caption": "Khái niệm “Thương mại điện tử”",
+    "points": [
+      "MARKETING"
+    ],
+    "core": false
+  },
+  "lt1-13": {
+    "caption": "Khái niệm “Thương mại điện tử”",
+    "points": [
+      "MARKETING",
+      "SALES"
+    ],
+    "core": true
+  },
+  "lt1-14": {
+    "caption": "Khái niệm “Thương mại điện tử”",
+    "points": [
+      "MARKETING",
+      "SALES",
+      "DISTRIBUTION"
+    ],
+    "core": true
+  },
+  "lt1-15": {
+    "caption": "Khái niệm “Thương mại điện tử”",
+    "points": [
+      "MARKETING",
+      "SALES",
+      "DISTRIBUTION",
+      "PAYMENT"
+    ],
+    "core": true
+  },
+  "lt1-16": {
+    "caption": "Khái niệm “Thương mại điện tử”",
+    "points": [
+      "I – Hạ tầng cơ sở",
+      "M –Thông điệp dữ liệu",
+      "B – Luật điều chỉnh",
+      "S – Quy định trong từng lĩnh vực",
+      "A – Các ứng dụng"
+    ],
+    "core": true
+  },
+  "lt1-17": {
+    "caption": "Chương 1: Tổng quan về TMĐT",
+    "points": [
+      "1.1 Khái niệm “Thương mại điện tử”",
+      "1.2 Sự khác biệt giữa TMĐT và Thương mại truyền thống",
+      "1.3 Các mô hình TMĐT",
+      "1.4 Quá trình phát triển của TMĐT",
+      "1.5 Xu hướng phát triển ngành TMĐT",
+      "1.6 Lợi ích và tác động của TMĐT",
+      "1.7 Các điều kiện phát triển TMĐT",
+      "1.8 Cơ hội nghề nghiệp của cử nhân ngành TMĐT"
+    ],
+    "core": true
+  },
+  "lt1-18": {
+    "caption": "Sự khác biệt giữa TMĐT và Thương Mại Truyền Thống",
+    "points": [],
+    "core": false
+  },
+  "lt1-19": {
+    "caption": "Sự khác biệt giữa TMĐT và Thương mại truyền thống",
+    "points": [
+      "Khác biệt về công nghệ:",
+      "Thương Mại Điện Tử:",
+      "Website: Trang web bán hàng trực tuyến.",
+      "Ứng dụng di động: Ứng dụng mua sắm trên smartphone.",
+      "Hệ thống thanh toán trực tuyến: Các dịch vụ như PayPal, Stripe, Momo.",
+      "Bảo mật dữ liệu: Sử dụng SSL, mã hóa dữ liệu để bảo vệ thông tin khách hàng.",
+      "SEO/SEM: Tối ưu hóa công cụ tìm kiếm và quảng cáo trên các công cụ tìm kiếm.",
+      "Thương Mại Truyền Thống:",
+      "Cửa hàng vật lý: Địa điểm bán hàng thực tế.",
+      "Hệ thống quản lý kho: Quản lý hàng tồn kho và lưu trữ.",
+      "POS (Point of Sale): Hệ thống thanh toán tại điểm bán hàng.",
+      "Marketing truyền thống: Quảng cáo in ấn, truyền hình, radio."
+    ],
+    "core": true
+  },
+  "lt1-20": {
+    "caption": "Sự khác biệt giữa TMĐT và Thương mại truyền thống",
+    "points": [
+      "Khác biệt về tiến trình mua bán:"
+    ],
+    "core": true
+  },
+  "lt1-21": {
+    "caption": "Sự khác biệt giữa TMĐT và Thương mại truyền thống",
+    "points": [
+      "Khác biệt về tiến trình mua bán:"
+    ],
+    "core": true
+  },
+  "lt1-22": {
+    "caption": "Sự khác biệt giữa TMĐT và Thương mại truyền thống",
+    "points": [
+      "Khác biệt về tiến trình mua bán:"
+    ],
+    "core": true
+  },
+  "lt1-23": {
+    "caption": "Sự khác biệt giữa TMĐT và Thương mại truyền thống",
+    "points": [
+      "Khác biệt về thị trường:",
+      "Phạm vi & tiếp cận",
+      "Thương Mại Điện Tử: Toàn cầu, tiếp cận không giới hạn địa lý.",
+      "Thương Mại Truyền Thống: Phạm vi địa phương hoặc khu vực, giới hạn bởi vị trí địa lý."
+    ],
+    "core": true
+  },
+  "lt1-24": {
+    "caption": "Sự khác biệt giữa TMĐT và Thương mại truyền thống",
+    "points": [
+      "Chi phí và Cơ sở hạ tầng",
+      "Thương Mại Điện Tử: Chi phí khởi nghiệp thấp hơn, không cần cửa hàng vật lý.",
+      "Thương Mại Truyền Thống: Chi phí cao hơn do yêu cầu cửa hàng vật lý, chi phí bảo trì và thuê mặt bằng."
+    ],
+    "core": true
+  },
+  "lt1-25": {
+    "caption": "Sự khác biệt giữa TMĐT và Thương mại truyền thống",
+    "points": [
+      "Trải nghiệm Khách Hàng",
+      "Thương Mại Điện Tử: Tiện lợi, mua sắm 24/7, giao hàng tận nơi.",
+      "Thương Mại Truyền Thống: Trải nghiệm thực tế, tương tác trực tiếp với sản phẩm và nhân viên."
+    ],
+    "core": true
+  },
+  "lt1-26": {
+    "caption": "Sự khác biệt giữa TMĐT và Thương mại truyền thống",
+    "points": [
+      "Marketing và Quảng Cáo",
+      "Thương Mại Điện Tử: Quảng cáo trực tuyến, SEO, mạng xã hội.",
+      "Thương Mại Truyền Thống: Quảng cáo truyền thống, bảng hiệu, báo chí, truyền hình."
+    ],
+    "core": true
+  },
+  "lt1-27": {
+    "caption": "Sự khác biệt giữa TMĐT và Thương mại truyền thống",
+    "points": [
+      "Thanh Toán",
+      "Thương Mại Điện Tử: Thanh toán trực tuyến, ví điện tử, chuyển khoản.",
+      "Thương Mại Truyền Thống: Thanh toán tiền mặt, thẻ tín dụng, thẻ ghi nợ."
+    ],
+    "core": true
+  },
+  "lt1-28": {
+    "caption": "Sự khác biệt giữa TMĐT và Thương mại truyền thống",
+    "points": [
+      "Hậu Mãi và Chăm Sóc Khách Hàng",
+      "Thương Mại Điện Tử: Hỗ trợ qua email, chat, điện thoại.",
+      "Thương Mại Truyền Thống: Hỗ trợ trực tiếp tại cửa hàng.",
+      "Hình ảnh: Hình ảnh nhân viên hỗ trợ khách hàng online và offline."
+    ],
+    "core": true
+  },
+  "lt1-29": {
+    "caption": "Chương 1: Tổng quan về TMĐT",
+    "points": [
+      "1.1 Khái niệm “Thương mại điện tử”",
+      "1.2 Sự khác biệt giữa TMĐT và Thương mại truyền thống",
+      "1.3 Các mô hình TMĐT",
+      "1.4 Xu hướng phát triển ngành TMĐT",
+      "1.5 Lợi ích và tác động của TMĐT",
+      "1.6 Các điều kiện phát triển TMĐT",
+      "1.7 Cơ hội nghề nghiệp của cử nhân ngành TMĐT"
+    ],
+    "core": true
+  },
+  "lt1-30": {
+    "caption": "Các mô hình Thương Mại Điện Tử",
+    "points": [],
+    "core": true
+  },
+  "lt1-31": {
+    "caption": "Các mô hình Thương Mại Điện Tử",
+    "points": [
+      "B2B (Business to Business)",
+      "Định nghĩa: Doanh nghiệp bán sản phẩm hoặc dịch vụ cho các doanh nghiệp khác.",
+      "Ví dụ: Alibaba, Quill.com.",
+      "Ưu điểm: Giá trị đơn hàng lớn, mối quan hệ khách hàng lâu dài.",
+      "Nhược điểm: Quy trình mua bán phức tạp, yêu cầu sự tin cậy cao."
+    ],
+    "core": true
+  },
+  "lt1-32": {
+    "caption": "Các mô hình Thương Mại Điện Tử",
+    "points": [
+      "B2C (Business to Consumer)",
+      "Định nghĩa: Doanh nghiệp bán sản phẩm hoặc dịch vụ trực tiếp cho người tiêu dùng.",
+      "Ví dụ: Amazon, Tiki, Shopee.",
+      "Ưu điểm: Tiếp cận thị trường rộng lớn, dễ dàng tiếp thị sản phẩm.\\",
+      "Nhược điểm: Cạnh tranh cao, chi phí vận hành và quảng cáo lớn."
+    ],
+    "core": true
+  },
+  "lt1-33": {
+    "caption": "Các mô hình Thương Mại Điện Tử",
+    "points": [
+      "C2C (Consumer to Consumer)",
+      "Định nghĩa: Giao dịch giữa các cá nhân với nhau thông qua một nền tảng trực tuyến.",
+      "Ví dụ: eBay, Chợ Tốt.",
+      "Ưu điểm: Tiếp cận nhiều người bán và người mua, chi phí khởi nghiệp thấp.",
+      "Nhược điểm: Khó kiểm soát chất lượng sản phẩm, dễ xảy ra lừa đảo."
+    ],
+    "core": true
+  },
+  "lt1-34": {
+    "caption": "Các mô hình Thương Mại Điện Tử",
+    "points": [
+      "B2G (Business to Government):",
+      "Định nghĩa: Doanh nghiệp cung cấp sản phẩm hoặc dịch vụ cho chính phủ.",
+      "Ví dụ: Các nhà thầu cung cấp phần mềm, thiết bị cho chính phủ.",
+      "Ưu điểm: Hợp đồng giá trị lớn, ổn định.",
+      "Nhược điểm: Quy trình đấu thầu phức tạp, yêu cầu tuân thủ nghiêm ngặt."
+    ],
+    "core": true
+  },
+  "lt1-35": {
+    "caption": "Các mô hình Thương Mại Điện Tử",
+    "points": [
+      "C2B (Consumer to Business)",
+      "Định nghĩa: Cá nhân cung cấp sản phẩm hoặc dịch vụ cho doanh nghiệp.",
+      "Ví dụ: Các trang web freelancer như Upwork, Freelancer.",
+      "Ưu điểm: Linh hoạt, không cần vốn lớn.",
+      "Nhược điểm: Cạnh tranh cao, thu nhập không ổn định."
+    ],
+    "core": true
+  },
+  "lt1-36": {
+    "caption": "Các mô hình Thương Mại Điện Tử",
+    "points": [
+      "C2G (Consumer to Government)",
+      "Định nghĩa: cá nhân hoặc người tiêu dùng tương tác trực tiếp với chính phủ.",
+      "Ví dụ: Các dịch vụ hành chính công trực tuyến, trang web của các cơ quan nhà nước để thực hiện các thủ tục hành chính, nộp thuế, hoặc nhận các dịch vụ công thông qua các nền tảng trực tuyến do chính phủ cung cấp",
+      "Ưu điểm: Tiện lợi, minh bạch.",
+      "Nhược điểm: Yêu cầu hạ tầng công nghệ cao, bảo mật thông tin."
+    ],
+    "core": true
+  },
+  "lt1-37": {
+    "caption": "Chương 1: Tổng quan về TMĐT",
+    "points": [
+      "1.1 Khái niệm “Thương mại điện tử”",
+      "1.2 Sự khác biệt giữa TMĐT và Thương mại truyền thống",
+      "1.3 Các mô hình TMĐT",
+      "1.4 Xu hướng phát triển ngành TMĐT",
+      "1.5 Lợi ích và tác động của TMĐT",
+      "1.6 Các điều kiện phát triển TMĐT",
+      "1.7 Cơ hội nghề nghiệp của cử nhân ngành TMĐT"
+    ],
+    "core": true
+  },
+  "lt1-38": {
+    "caption": "Xu hướng phát triển ngành TMĐT",
+    "points": [],
+    "core": false
+  },
+  "lt1-39": {
+    "caption": "Xu hướng phát triển ngành TMĐT",
+    "points": [
+      "Mua sắm trên di động (Mobile Commerce)",
+      "Tăng trưởng mạnh mẽ trong việc sử dụng thiết bị di động để mua sắm.",
+      "Phát triển ứng dụng di động, tối ưu hóa trải nghiệm người dùng trên điện thoại.",
+      "Dự kiến doanh thu từ thương mại di động sẽ chiếm một tỷ lệ lớn trong tổng doanh thu thương mại điện tử."
+    ],
+    "core": true
+  },
+  "lt1-40": {
+    "caption": "Xu hướng phát triển ngành TMĐT",
+    "points": [
+      "Thương mại xã hội (Social Commerce)",
+      "Mua sắm trực tiếp qua các mạng xã hội như Facebook, Instagram, TikTok.",
+      "Phát triển các tính năng mua sắm trên mạng xã hội, hợp tác với influencers.",
+      "Tiếp cận đối tượng khách hàng rộng lớn, tận dụng sức ảnh hưởng của mạng xã hội."
+    ],
+    "core": true
+  },
+  "lt1-41": {
+    "caption": "Xu hướng phát triển ngành TMĐT",
+    "points": [
+      "Thương mại đa kênh (Omnichannel Commerce)",
+      "Tích hợp các kênh bán hàng trực tuyến và ngoại tuyến để cung cấp trải nghiệm liền mạch cho khách hàng.",
+      "Đồng bộ hóa dữ liệu khách hàng, phát triển chiến lược tiếp thị đa kênh.",
+      "Cải thiện trải nghiệm khách hàng, tăng cường khả năng tiếp cận và giữ chân khách hàng."
+    ],
+    "core": true
+  },
+  "lt1-42": {
+    "caption": "Xu hướng phát triển ngành TMĐT",
+    "points": [
+      "Giao hàng nhanh và linh hoạt",
+      "Tăng cường dịch vụ giao hàng nhanh chóng và linh hoạt.",
+      "Sử dụng công nghệ tự động hóa trong quản lý kho và giao hàng, phát triển dịch vụ giao hàng trong ngày.",
+      "Nâng cao sự hài lòng của khách hàng, tăng cường lòng trung thành."
+    ],
+    "core": true
+  },
+  "lt1-43": {
+    "caption": "Xu hướng phát triển ngành TMĐT",
+    "points": [
+      "Thanh toán kỹ thuật số",
+      "Sử dụng các phương thức thanh toán kỹ thuật số như ví điện tử, thanh toán qua điện thoại di động.",
+      "Hợp tác với các công ty fintech, phát triển các giải pháp thanh toán tiện lợi và an toàn.",
+      "Tăng cường tính tiện lợi, bảo mật cho khách hàng, giảm thiểu giao dịch tiền mặt."
+    ],
+    "core": true
+  },
+  "lt1-44": {
+    "caption": "Xu hướng phát triển ngành TMĐT",
+    "points": [
+      "Thực tế ảo và thực tế tăng cường (VR & AR)",
+      "Sử dụng công nghệ VR và AR để nâng cao trải nghiệm mua sắm.",
+      "Phát triển ứng dụng thử đồ ảo, xem sản phẩm trong môi trường thực tế.",
+      "Cải thiện trải nghiệm mua sắm, tăng cường sự tương tác và thuyết phục khách hàng."
+    ],
+    "core": true
+  },
+  "lt1-45": {
+    "caption": "Xu hướng phát triển ngành TMĐT",
+    "points": [
+      "Bền vững và đạo đức (Sustainability & Ethics)",
+      "Xu hướng tăng cường sự quan tâm đến tính bền vững và đạo đức trong thương mại điện tử.",
+      "Sử dụng bao bì thân thiện với môi trường, cung cấp thông tin minh bạch về nguồn gốc sản phẩm.",
+      "Đáp ứng nhu cầu của người tiêu dùng hiện đại, xây dựng hình ảnh thương hiệu tích cực."
+    ],
+    "core": true
+  },
+  "lt1-46": {
+    "caption": "Xu hướng phát triển ngành TMĐT",
+    "points": [
+      "Tự động hóa và Robot",
+      "Sử dụng tự động hóa và robot trong quản lý kho, giao hàng, và dịch vụ khách hàng.",
+      "Triển khai robot giao hàng, hệ thống tự động trong kho hàng.",
+      "Tăng hiệu suất, giảm chi phí vận hành, nâng cao độ chính xác và tốc độ giao hàng."
+    ],
+    "core": true
+  },
+  "lt1-47": {
+    "caption": "Chương 1: Tổng quan về TMĐT",
+    "points": [
+      "1.1 Khái niệm “Thương mại điện tử”",
+      "1.2 Sự khác biệt giữa TMĐT và Thương mại truyền thống",
+      "1.3 Các mô hình TMĐT",
+      "1.4 Xu hướng phát triển ngành TMĐT",
+      "1.5 Lợi ích và tác động của TMĐT",
+      "1.6 Các điều kiện phát triển TMĐT",
+      "1.7 Cơ hội nghề nghiệp của cử nhân ngành TMĐT"
+    ],
+    "core": true
+  },
+  "lt1-48": {
+    "caption": "Lợi ích và tác động của TMĐT",
+    "points": [
+      "Lợi ích cho người tiêu dùng:",
+      "Tiện lợi: Mua sắm trực tuyến mọi lúc, mọi nơi.",
+      "Lựa chọn phong phú: Tiếp cận với đa dạng sản phẩm và dịch vụ từ khắp nơi trên thế giới.",
+      "Giá cả cạnh tranh: So sánh giá dễ dàng, thường có các chương trình giảm giá, khuyến mãi.",
+      "Lợi ích cho doanh nghiệp:",
+      "Mở rộng thị trường: Tiếp cận khách hàng toàn cầu, không giới hạn bởi địa lý.",
+      "Giảm chi phí: Giảm chi phí mặt bằng, nhân viên bán hàng.",
+      "Cá nhân hóa trải nghiệm khách hàng: Sử dụng dữ liệu để tạo ra các chiến dịch tiếp thị và trải nghiệm mua sắm cá nhân hóa.",
+      "Lợi ích cho nền kinh tế:",
+      "Tăng trưởng kinh tế: Thúc đẩy doanh thu, tạo việc làm trong ngành công nghệ và logistics.",
+      "Khuyến khích đổi mới: Cải tiến công nghệ, thúc đẩy phát triển các giải pháp mới.",
+      "Tiết kiệm tài nguyên: Giảm thiểu sự lãng phí tài nguyên nhờ tối ưu hóa quy trình sản xuất và phân phối."
+    ],
+    "core": true
+  },
+  "lt1-49": {
+    "caption": "Lợi ích và tác động của TMĐT",
+    "points": [
+      "Tác động tiêu cực đến người tiêu dùng:",
+      "Rủi ro bảo mật: Nguy cơ lừa đảo, đánh cắp thông tin cá nhân.",
+      "Phụ thuộc vào công ghệ: Cần có kết nối Internet và thiết bị điện tử.",
+      "Khó kiểm soát chất lượng: Sản phẩm nhận được không đúng như mô tả hoặc kỳ vọng.",
+      "Tác động tiêu cực đến doanh nghiệp",
+      "Cạnh tranh khốc liệt: Thị trường trực tuyến có sự cạnh tranh cao.",
+      "Chi phí đầu tư ban đầu: Đầu tư vào hạ tầng công nghệ, quảng cáo trực tuyến có thể cao.",
+      "Vấn đề pháp lý: Tuân thủ các quy định về bảo mật dữ liệu, thuế, và bản quyền có thể phức tạp.",
+      "Tác Động Đến Xã Hội",
+      "Thay đổi hành vi tiêu dùng: Sự thay đổi trong thói quen mua sắm và tiêu dùng của người dân.",
+      "Mất việc làm truyền thống: Nguy cơ mất việc làm trong các ngành bán lẻ truyền thống.",
+      "Tác động môi trường: Tăng cường sử dụng bao bì và giao hàng có thể tác động tiêu cực đến môi trường."
+    ],
+    "core": true
+  },
+  "lt1-50": {
+    "caption": "Chương 1: Tổng quan về TMĐT",
+    "points": [
+      "1.1 Khái niệm “Thương mại điện tử”",
+      "1.2 Sự khác biệt giữa TMĐT và Thương mại truyền thống",
+      "1.3 Các mô hình TMĐT",
+      "1.4 Xu hướng phát triển ngành TMĐT",
+      "1.5 Lợi ích và tác động của TMĐT",
+      "1.6 Các điều kiện phát triển TMĐT",
+      "1.7 Cơ hội nghề nghiệp của cử nhân ngành TMĐT"
+    ],
+    "core": true
+  },
+  "lt1-51": {
+    "caption": "Các điều kiện phát triển TMĐT",
+    "points": [
+      "1) Cơ sở hạ tầng công nghệ:",
+      "Mạng Internet phổ biến: Kết nối internet ổn định và rộng khắp.",
+      "Hạ tầng kỹ thuật số: Máy chủ mạnh mẽ, hệ thống lưu trữ đám mây.",
+      "Thiết bị di động và máy tính: Sự phổ biến của các thiết bị thông minh.",
+      "2) Pháp lý và quy định",
+      "Luật thương mại điện tử: Các quy định pháp lý rõ ràng và minh bạch về giao dịch trực tuyến.",
+      "Bảo vệ người tiêu dùng: Quy định bảo vệ quyền lợi người tiêu dùng, bảo mật thông tin cá nhân.",
+      "Quản lý thuế: Hệ thống quản lý thuế phù hợp với thương mại điện tử.",
+      "3) Phương thức thanh toán",
+      "Thanh toán điện tử: Hệ thống thanh toán trực tuyến an toàn và tiện lợi.",
+      "Ví điện tử và thẻ ngân hàng: Sự phổ biến và tin tưởng vào các phương thức thanh toán không dùng tiền mặt.",
+      "Công nghệ Blockchain: Ứng dụng công nghệ blockchain trong giao dịch để tăng cường bảo mật."
+    ],
+    "core": true
+  },
+  "lt1-52": {
+    "caption": "Các điều kiện phát triển TMĐT",
+    "points": [
+      "4) Giao hàng và Logistics",
+      "Hệ thống logistics hiệu quả: Dịch vụ giao hàng nhanh chóng và chính xác.",
+      "Mạng lưới kho hàng: Hệ thống kho bãi được tối ưu hóa cho việc lưu trữ và vận chuyển hàng hóa.",
+      "Công nghệ tự động hóa: Sử dụng robot và tự động hóa trong quy trình quản lý kho và giao hàng.",
+      "5) Nhân lực và đào tạo",
+      "Kỹ năng công nghệ: Đào tạo nguồn nhân lực có kỹ năng về công nghệ thông tin và thương mại điện tử.",
+      "Kỹ măng quản lý: Nâng cao kỹ năng quản lý, marketing và phân tích dữ liệu.",
+      "Chương trình học tập và đào tạo: Phát triển các chương trình giáo dục và đào tạo chuyên sâu về thương mại điện tử.",
+      "6) An ninh mạng và bảo mật",
+      "Bảo vệ dữ liệu: Hệ thống bảo vệ dữ liệu và thông tin cá nhân của khách hàng.",
+      "Chống gian lận: Các biện pháp chống gian lận trong giao dịch trực tuyến.",
+      "Đảm bảo an toàn: Sử dụng các công nghệ bảo mật tiên tiến để bảo vệ hệ thống khỏi các cuộc tấn công mạng."
+    ],
+    "core": true
+  },
+  "lt1-53": {
+    "caption": "Các điều kiện phát triển TMĐT",
+    "points": [
+      "7) Hỗ trợ chính phủ",
+      "Chính sách ưu đãi: Chính phủ đưa ra các chính sách ưu đãi thuế, tài chính cho doanh nghiệp thương mại điện tử.",
+      "Hỗ trợ pháp lý: Cung cấp hỗ trợ pháp lý và tư vấn cho các doanh nghiệp mới thành lập.",
+      "Khuyến khích đổi mới: Tạo điều kiện và khuyến khích các doanh nghiệp đổi mới sáng tạo trong lĩnh vực thương mại điện tử.",
+      "8) Văn hóa và thói quen người tiêu dùng",
+      "Chấp nhận thương mại điện tử: Người tiêu dùng tin tưởng và chấp nhận mua sắm trực tuyến.",
+      "Thói quen mua sắm: Thay đổi thói quen mua sắm từ cửa hàng truyền thống sang trực tuyến.",
+      "Giáo dục người tiêu dùng: Tăng cường giáo dục và thông tin cho người tiêu dùng về lợi ích và cách thức mua sắm trực tuyến."
+    ],
+    "core": true
+  },
+  "lt1-54": {
+    "caption": "Chương 1: Tổng quan về TMĐT",
+    "points": [
+      "1.1 Khái niệm “Thương mại điện tử”",
+      "1.2 Sự khác biệt giữa TMĐT và Thương mại truyền thống",
+      "1.3 Các mô hình TMĐT",
+      "1.4 Xu hướng phát triển ngành TMĐT",
+      "1.5 Lợi ích và tác động của TMĐT",
+      "1.6 Các điều kiện phát triển TMĐT",
+      "1.7 Cơ hội nghề nghiệp của cử nhân ngành TMĐT"
+    ],
+    "core": true
+  },
+  "lt1-55": {
+    "caption": "Cơ hội nghề nghiệp của cử nhân TMĐT",
+    "points": [
+      "Chuyên viên tại các doanh nghiệp cung cấp giải pháp thương mại điện tử.",
+      "Chuyên viên hoặc quản lý phụ trách tư vấn, triển khai các giải pháp kinh doanh điện tử;",
+      "Chuyên viên tư vấn, triển khai giải pháp phát triển hệ thống thông tin kinh doanh, quản trị cơ sở dữ liệu kinh doanh. Chuyên viên quản trị, xây dựng hệ thống giao dịch thương mại kinh doanh trực tuyến",
+      "Nhà quản trị hoạt động Marketing điện tử (E-Marketing) tại các đơn vị kinh doanh.",
+      "Chuyên viên hoặc quản lý tại các cơ quan nhà nước chuyên quản lý hoạt động thương mại điện tử.Nghiên cứu, giảng dạy ngành Thương mại điện tử tại các cơ sở nghiên cứu, trường đại học, cao đẳng và trung cấp chuyên nghiệp."
+    ],
+    "core": true
+  },
+  "lt1-56": {
+    "caption": "Mô hình kinh doanh",
+    "points": [
+      "Bài tập lý thuyết: Bạn nghĩ gì về tương lai của thương mại điện tử? Viết một đoạn văn ngắn dự đoán về sự phát triển của thương mại điện tử trong 5 năm tới.",
+      "Bài tập thực hành: Chọn một doanh nghiệp hoặc một nền tảng thương mại điện tử mà bạn biết. Phân tích các yếu tố sau:",
+      "Mô hình kinh doanh",
+      "Các công nghệ được sử dụng",
+      "Lợi ích và thách thức mà doanh nghiệp/nền tảng này đang gặp phải",
+      "Các biện pháp bảo mật mà họ đang áp dụng",
+      "Dự đoán về xu hướng phát triển trong tương lai của doanh nghiệp/nền tảng này."
+    ],
+    "core": true
+  },
+  "lt1-57": {
+    "caption": "Tổng quan về thương mại điện tử",
+    "points": [],
+    "core": false
+  },
+  "lt1-58": {
+    "caption": "Tổng quan về thương mại điện tử",
+    "points": [],
+    "core": false
+  },
+  "lt2-1": {
+    "caption": "NHẬP MÔN NGÀNH THƯƠNG MẠI ĐIỆN TỬ - ECOMMERCE",
+    "points": [
+      "NHẬP MÔN NGÀNH",
+      "THƯƠNG MẠI ĐIỆN TỬ - ECOMMERCE",
+      "TS. Nguyễn Thị Hạnh",
+      "Khoa Công nghệ số liên ngành, ĐH Phenikaa"
+    ],
+    "core": false
+  },
+  "lt2-2": {
+    "caption": "Chương1: Tổng quan về TMĐT",
+    "points": [
+      "Chương1: Tổng quan về TMĐT",
+      "Chương 2: Các công nghệ chủ chốt trong ngành TMĐT",
+      "Chương 3: Giới thiệu chương trình đào tạo TMĐT",
+      "Chương 4: Những kỹ năng cần có để học tập và phát triển nghề nghiệp TMĐT",
+      "Chương 5: Đạo đức học đường và đạo đức nghề nghiệp trong TMĐT",
+      "Chương 6: Chủ đề thực hành TMĐT",
+      "Chương 7: Đi thăm quan doanh nghiệp"
+    ],
+    "core": true
+  },
+  "lt2-3": {
+    "caption": "Chương 2: Các công nghệ trong TMĐT",
+    "points": [
+      "2.1 Mạng kết nối vạn vật",
+      "2.2 Dữ liệu lớn",
+      "2.3 Công nghệ chuỗi khối",
+      "2.4 Trí tuệ nhân tạo",
+      "2.5 Thực tế ảo"
+    ],
+    "core": true
+  },
+  "lt2-4": {
+    "caption": "Mạng kết nối vạn vật (Internet of Things)",
+    "points": [
+      "IoT mô tả mạng lưới các đối tượng vật lý - “vạn vật” - được trang bị các cảm biến, phần mềm và các công nghệ khác nhằm mục đích kết nối và trao đổi dữ liệu với các thiết bị và hệ thống khác qua internet.",
+      "IoT có thể phân tích, hành động và điều kiện cho quá trình ra quyết định dựa trên dữ liệu thu được của hệ thống."
+    ],
+    "core": true
+  },
+  "lt2-5": {
+    "caption": "Mạng kết nối vạn vật (Internet of Things)",
+    "points": [
+      "IoT hoạt động như thế nào?"
+    ],
+    "core": true
+  },
+  "lt2-6": {
+    "caption": "Mạng kết nối vạn vật (Internet of Things)",
+    "points": [
+      "Lịch sử hình thành IoT"
+    ],
+    "core": true
+  },
+  "lt2-7": {
+    "caption": "Mạng kết nối vạn vật (Internet of Things)",
+    "points": [
+      "Tác động của IoT đến kinh tế thế giới:"
+    ],
+    "core": true
+  },
+  "lt2-8": {
+    "caption": "Mạng kết nối vạn vật (Internet of Things)",
+    "points": [
+      "Các giai đoạn của kiến trúc IoT:",
+      "Phần cứng",
+      "Truyền thông kết nối",
+      "Phần mềm",
+      "Ứng dụng"
+    ],
+    "core": true
+  },
+  "lt2-9": {
+    "caption": "Mạng kết nối vạn vật (Internet of Things)",
+    "points": [
+      "Các tầng trong kiến trúc IoT",
+      "Application: Lớp ứng dụng chịu trách nhiệm cung cấp các dịch vụ, ứng dụng cụ thể cho người dùng tương tác. Ví dụ khi triển khai nhà thông minh, trong đó người dùng nhấn vào một nút trong ứng dụng để bật máy pha cà phê.",
+      "Network: dữ liệu được thu thập cần được truyền và xử lý. Lớp mạng kết nối các thiết bị ở trên với các đối tượng thông minh, máy chủ và thiết bị mạng khác.",
+      "Perception: Chính là lớp vật lý của kiến ​​trúc, nơi tồn tại các cảm biến và các thiết bị được kết nối thu thập nhiều lượng dữ liệu khác nhau theo nhu cầu của dự án. Tầng này bao gồm các thiết bị biên (edge), cảm biến và thiết bị truyền động tương tác với môi trường."
+    ],
+    "core": true
+  },
+  "lt2-10": {
+    "caption": "Mạng kết nối vạn vật (Internet of Things)",
+    "points": [
+      "Các yếu tố thúc đẩy để mở rộng các hệ thống IoT"
+    ],
+    "core": true
+  },
+  "lt2-11": {
+    "caption": "Mạng kết nối vạn vật (Internet of Things)",
+    "points": [
+      "Ưu điểm:",
+      "Giao tiếp",
+      "Tự động hóa giúp giám sát thiết bị tốt hơn",
+      "Thông tin",
+      "Màn hình, máy quan sát",
+      "Tiết kiệm thời gian",
+      "Tiết kiệm tiền bạc",
+      "Nhược điểm",
+      "Khả năng tương thích",
+      "Độ phức tạp",
+      "Quyền riêng tư / Bảo mật",
+      "An toàn",
+      "Các bài viết liên quan"
+    ],
+    "core": true
+  },
+  "lt2-12": {
+    "caption": "Mạng kết nối vạn vật (Internet of Things)",
+    "points": [
+      "Một số ứng dụng tiêu biểu của IoT trong TMĐT",
+      "1.Theo dõi và logistics tốt hơn",
+      "Với IoT, các nhà bán lẻ sẽ có cái nhìn sâu hơn trong quá trình thực hiện đơn hàng, vì vậy họ có thể đáp ứng nhu cầu của người tiêu dùng mua sắm trực tuyến nhiều hơn.",
+      "Công nghệ IoT cung cấp cho các nhà bán lẻ thương mại điện tử lợi ích của việc theo dõi các đơn đặt hàng của khách hàng kể từ thời điểm họ đặt hàng đến lần thứ hai họ quay lại mua hàng.",
+      "Các nhà bán lẻ có thể theo dõi từng sản phẩm tồn kho thông qua hệ thống quản lý vì thế họ có thể định vị hàng hóa bất kể hàng hóa đó đang nằm ở đâu.",
+      "Các công nghệ dựa trên đám mây như GPS và RFID (Nhận dạng tần số vô tuyến) cũng cung cấp các dữ liệu cho nhà bán lẻ như trạng thái giao thông, thời tiết, địa điểm và nhận dạng nhân sự, giúp quản lý hậu cần hiệu quả hơn.",
+      "Nó cũng giúp tự động hóa vận chuyển và giao hàng giúp tránh việc bị mất hàng, đồng thời tối ưu hóa các tuyến xe."
+    ],
+    "core": true
+  },
+  "lt2-13": {
+    "caption": "Mạng kết nối vạn vật (Internet of Things)",
+    "points": [
+      "Một số ứng dụng tiêu biểu của IoT trong TMĐT",
+      "2. Quản lý hàng tồn kho tự động",
+      "Kiểm soát các mặt hàng đi ra vào kho của họ để biết những gì trong và ngoài kho.",
+      "Với các công cụ như cảm biến IoT và thẻ RFID được cài đặt trong hệ thống hàng tồn kho, hoạt động kinh doanh có thể dễ dàng hơn nhiều. Ngoài ra các nhà bán lẻ không cần thuê người quản lý cửa hàng để kiểm tra hàng hóa bởi vì họ đã có thông tin theo thời gian thực trên kho.",
+      "Theo cách này, IoT mang lại lợi ích cho thương mại điện tử khi nó thu thập và gửi dữ liệu mới và có liên quan về các mặt hàng tới các hệ thống ERP.",
+      "Nó cũng làm giảm lỗi của con người trong việc lấy hàng và đặt hàng, sắp xếp lại các mặt hàng.",
+      "Ngoài ra, với kệ thông minh và cảm biến theo dõi nhiệt độ, các nhà bán lẻ không chỉ có thể theo dõi hàng tồn kho mà còn kiểm tra nhiệt độ tối ưu cho các mặt hàng dễ hỏng và nhận thông báo ngay lập tức khi họ cần."
+    ],
+    "core": true
+  },
+  "lt2-14": {
+    "caption": "Mạng kết nối vạn vật (Internet of Things)",
+    "points": [
+      "Một số ứng dụng tiêu biểu của IoT trong TMĐT",
+      "3. Tăng cường mối quan hệ giữa nhà sản xuất và người tiêu dùng cuối",
+      "IoT đảm bảo mối quan hệ tốt được thiết lập thông qua các thiết bị được kết nối sao cho các nhà sản xuất hàng hóa và khách hàng được hưởng mối quan hệ lâu dài. Ví dụ, các nhà sản xuất máy in có thể cung cấp thay thế hộp mực từ chính máy in. Bằng cách này, thương hiệu vẫn còn trong tâm trí người tiêu dùng trong suốt vòng đời sản phẩm.",
+      "Tương tự, IoT có thể cung cấp luồng doanh thu mới cho các nhà bán lẻ bằng cách tạo các mô hình kinh doanh mới như cung cấp các dịch vụ liên tục như bảo trì dự đoán, giám sát từ xa và phân tích hiệu suất cho các sản phẩm cụ thể"
+    ],
+    "core": true
+  },
+  "lt2-15": {
+    "caption": "Mạng kết nối vạn vật (Internet of Things)",
+    "points": [
+      "Một số ứng dụng tiêu biểu của IoT trong TMĐT",
+      "4. Thông tin và hành động được cá nhân hóa",
+      "IoT cũng tập hợp dữ liệu cá nhân và dữ liệu của các thương hiệu để mang lại trải nghiệm cá nhân hóa hơn.",
+      "Bằng cách này, các nhà bán lẻ thương mại điện tử có thể tận dụng các kết nối của người tiêu dùng để cung cấp thông tin và hành động được cá nhân hóa hơn, đồng thời đan xen dữ liệu để cá nhân hóa trải nghiệm của họ hơn nữa cho các hộ gia đình và từng thành viên.",
+      "Một ví dụ điển hình là khi có một chiếc xe được kết nối, người lái xe sẽ nhận được các ưu đãi phù hợp. Ngoài ra, một gia đình có tủ lạnh thông minh có thể nhận được những trải nghiệm phù hợp với sở thích của họ.",
+      "Khi các nhà tiếp thị có được quyền truy cập vào nhiều dữ liệu hơn và hiểu biết sâu sắc hơn về hành vi của người tiêu dùng, họ có thể sử dụng nó để thu hút nhiều khách hàng hơn và ảnh hưởng đến quyết định mua sắm của họ dựa trên thói quen của khách hàng."
+    ],
+    "core": true
+  },
+  "lt2-16": {
+    "caption": "Mạng kết nối vạn vật (Internet of Things)",
+    "points": [
+      "Một số ứng dụng tiêu biểu của IoT trong TMĐT",
+      "5. Các trang web thương mại điện tử định hướng IoT",
+      "Xu hướng mua sắm trực tuyến đã tăng lên và kèm theo đó là áp lực đối với các nhà bán lẻ để đảm bảo trải nghiệm người dùng được thực hiện dễ dàng.",
+      "Với IoT, các nhà bán lẻ phải tìm ra cách sử dụng dữ liệu từ các nguồn và thiết bị khác nhau, đáp ứng không chỉ với các thiết bị thông minh như điện thoại hoặc iPad mà còn cho các đối tượng khác được kết nối.",
+      "Do đó, các nhà bán lẻ có thể tạo các trang web phản hồi tận dụng tối đa IoT để nâng cao trải nghiệm người dùng trực tuyến."
+    ],
+    "core": true
+  },
+  "lt2-17": {
+    "caption": "Mạng kết nối vạn vật (Internet of Things)",
+    "points": [
+      "Một số ứng dụng tiêu biểu của IoT trong TMĐT",
+      "6. Quy trình mua sắm tự động",
+      "Với IoT, thanh toán tự động hiện đang trở thành hiện thực.",
+      "Điều này có nghĩa là quy trình mua trở nên tự động để khách hàng bước vào, mua và đi ra ngoài với chi phí được tính qua điện thoại thông minh.",
+      "Ngoài ra, trong tương lai, các hệ thống dự đoán sẽ biết khi nào khách hàng sẵn sàng đi mua sắm và đóng gói các sản phẩm sẵn sàng để họ nhận dựa trên danh sách mua sắm của họ."
+    ],
+    "core": true
+  },
+  "lt2-18": {
+    "caption": "Mạng kết nối vạn vật (Internet of Things)",
+    "points": [
+      "Những điều cần cân nhắc trước khi áp dụng IoT vào doanh nghiệp TMĐT",
+      "Trước khi áp dụng công nghệ IoT vào doanh nghiệp thương mại điện tử, bạn cần sử dụng các chiến lược cụ thể để đảm bảo cải thiện sự hài lòng và trải nghiệm cho khách hàng của bạn.",
+      "Chọn nền tảng phù hợp với nhu cầu",
+      "Hợp tác với các công ty khác để có được dữ liệu khách hàng mong muốn để cải thiện tiếp thị.",
+      "Cung cấp các biện pháp bảo mật thích hợp cho khách hàng để tránh những rắc rối pháp lý",
+      "Xóa thông tin liên lạc với khách hàng về dữ liệu và thông tin của họ cộng với cách sử dụng dữ liệu đó."
+    ],
+    "core": true
+  },
+  "lt2-19": {
+    "caption": "Chương 2: Các công nghệ trong TMĐT",
+    "points": [
+      "2.1 Mạng kết nối vạn vật",
+      "2.2 Dữ liệu lớn",
+      "2.3 Công nghệ chuỗi khối",
+      "2.4 Trí tuệ nhân tạo",
+      "2.5 Thực tế ảo"
+    ],
+    "core": true
+  },
+  "lt2-20": {
+    "caption": "Dữ liệu lớn (Big data)",
+    "points": [
+      "Dữ liệu lớn:",
+      "Dữ liệu lớn là khái niệm về một tập hợp dữ liệu và phức tạp mà các Phương pháp xử lý dữ liệu truyền thống không thể xử lý được.",
+      "“Lớn” đề cập đến “độ phức tạp” của dữ liệu nhiều hơn là kích cỡ dữ liệu"
+    ],
+    "core": true
+  },
+  "lt2-21": {
+    "caption": "Dữ liệu lớn (Big data)",
+    "points": [
+      "Nguồn gốc dữ liệu:",
+      "Big data đến từ đâu? Dữ liệu số hóa, Giao dịch, Mạng xã hội, IoT (cảm biến), Log files…",
+      "1,7MB dữ liệu tạo ra mỗi giây bởi mỗi người",
+      "306,4 tỷ email được gửi mỗi ngày",
+      "90% dữ liệu của cả thế giới được tạo ra trong 2 năm qua",
+      "350 triệu ảnh post lên Facebook mỗi ngày",
+      "Theo Statista: 74 zettabytes tạo ra trong 2021, tăng từ 59 zettabytes trong 2020, và 41 zettabytes trong 2019.",
+      "(1 zettabytes = 1 nghìn tỷ GB)"
+    ],
+    "core": true
+  },
+  "lt2-22": {
+    "caption": "Dữ liệu lớn (Big data)",
+    "points": [
+      "Đặc điểm của Dữ liệu lớn:",
+      "Khối lượng lớn",
+      "Dữ liệu lớn bao gồm hàng tỷ dữ liệu từ nhiều nguồn khác nhau.",
+      "Đa dạng",
+      "Dữ liệu lớn có thể bao gồm dữ liệu cấu trúc, bán cấu trúc và phi cấu trúc.",
+      "Tốc độ",
+      "Dữ liệu lớn được tạo ra và xử lý với tốc độ cực nhanh.",
+      "Giá trị",
+      "Dữ liệu lớn chứa nhiều thông tin có giá trị cho việc ra quyết định."
+    ],
+    "core": true
+  },
+  "lt2-23": {
+    "caption": "Dữ liệu lớn (Big data)",
+    "points": [
+      "Lợi ích của dữ liệu lớn:",
+      "Tăng doanh thu",
+      "Phân tích dữ liệu lớn giúp tăng doanh thu và lợi nhuận.",
+      "Tối ưu thời gian",
+      "Dữ liệu lớn giúp đưa ra quyết định nhanh chóng và chính xác.",
+      "Tăng sự hài lòng của khách hàng",
+      "Phân tích dữ liệu lớn giúp cải thiện trải nghiệm của khách hàng.",
+      "Cung cấp Thông tin Chiến lược",
+      "Dữ liệu lớn mang lại những thông tin quý giá để ra quyết định."
+    ],
+    "core": true
+  },
+  "lt2-24": {
+    "caption": "Dữ liệu lớn (Big data)",
+    "points": [
+      "Thách thức và rủi ro của dữ liệu lớn",
+      "Quản lý và Lưu trữ",
+      "Xử lý khối lượng dữ liệu khổng lồ đòi hỏi nhiều tài nguyên và cơ sở hạ tầng.",
+      "Bảo mật và Quyền riêng tư",
+      "Dữ liệu lớn chứa nhiều thông tin cá nhân, đòi hỏi biện pháp bảo mật nghiêm ngặt.",
+      "Thiếu Chuyên gia Phân tích",
+      "Thiếu nhân lực có đủ kỹ năng để khai thác và phân tích dữ liệu lớn."
+    ],
+    "core": true
+  },
+  "lt2-25": {
+    "caption": "Dữ liệu lớn (Big data)",
+    "points": [
+      "Xu hướng và triển vọng của dữ liệu lớn",
+      "Công nghệ Điện toán Đám mây",
+      "Việc sử dụng các dịch vụ điện toán đám mây sẽ tăng nhanh để lưu trữ và xử lý dữ liệu lớn.",
+      "Khai thác dữ liệu",
+      "Các công cụ khai thác dữ liệu sẽ trở nên phổ biến để phân tích và tìm ra những hiểu biết quý giá từ dữ liệu lớn.",
+      "Trí tuệ Nhân tạo và Học Máy",
+      "Việc ứng dụng AI và Học Máy sẽ tăng nhanh để xử lý và phân tích dữ liệu lớn một cách tự động và thông minh."
+    ],
+    "core": true
+  },
+  "lt2-26": {
+    "caption": "Dữ liệu lớn (Big data)",
+    "points": [
+      "Ứng dụng dữ liệu lớn trong TMĐT:",
+      "Dữ liệu lớn đang trở thành công cụ quan trọng giúp các doanh nghiệp thương mại điện tử hiểu rõ hơn về hành vi, nhu cầu và xu hướng của khách hàng, từ đó cung cấp trải nghiệm và sản phẩm/dịch vụ tốt hơn."
+    ],
+    "core": true
+  },
+  "lt2-27": {
+    "caption": "Dữ liệu lớn (Big data)",
+    "points": [
+      "Ứng dụng dữ liệu lớn trong TMĐT",
+      "Vai trò của dữ liệu lớn trong quá trình ra quyết định",
+      "Phân tích dữ liệu",
+      "Dữ liệu lớn cung cấp thông tin chi tiết về thị trường, khách hàng và xu hướng, từ đó hỗ trợ quá trình ra quyết định của doanh nghiệp một cách chính xác hơn.",
+      "Dự báo và kế hoạch",
+      "Phân tích dữ liệu lớn giúp doanh nghiệp dự báo nhu cầu, đưa ra các kế hoạch kinh doanh và chiến lược phù hợp.",
+      "Tối ưu hóa hoạt động",
+      "Dữ liệu lớn cũng giúp tối ưu hóa các quy trình vận hành, như quản lý tồn kho, giao hàng và quảng cáo."
+    ],
+    "core": true
+  },
+  "lt2-28": {
+    "caption": "Dữ liệu lớn (Big data)",
+    "points": [
+      "Ứng dụng dữ liệu lớn trong TMĐT",
+      "Hiểu người dùng",
+      "Dữ liệu lớn giúp doanh nghiệp hiểu sâu hơn về hành vi, sở thích và nhu cầu của khách hàng.",
+      "Cải thiện trải nghiệm",
+      "Từ đó, doanh nghiệp có thể cá nhân hóa nội dung, đề xuất sản phẩm phù hợp và tối ưu hóa trải nghiệm người dùng.",
+      "Tăng tương tác",
+      "Kết quả là người dùng sẽ có trải nghiệm tốt hơn, tăng tương tác và lòng trung thành với thương hiệu.",
+      "Phân tích hành vi người dùng và tối ưu hóa trải nghiệm"
+    ],
+    "core": true
+  },
+  "lt2-29": {
+    "caption": "Dữ liệu lớn (Big data)",
+    "points": [
+      "Ứng dụng dữ liệu lớn trong TMĐT",
+      "Cá nhân hóa nội dung và đề xuất sản phẩm",
+      "Phân đoạn khách hàng",
+      "Dữ liệu lớn giúp doanh nghiệp phân đoạn khách hàng một cách chi tiết và chính xác.",
+      "Cá nhân hóa nội dung",
+      "doanh nghiệp có thể cá nhân hóa nội dung và đề xuất sản phẩm phù hợp với từng phân đoạn.",
+      "Tăng tương tác và doanh số",
+      "Kết quả là khách hàng sẽ có trải nghiệm tốt hơn, tăng tương tác và doanh số bán hàng."
+    ],
+    "core": true
+  },
+  "lt2-30": {
+    "caption": "Dữ liệu lớn (Big data)",
+    "points": [
+      "Ví dụ ứng dụng dữ liệu lớn trong TMĐT của Google:"
+    ],
+    "core": true
+  },
+  "lt2-31": {
+    "caption": "Dữ liệu lớn (Big data)",
+    "points": [
+      "Ví dụ ứng dụng dữ liệu lớn trong TMĐT của Google:",
+      "Google trends: Khám phá xu hướng tìm kiếm trên toàn thế giới",
+      "Phân tích xu hướng tìm kiếm",
+      "Nghiên cứu thị trường",
+      "Dự báo xu hướng",
+      "So sánh hiệu suất",
+      "Theo dõi sự kiện và vấn đề nóng",
+      "Hỗ trợ SEO"
+    ],
+    "core": true
+  },
+  "lt2-32": {
+    "caption": "Dữ liệu lớn (Big data)",
+    "points": [
+      "Ví dụ ứng dụng dữ liệu lớn trong TMĐT của Google:",
+      "2. Google Market Finder là công cụ phân tích kinh doanh được phát triển và phát hành miễn phí bởi Google:",
+      "Phân tích thị trường",
+      "Đề xuất thị trường",
+      "Đề xuất chiến lược kinh doanh",
+      "Cung cấp tài liệu hướng dẫn",
+      "Dịch vụ hỗ trợ"
+    ],
+    "core": true
+  },
+  "lt2-33": {
+    "caption": "Dữ liệu lớn (Big data)",
+    "points": [
+      "Ví dụ ứng dụng dữ liệu lớn trong TMĐT của Google:",
+      "3. Grow My Store: Giúp chủ cửa hàng tăng cường hiệu quả trên Internet",
+      "Đánh giá trải nghiệm người dùng",
+      "Cải thiện SEO",
+      "Tăng cường tỷ lệ chuyển đổi",
+      "Phân tích so sánh",
+      "Hướng dẫn dựa trên dữ liệu"
+    ],
+    "core": true
+  },
+  "lt2-34": {
+    "caption": "Dữ liệu lớn (Big data)",
+    "points": [
+      "Ví dụ ứng dụng dữ liệu lớn trong TMĐT của Google:",
+      "4. Google Ads (Google AdWords): Nền tảng quảng cáo trực tuyến",
+      "Tăng lượng khách hàng tiềm năng",
+      "Đo lường hiệu quả",
+      "Định hướng đúng đối tượng",
+      "Quảng cáo nhanh chóng linh hoạt",
+      "Nâng cao nhận thức thương hiệu",
+      "Hỗ trợ SEO"
+    ],
+    "core": true
+  },
+  "lt2-35": {
+    "caption": "Chương 2: Các công nghệ trong TMĐT",
+    "points": [
+      "2.1 Mạng kết nối vạn vật",
+      "2.2 Dữ liệu lớn",
+      "2.3 Công nghệ chuỗi khối",
+      "2.4 Trí tuệ nhân tạo",
+      "2.5 Thực tế ảo"
+    ],
+    "core": true
+  },
+  "lt2-36": {
+    "caption": "Công nghệ chuỗi khối (Blockchain)",
+    "points": [
+      "Blockchain là công nghệ chuỗi – khối, cho phép truyền tải dữ liệu một cách an toàn dựa trên hệ thống mã hóa vô cùng phức tạp. Mỗi khối (block) đều chứa thông tin về thời gian khởi tạo và được liên kết với khối trước đó, kèm theo đó là một mã thời gian và dữ liệu giao dịch. Dữ liệu khi đã được mạng lưới chấp nhận thì sẽ không có cách nào thay đổi được."
+    ],
+    "core": true
+  },
+  "lt2-37": {
+    "caption": "Công nghệ chuỗi khối (Blockchain)",
+    "points": [
+      "Lịch sử hình thành Blockchain"
+    ],
+    "core": true
+  },
+  "lt2-38": {
+    "caption": "Công nghệ chuỗi khối (Blockchain)",
+    "points": [
+      "Blockchain hoạt động như thế nào?"
+    ],
+    "core": true
+  },
+  "lt2-39": {
+    "caption": "Công nghệ chuỗi khối (Blockchain)",
+    "points": [
+      "Đặc điểm của Blockchain:",
+      "Bất biến (Immutable)",
+      "Phân tán (Distributed)",
+      "Phi tập trung (Decentralized)",
+      "Tin cậy (Secure)",
+      "Đồng thuận (Consensus)",
+      "Xử lý nhanh chóng (Faster Settlement)"
+    ],
+    "core": true
+  },
+  "lt2-40": {
+    "caption": "Công nghệ chuỗi khối (Blockchain)",
+    "points": [
+      "Ưu điểm của Blockchain:",
+      "Dữ liệu không thể bị thay đổi",
+      "Giảm thiểu chi phí giao dịch",
+      "Minh bạch",
+      "Tăng tính bảo mật",
+      "Nhược điểm của Blockchain:",
+      "Hiệu năng thấp",
+      "Dễ sử dụng cho các hoạt động bất hợp pháp",
+      "Chi phí triển khai"
+    ],
+    "core": true
+  },
+  "lt2-41": {
+    "caption": "Công nghệ chuỗi khối (Blockchain)",
+    "points": [
+      "Ứng dụng của Blockchain trong TMĐT",
+      "1. Quản lý chuỗi cung ứng",
+      "Blockchain giải quyết vấn đề quản lý chuỗi cung ứng, quá trình vận chuyển hàng hoá đến người tiêu dùng bằng các hợp đồng thông minh, tạo điều kiện cho các bên có thể dễ dàng ký kết, liên kết với các doanh nghiệp đa quốc gia. Đảm bảo tính minh bạch quá trình giao dịch của khách hàng với nhà bán lẻ và giữa nhà bán lẻ với hệ thống trang E-commerce.",
+      "Blockchain được sử dụng để theo dõi các bưu kiện và lô hàng, có thể giúp giảm chi phí vận chuyển trong lĩnh vực thương mại điện tử. Bằng cách sử dụng sổ cái phân tán, các công ty vận chuyển và nhà bán lẻ có thể theo dõi các chuyến hàng từ nơi xuất phát đến người nhận hàng với độ chính xác và hiệu quả cao hơn, giảm chi phí cho người mua và người bán."
+    ],
+    "core": true
+  },
+  "lt2-42": {
+    "caption": "Công nghệ chuỗi khối (Blockchain)",
+    "points": [
+      "Ứng dụng của Blockchain trong TMĐT",
+      "2. Bảo mật thông tin khách hàng",
+      "Giới hạn đối tượng có thể truy cập vào dữ liệu thông tin khách hàng trên trang E-commerce. Hệ thống này sẽ cho phép khách hàng truy cập thông tin của họ một cách an toàn và chống giả mạo, đảm bảo người dùng có thể tiến hành thanh toán, mua hàng nhanh chóng với độ bảo mật cao.",
+      "Công nghệ Blockchain giúp cải thiện TMĐT bằng cách cung cấp một hệ thống minh bạch và hiệu quả hơn cho phép các đơn vị trong cùng một chuỗi cung ứng cùng xác minh danh tính khách hàng đáng tin cậy và cung cấp mức độ bảo mật cao nhất cho cơ sở dữ liệu khách hàng và hệ thống CRM."
+    ],
+    "core": true
+  },
+  "lt2-43": {
+    "caption": "Công nghệ chuỗi khối (Blockchain)",
+    "points": [
+      "Ứng dụng của Blockchain trong TMĐT",
+      "3. Ngăn chặn gian lận dữ liệu",
+      "Ngăn chặn kịp thời các vi phạm của các admin về mặt dữ liệu trong hệ thống, đảm bảo tất cả xếp hạng, đánh giá đều được người khảo sát chấp thuận.",
+      "Bằng cách sử dụng Blockchain, các nhà bán lẻ có thể đảm bảo rằng dữ liệu của người mua được an toàn và bảo mật khỏi bị đánh cắp hoặc sử dụng sai mục đích. Bằng cách tạo bản ghi dữ liệu bất biến, hệ thống có thể dễ dàng phát hiện ra các đối tượng cố gắng thêm vào các giao dịch giả mạo/gian lận về hàng hoá hoặc tiền thanh toán của người tiêu dùng. Việc tích hợp công nghệ Blockchain vào các nền tảng thương mại điện tử, đảm bảo rằng tất cả các giao dịch đều hợp pháp và có trách nhiệm giải trình."
+    ],
+    "core": true
+  },
+  "lt2-44": {
+    "caption": "Công nghệ chuỗi khối (Blockchain)",
+    "points": [
+      "Ứng dụng của Blockchain trong TMĐT",
+      "4. Cải thiện quy trình thanh toán",
+      "Triển khai các quy trình giao dịch bằng phương thức thanh toán trực tuyến kết nối trực tiếp giữa người bán và người mua trên các website, sàn thương mại điện tử, loại bỏ sự tham gia của các đơn vị trung gian. Từ đó giảm phí giao dịch ngân hàng, tiết kiệm thời gian chờ xử lý các giao dịch thanh toán.",
+      "Một cách mà Blockchain có thể giúp cải thiện tốc độ quy trình thanh toán trong thương mại điện tử là thông qua khả năng tạo bản ghi chống giả mạo của các giao dịch. Điều này có thể cho phép các nhà bán lẻ loại bỏ nhu cầu khách hàng cung cấp thông tin cá nhân của họ, chẳng hạn như địa chỉ và số thẻ tín dụng trong quá trình thanh toán,. Từ đó giúp họ tiết kiệm thời gian, tự tin giao dịch và bảo mật được thông tin của mình."
+    ],
+    "core": true
+  },
+  "lt2-45": {
+    "caption": "Chương 2: Các công nghệ trong TMĐT",
+    "points": [
+      "2.1 Mạng kết nối vạn vật",
+      "2.2 Dữ liệu lớn",
+      "2.3 Công nghệ chuỗi khối",
+      "2.4 Trí tuệ nhân tạo",
+      "2.5 Thực tế ảo"
+    ],
+    "core": true
+  },
+  "lt2-46": {
+    "caption": "Trí tuệ nhân tạo (Artificial Intelligence — AI)",
+    "points": [
+      "Trí tuệ nhân tạo (AI) là lĩnh vực khoa học máy tính chuyên giải quyết các vấn đề nhận thức thường liên quan đến trí tuệ con người, chẳng hạn như học tập, sáng tạo và nhận diện hình ảnh. Mục tiêu của AI là tạo ra các hệ thống tự học có thể tìm ra ý nghĩa của dữ liệu. Sau đó, AI áp dụng kiến thức thu được để giải quyết các vấn đề mới theo cách giống như con người."
+    ],
+    "core": true
+  },
+  "lt2-47": {
+    "caption": "Trí tuệ nhân tạo (Artificial Intelligence — AI)",
+    "points": [
+      "Lịch sử hình thành AI"
+    ],
+    "core": true
+  },
+  "lt2-48": {
+    "caption": "Trí tuệ nhân tạo (Artificial Intelligence — AI)",
+    "points": [
+      "Các lĩnh vực trong AI",
+      "Học máy (Machine Learning)",
+      "Học sâu (Deep Learning)",
+      "Xử lý ngôn ngữ tự nhiên (NLP)",
+      "Thị giác máy tính (Computer Vision)",
+      "Robotics và tự động hóa (Robotics and Automation)",
+      "Học tăng cường (Reinforcement Learning)",
+      "Tính toán tiến hóa (Evolutionary Computation)",
+      "Lý thuyết trò chơi (Game Theory)"
+    ],
+    "core": true
+  },
+  "lt2-49": {
+    "caption": "Trí tuệ nhân tạo (Artificial Intelligence — AI)",
+    "points": [
+      "Ưu điểm của AI:",
+      "Tăng năng suất và hiệu quả",
+      "Xử lý dữ liệu lớn",
+      "Tự động hóa công việc",
+      "Đưa ra dự đoán chính xác",
+      "Tiết kiệm chi phí",
+      "Học và cải thiện liên tục",
+      "Nhược điểm của AI:",
+      "Thiếu khả năng sáng tạo và cảm xúc",
+      "Độ tin cậy và an ninh",
+      "Tác động đến việc làm",
+      "Hạn chế về đạo đức"
+    ],
+    "core": true
+  },
+  "lt2-50": {
+    "caption": "Trí tuệ nhân tạo (Artificial Intelligence — AI)",
+    "points": [
+      "AI Tạo sinh (Generative AI): là một lĩnh vực trong trí tuệ nhân tạo (AI) tập trung vào việc tạo ra các nội dung mới, như hình ảnh, âm thanh, văn bản, hoặc video một cách tự động và không cần sự can thiệp của con người. Các công nghệ và thuật toán trong lĩnh vực này giúp máy tính có khả năng tạo ra những đầu ra sáng tạo và tự nhiên, thậm chí có thể khó phân biệt với các tác phẩm được tạo ra bởi con người."
+    ],
+    "core": true
+  },
+  "lt2-51": {
+    "caption": "Trí tuệ nhân tạo (Artificial Intelligence — AI)",
+    "points": [
+      "Quy trình hoạt động của AI Tạo sinh :"
+    ],
+    "core": true
+  },
+  "lt2-52": {
+    "caption": "Trí tuệ nhân tạo (Artificial Intelligence — AI)",
+    "points": [
+      "Lợi ích của AI tạo sinh:",
+      "Mở ra tiềm năng sáng tạo vô hạn: Generative AI tạo ra nội dung mới, độc đáo (hình ảnh, video, văn bản) khó để phân biệt với tác phẩm do con người tạo ra. Nâng tầm giải trí, quảng cáo, nghệ thuật sáng tạo, mang đến trải nghiệm mới mẻ, thu hút.",
+      "Nâng cao hiệu quả và độ chính xác của hệ thống AI: Cải thiện khả năng xử lý ngôn ngữ tự nhiên, thị giác máy tính. Tạo dữ liệu tổng hợp để huấn luyện và đánh giá các thuật toán AI khác, thúc đẩy hiệu quả và độ chính xác.",
+      "Khám phá và phân tích dữ liệu hiệu quả: Phân tích dữ liệu phức tạp theo cách mới, phát hiện mẫu và xu hướng ẩn. Hỗ trợ doanh nghiệp và nhà nghiên cứu đưa ra quyết định sáng suốt dựa trên dữ liệu.",
+      "Tự động hóa và tăng tốc quy trình: Tự động hóa nhiều tác vụ, quy trình, tiết kiệm thời gian và tài nguyên. Nâng cao năng suất, hiệu quả hoạt động cho doanh nghiệp và tổ chức."
+    ],
+    "core": true
+  },
+  "lt2-53": {
+    "caption": "Trí tuệ nhân tạo (Artificial Intelligence — AI)",
+    "points": [
+      "Những rủi ro của AI tạo sinh",
+      "Thiếu minh bạch: Các mô hình AI và ChatGPT sáng tạo không thể đoán trước được và ngay cả những công ty đứng sau chúng cũng không phải lúc nào cũng hiểu mọi thứ về cách chúng hoạt động.",
+      "Sai lệch và phân biệt đối xử: Gen AI được huấn luyện dựa trên dữ liệu do con người tạo ra, vốn có thể chứa đựng những sai lệch và định kiến ​​tiềm ẩn. Điều này có thể dẫn đến việc Gen AI tiếp tục hoặc thậm chí khuếch đại những sai lệch này trong các dự đoán và quyết định của nó, dẫn đến phân biệt đối xử đối với một số nhóm người nhất định.",
+      "Quyền riêng tư: Gen AI có khả năng thu thập và phân tích một lượng lớn dữ liệu cá nhân, bao gồm dữ liệu di truyền, y tế và hành vi. Việc sử dụng dữ liệu này có thể dẫn đến những lo ngại về quyền riêng tư và khả năng lạm dụng dữ liệu.",
+      "Sự bền vững: Generative AI sử dụng lượng điện đáng kể. Chọn nhà cung cấp giảm mức tiêu thụ điện năng và tận dụng năng lượng tái tạo chất lượng cao để giảm thiểu tác động đến các mục tiêu phát triển bền vững."
+    ],
+    "core": true
+  },
+  "lt2-54": {
+    "caption": "Trí tuệ nhân tạo (Artificial Intelligence — AI)",
+    "points": [
+      "Cơ hội và thách thức của AI tạo sinh:",
+      "Cơ hội của mô hình Generative AI",
+      "Tạo ra dữ liệu mới",
+      "Nâng cao hiểu biết về dữ liệu",
+      "Ứng dụng trong nghệ thuật và thiết kế",
+      "Thách thức của mô hình Generative AI",
+      "Đòi hỏi quy mô hạ tầng điện toán lớn",
+      "Độ ổn định và sự đa dạng",
+      "Vấn đề về đạo đức và bản quyền",
+      "Sự phụ thuộc vào dữ liệu huấn luyện",
+      "Cần thời gian cấp phép bản quyền dữ liệu"
+    ],
+    "core": true
+  },
+  "lt2-55": {
+    "caption": "Trí tuệ nhân tạo (Artificial Intelligence — AI)",
+    "points": [
+      "Tác động của Generative AI đến thị trường lao động",
+      "Thay đổi cấu trúc công việc",
+      "Mất việc làm",
+      "Nhu cầu về đào tạo và phát triển kiến thức, kỹ năng"
+    ],
+    "core": true
+  },
+  "lt2-56": {
+    "caption": "Trí tuệ nhân tạo (Artificial Intelligence — AI)",
+    "points": [
+      "Ứng dụng của AI tạo sinh trong lĩnh vực TMĐT",
+      "Viết bài blog, bài đăng mạng xã hội, email marketing, tạo slogan, tagline,...",
+      "Tạo kịch bản sáng tạo, thu hút, phù hợp với mục tiêu chiến dịch và đối tượng khách hàng.",
+      "Phân tích dữ liệu, giúp doanh nghiệp hiểu rõ hơn về hành vi khách hàng và tối ưu hóa chiến dịch.",
+      "Tạo nhiều phiên bản quảng cáo, bài đăng mạng xã hội để A/B testing, giúp doanh nghiệp chọn được phiên bản hiệu quả nhất.",
+      "Dự đoán xu hướng thị trường, giúp doanh nghiệp đưa ra chiến lược marketing phù hợp."
+    ],
+    "core": true
+  },
+  "lt2-57": {
+    "caption": "Trí tuệ nhân tạo (Artificial Intelligence — AI)",
+    "points": [
+      "Bài tập:",
+      "Tìm hiểu về các mô hình AI Tạo sinh",
+      "Tìm hiểu các cách mà AI Tạo sinh có thể được áp dụng trong thương mại điện tử.",
+      "Tạo hình ảnh và video sản phẩm",
+      "Tạo nội dung quảng cáo tự động",
+      "Phân tích và so sánh:So sánh giữa các phương pháp truyền thống và việc áp dụng AI Tạo sinh trong thương mại điện tử.",
+      "Đánh giá lợi ích mà AI Tạo sinh có thể mang lại như tăng trải nghiệm người dùng, tối ưu hóa chiến lược marketing, và giảm chi phí sản xuất nội dung.",
+      "Đề xuất ứng dụng cụ thể: Dựa trên nghiên cứu và phân tích của bạn, đề xuất một ứng dụng cụ thể của AI Tạo sinh mà bạn cho là có thể đem lại lợi ích lớn nhất cho một doanh nghiệp thương mại điện tử.",
+      "Đưa ra lập luận về lý do tại sao ứng dụng này là cần thiết và cách triển khai nó trong một môi trường thực tế."
+    ],
+    "core": true
+  },
+  "lt2-58": {
+    "caption": "Chương 2: Các công nghệ trong TMĐT",
+    "points": [
+      "2.1 Mạng kết nối vạn vật",
+      "2.2 Dữ liệu lớn",
+      "2.3 Công nghệ chuỗi khối",
+      "2.4 Trí tuệ nhân tạo",
+      "2.5 Thực tế ảo"
+    ],
+    "core": true
+  },
+  "lt2-59": {
+    "caption": "Thực tế ảo (Virtual Reality — VR)",
+    "points": [
+      "Thực tế ảo (Virtual Reality — VR) là công nghệ giúp con người có thể “cảm nhận” không gian mô phỏng một cách chân thực hơn nhờ vào một loại kính nhìn 3 chiều (kính thực tế ảo). Môi trường 3D ảo này được tạo ra và điều khiển bởi một hệ thống máy tính cấu hình cao."
+    ],
+    "core": true
+  },
+  "lt2-60": {
+    "caption": "Thực tế ảo (Virtual Reality — VR)",
+    "points": [
+      "Lịch sử hình thành VR"
+    ],
+    "core": true
+  },
+  "lt2-61": {
+    "caption": "Thực tế ảo (Virtual Reality — VR)",
+    "points": [
+      "Thực tế ảo không nhập vai (Non-immersive VR)",
+      "Loại VR này chỉ cho phép người dùng quan sát môi trường ảo một cách passively (một cách thụ động), không có khả năng tương tác trực tiếp với môi trường hoặc các yếu tố trong đó. Ví dụ: Video VR hoặc các trải nghiệm VR đơn giản như xem phim 360 độ."
+    ],
+    "core": true
+  },
+  "lt2-62": {
+    "caption": "Thực tế ảo (Virtual Reality — VR)",
+    "points": [
+      "Thực tế ảo bán nhập vai (Semi-immersive VR)",
+      "Cung cấp một môi trường ảo mà người dùng có thể tham gia và tương tác, nhưng không cung cấp trải nghiệm hoàn toàn chìm đắm như Fully Immersive VR. Người dùng vẫn có thể nhận thức được môi trường vật lý xung quanh một cách hạn chế."
+    ],
+    "core": true
+  },
+  "lt2-63": {
+    "caption": "Thực tế ảo (Virtual Reality — VR)",
+    "points": [
+      "Thực tế ảo hoàn toàn nhập vai (Fully-immersive VR)",
+      "Cung cấp trải nghiệm mô phỏng một cách tuyệt đối, nơi người dùng hoàn toàn \"bị lấn át\" bởi không gian ảo và cảm nhận môi trường như thật. Họ có thể di chuyển tự do trong không gian ảo và tương tác với các đối tượng một cách tự nhiên."
+    ],
+    "core": true
+  },
+  "lt2-64": {
+    "caption": "Thực tế ảo (Virtual Reality — VR)",
+    "points": [
+      "Lợi ích của Thực tế ảo và Thực tế ảo tăng cường trong TMĐT",
+      "Nâng cao trải nghiệm người dùng: Tăng cường sự tương tác và thử nghiệm sản phẩm trực quan.",
+      "Giảm thời gian và chi phí: Khách hàng có thể mua sắm mà không cần phải đi đến cửa hàng vật lý.",
+      "Tăng tỉ lệ chuyển đổi và hỗ trợ quyết định mua hàng: Khả năng tương tác trực quan và thực tế gần như giúp người tiêu dùng có quyết định tốt hơn."
+    ],
+    "core": true
+  },
+  "lt2-65": {
+    "caption": "Thực tế ảo (Virtual Reality — VR)",
+    "points": [
+      "Ứng dụng của VR trong TMĐT",
+      "Trải nghiệm mua sắm ảo: Khách hàng có thể điều hướng và khám phá các cửa hàng ảo trong không gian 3D. Các thương hiệu có thể tạo ra các môi trường mua sắm tương tác, cho phép người dùng xem sản phẩm từ mọi góc độ và cảm nhận không gian mua sắm như thật."
+    ],
+    "core": true
+  },
+  "lt2-66": {
+    "caption": "Thực tế ảo (Virtual Reality — VR)",
+    "points": [
+      "Ứng dụng của VR trong TMĐT",
+      "Thử trang phục và phụ kiện: Khách hàng có thể thử các trang phục, kính mát, hoặc phụ kiện khác trực tiếp trên mình mà không cần đến cửa hàng vật lý.VR cho phép người dùng điều chỉnh màu sắc, kích cỡ và kiểu dáng theo ý muốn."
+    ],
+    "core": true
+  },
+  "lt2-67": {
+    "caption": "Thực tế ảo (Virtual Reality — VR)",
+    "points": [
+      "Ứng dụng của VR trong TMĐT",
+      "Trải nghiệm sản phẩm tương tác: Các sản phẩm phức tạp như đồ gia dụng, đồ nội thất có thể được trải nghiệm thực tế trong không gian ảo trước khi quyết định mua.Người dùng có thể xem cách sản phẩm hoạt động và tương tác với nó như thật."
+    ],
+    "core": true
+  },
+  "lt2-68": {
+    "caption": "Thực tế ảo (Virtual Reality — VR)",
+    "points": [
+      "Ứng dụng của VR trong TMĐT",
+      "Tạo không gian trưng bày sản phẩm ảo: Các thương hiệu có thể thiết lập các không gian trưng bày sản phẩm ảo để giới thiệu các bộ sưu tập mới hoặc các dòng sản phẩm đặc biệt. Người dùng có thể \"tham quan\" các showroom ảo và tìm hiểu về sản phẩm một cách chi tiết."
+    ],
+    "core": true
+  },
+  "lt2-69": {
+    "caption": "Thực tế ảo (Virtual Reality — VR)",
+    "points": [
+      "Ứng dụng của VR trong TMĐT",
+      "Giảm thiểu khoảng cách và tăng cường tiếp thị: VR giúp các doanh nghiệp thương mại điện tử kết nối trực tiếp với khách hàng mà không bị ràng buộc bởi địa lý. Các chiến dịch tiếp thị VR có thể làm nổi bật sản phẩm và tăng cường tương tác của người dùng."
+    ],
+    "core": true
+  },
+  "lt2-70": {
+    "caption": "Thực tế ảo (Virtual Reality — VR)",
+    "points": [
+      "Bài tập:",
+      "Trình bày tổng quan về thực tế ảo, lựa chọn một dòng sản phẩm mà em yêu thích để đưa ra quy trình để ứng dụng thực tế ảo vào sản phẩm đó, đưa ra lý do tại sao lại lựa chọn sản phẩm và lợi ích của nó mang lại trong thương mại điện tử."
+    ],
+    "core": true
+  },
+  "lt2-71": {
+    "caption": "Công nghệ trong thương mại điện tử",
+    "points": [],
+    "core": false
+  },
+  "lt2-72": {
+    "caption": "Công nghệ trong thương mại điện tử",
+    "points": [],
+    "core": false
+  },
+  "lt3-1": {
+    "caption": "NHẬP MÔN NGÀNH THƯƠNG MẠI ĐIỆN TỬ - ECOMMERCE",
+    "points": [
+      "NHẬP MÔN NGÀNH",
+      "THƯƠNG MẠI ĐIỆN TỬ - ECOMMERCE",
+      "TS. Nguyễn Thị Hạnh",
+      "Khoa Công nghệ số liên ngành, ĐH Phenikaa"
+    ],
+    "core": false
+  },
+  "lt3-2": {
+    "caption": "Chương1: Tổng quan về TMĐT",
+    "points": [
+      "Chương1: Tổng quan về TMĐT",
+      "Chương 2: Các công nghệ chủ chốt trong ngành TMĐT",
+      "Chương 3: Giới thiệu chương trình đào tạo TMĐT",
+      "Chương 4: Những kỹ năng cần có để học tập và phát triển nghề nghiệp TMĐT",
+      "Chương 5: Đạo đức học đường và đạo đức nghề nghiệp trong TMĐT",
+      "Chương 6: Chủ đề thực hành TMĐT",
+      "Chương 7: Đi thăm quan doanh nghiệp"
+    ],
+    "core": true
+  },
+  "lt3-3": {
+    "caption": "Chương 3: Giới thiệu về CTĐT TMĐT",
+    "points": [
+      "3.1 Giới thiệu về Khoa Công nghệ số liên ngành",
+      "3.2 Chuẩn đầu ra CTĐT",
+      "3.3 Khung CTĐT TMĐT",
+      "3.4 Sơ đồ chương trình học gắn với các nghề nghiệp thực tế",
+      "3.5 Kế hoạch học tập"
+    ],
+    "core": true
+  },
+  "lt3-4": {
+    "caption": "PHENIKAA VÌ YÊU MÀ ĐẾN",
+    "points": [
+      "Afternoon Tea No.1"
+    ],
+    "core": true
+  },
+  "lt3-5": {
+    "caption": "Điểm tâm: Hỏi dòng số 3 kết quả là bao nhiêu",
+    "points": [],
+    "core": false
+  },
+  "lt3-6": {
+    "caption": "Khoa Công nghệ số liên ngành",
+    "points": [],
+    "core": false
+  },
+  "lt3-7": {
+    "caption": "Điểm tâm: Hãy tưởng tượng rằng bạn đang ở trong một căn phòng tối. Làm thế nào để bạn thoát ra",
+    "points": [],
+    "core": false
+  },
+  "lt3-8": {
+    "caption": "Điểm tâm",
+    "points": [
+      "Có quan điểm cho rằng: Đại học đào tạo tư duy chứ không phải dạy thực hành. Muốn đào tạo thực hành thì học Cao Đẳng hoặc Trung Cấp. Em suy nghĩ gì về quan điểm trên?"
+    ],
+    "core": true
+  },
+  "lt3-9": {
+    "caption": "Giới thiệu về Khoa Công nghệ số liên ngành",
+    "points": [
+      "Video giới thiệu về Khoa FIDT"
+    ],
+    "core": true
+  },
+  "lt3-10": {
+    "caption": "Giới thiệu về Khoa Công nghệ số liên ngành",
+    "points": [
+      "Thông tin cho sinh viên bắt buộc phải tìm hiểu về Khoa",
+      "Online:",
+      "website: https://fidt.phenikaa-uni.edu.vn/vi",
+      "Facebook: https://www.facebook.com/fidt.phenikaa?locale=vi_VN",
+      "Offline:",
+      "Văn phòng Khoa: Tầng 26, Nhà A9, Đại học Phenikaa",
+      "Các ngành đào tạo tại Khoa:",
+      "Thương mại điện tử",
+      "Kinh tế số",
+      "Kinh doanh số",
+      "Công nghệ Marketing",
+      "Logistic số"
+    ],
+    "core": true
+  },
+  "lt3-11": {
+    "caption": "Giới thiệu về Khoa Công nghệ số liên ngành",
+    "points": [
+      "Ban Lãnh Đạo Khoa Công nghệ số liên ngành",
+      "Trưởng Khoa",
+      "GS.TS Nguyễn Văn Hiếu",
+      "Phó Khoa",
+      "TS. Mai Xuân Tráng",
+      "Giám Đốc CTĐT",
+      "TS. Nguyễn Thị Hạnh"
+    ],
+    "core": true
+  },
+  "lt3-12": {
+    "caption": "Giới thiệu về Khoa Công nghệ số liên ngành",
+    "points": [
+      "Đội ngũ giảng viên Ngành TMĐT"
+    ],
+    "core": true
+  },
+  "lt3-13": {
+    "caption": "Giới thiệu về Khoa Công nghệ số liên ngành",
+    "points": [
+      "Đội ngũ Giảng viên Ngành TMĐT",
+      "Giảng viên đến từ các Khoa:",
+      "Khoa Công nghệ số liên ngành",
+      "Khoa Công nghệ thông tin",
+      "Khoa Kinh tế và quản trị kinh doanh",
+      "Khoa Khoa học cơ bản",
+      "Khoa Tiếng anh",
+      "Trung tâm ngoại ngữ tin học",
+      "Trình độ: 60% GV có trình độ TS trở lên"
+    ],
+    "core": true
+  },
+  "lt3-14": {
+    "caption": "Giới thiệu về Khoa Công nghệ số liên ngành",
+    "points": [
+      "Câu lạc bộ học thuật:",
+      "(CLB TMĐT coming soon)",
+      "Câu lạc bộ():"
+    ],
+    "core": true
+  },
+  "lt3-15": {
+    "caption": "Giới thiệu về Khoa Công nghệ số liên ngành",
+    "points": [
+      "Hợp tác doanh nghiệp",
+      "Công ty cổ phần công nghệ Sapo",
+      "Hiệp hội Thương mại điện tử Việt Nam"
+    ],
+    "core": true
+  },
+  "lt3-16": {
+    "caption": "Chương 3: Giới thiệu về CTĐT TMĐT",
+    "points": [
+      "3.1 Giới thiệu về Khoa Công nghệ số liên ngành",
+      "3.2 Chuẩn đầu ra CTĐT",
+      "3.3 Khung CTĐT TMĐT",
+      "3.4 Sơ đồ chương trình học gắn với các nghề nghiệp thực tế",
+      "3.5 Kế hoạch học tập"
+    ],
+    "core": true
+  },
+  "lt3-17": {
+    "caption": "Giới thiệu Chuẩn đầu ra CTĐT TMĐT",
+    "points": [
+      "Khảo sát về đóng góp của TMĐT với nền kinh tế",
+      "Nhu cầu tuyển dụng của các doanh nghiệp",
+      "Khó khăn trong quá trình tuyển dụng của các doanh nghiệp"
+    ],
+    "core": true
+  },
+  "lt3-18": {
+    "caption": "Giới thiệu Chuẩn đầu ra CTĐT TMĐT",
+    "points": [
+      "Đóng góp của TMĐT với nền kinh tế"
+    ],
+    "core": true
+  },
+  "lt3-19": {
+    "caption": "Giới thiệu Chuẩn đầu ra CTĐT TMĐT",
+    "points": [],
+    "core": true
+  },
+  "lt3-20": {
+    "caption": "Giới thiệu Chuẩn đầu ra CTĐT TMĐT",
+    "points": [
+      "Khó khăn trong quá trình tuyển dụng"
+    ],
+    "core": true
+  },
+  "lt3-21": {
+    "caption": "Giới thiệu chuẩn đầu ra CTĐT TMĐT",
+    "points": [
+      "Xây dựng",
+      "chương trình đào tạo",
+      "MỤC TIÊU ĐÀO TẠO",
+      "CẤU TRÚC KHUNG CHƯƠNG TRÌNH KHUNG ĐÀO TẠO",
+      "NỘI DUNG",
+      "Khối kiến thức chung",
+      "Kiến thức cơ bản ngành",
+      "Kiến thức cơ sở ngành: Bắt buộc, Tự chọn",
+      "Kiến thức chuyên ngành: Bắt buộc, Tự chọn",
+      "Vị trí làm việc sau tốt nghiệp",
+      "CHUẨN ĐẦU RA",
+      "Kiến thức",
+      "Kỹ năng",
+      "Nghề nghiệp"
+    ],
+    "core": true
+  },
+  "lt3-22": {
+    "caption": "Giới thiệu chuẩn đầu ra CTĐT TMĐT",
+    "points": [
+      "Mục tiêu đào tạo:",
+      "Đào tạo cử nhân Thương mại điện tử chất lượng cao, có phẩm chất chính trị, đạo đức nghề nghiệp và trách nhiệm xã hội đáp ứng nhu cầu thị trường lao động trong bối cảnh hội nhập quốc tế.",
+      "Sinh viên tốt nghiệp ngành Thương mại điện tử có kiến thức kinh tế, công nghệ thông tin, quản trị kinh doanh, phân tích và phát triển hệ thống thương mại điện tử, hệ thống thanh toán điện tử, quản trị chuỗi cung ứng; các kiến thức chuyên sâu thương mại điện tử và hoạch định các chiến lược thương mại điện tử; quản trị rủi ro trong các hoạt động thương mại điện tử đảm bảo tuân thủ pháp luật Việt Nam và Quốc tế."
+    ],
+    "core": true
+  },
+  "lt3-23": {
+    "caption": "Giới thiệu Chuẩn đầu ra CTĐT TMĐT",
+    "points": [],
+    "core": false
+  },
+  "lt3-24": {
+    "caption": "Giới thiệu chuẩn đầu ra CTĐT TMĐT",
+    "points": [
+      "Vị trí việc làm:",
+      "Chuyên viên tại các doanh nghiệp cung cấp giải pháp thương mại điện tử.",
+      "Chuyên viên hoặc quản lý phụ trách tư vấn, triển khai các giải pháp kinh doanh điện tử;",
+      "Chuyên viên tư vấn, triển khai giải pháp phát triển hệ thống thông tin kinh doanh, quản trị cơ sở dữ liệu kinh doanh.",
+      "Chuyên viên quản trị, xây dựng hệ thống giao dịch thương mại kinh doanh trực tuyến",
+      "Nhà quản trị hoạt động Marketing điện tử (E-Marketing) tại các đơn vị kinh doanh.",
+      "Chuyên viên hoặc quản lý tại các cơ quan nhà nước chuyên quản lý hoạt động thương mại điện tử.",
+      "Nghiên cứu, giảng dạy ngành Thương mại điện tử tại các cơ sở nghiên cứu, trường đại học, cao đẳng và trung cấp chuyên nghiệp"
+    ],
+    "core": true
+  },
+  "lt3-25": {
+    "caption": "Khung CTĐT TMĐT (134 TC)",
+    "points": [
+      "1. Kiến thức giáo dục đại cương: 34TC",
+      "Bắt buộc: 34 TC; Tự chọn: 0 TC",
+      "2. Khối kiến thức cơ sở ngành: 44TC",
+      "Bắt buộc: 38 TC; Tự chọn: 6 TC",
+      "3. Khối kiến thức bổ trợ: 6TC",
+      "Bắt buộc: 4 TC; Tự chọn: 2 TC",
+      "4. Khối kiến thức chuyên ngành: 37 TC",
+      "Bắt buộc: 31 TC; Tự chọn: 6 TC",
+      "5. Thực tập, Đồ án, Khóa luận tốt nghiệp: 12 TC",
+      "Bắt buộc: 12 TC; Tự chọn: 0 TC"
+    ],
+    "core": true
+  },
+  "lt3-26": {
+    "caption": "Kiến thức giáo dục đại cương: 34TC",
+    "points": [
+      "Số tiết"
+    ],
+    "core": true
+  },
+  "lt3-27": {
+    "caption": "Kiến thức cơ sở ngành: 44TC (Bắt buộc: 38 TC; Tự chọn 6TC)",
+    "points": [
+      "Số tiết"
+    ],
+    "core": true
+  },
+  "lt3-28": {
+    "caption": "Kiến thức cơ sở ngành: 44TC (Bắt buộc: 38 TC; Tự chọn 6TC)",
+    "points": [
+      "Số tiết"
+    ],
+    "core": true
+  },
+  "lt3-29": {
+    "caption": "Kiến thức bổ trợ: 6TC (Bắt buộc: 4 TC; Tự chọn: 2TC)",
+    "points": [
+      "Số tiết"
+    ],
+    "core": true
+  },
+  "lt3-30": {
+    "caption": "Kiến thức chuyên ngành: 37TC (Bắt buộc: 31 TC; Tự chọn: 6TC)",
+    "points": [
+      "Số tiết"
+    ],
+    "core": true
+  },
+  "lt3-31": {
+    "caption": "Kiến thức chuyên ngành: 37TC (Bắt buộc: 31 TC; Tự chọn: 6TC)",
+    "points": [
+      "Số tiết"
+    ],
+    "core": true
+  },
+  "lt3-32": {
+    "caption": "Thực tập, Đồ án, Khóa luận tốt nghiệp: 12 TC (Bắt buộc: 12TC)",
+    "points": [
+      "Số tiết"
+    ],
+    "core": true
+  },
+  "lt3-33": {
+    "caption": "Điều kiện làm khóa luận tốt nghiệp",
+    "points": [
+      "6.1 Điều kiện làm đồ án/khóa luận tốt nghiệp",
+      "Các điều kiện để sinh viên được thực hiện làm khóa luận tốt nghiệp theo quy định, quy chế đào tạo của trường Đại học Phenikaa. Trong trường hợp không đủ điều kiện để làm khóa luận tốt nghiệp, sinh viên phải học các học phần thay thế khóa luận tốt nghiệp trong Khung chương trình đào tạo.",
+      "6.2 Điều kiện tốt nghiệp",
+      "Sinh viên được trường xét và công nhận tốt nghiệp phải đáp ứng các điều kiện sau:",
+      "Cho đến thời điểm xét tốt nghiệp không bị truy cứu trách nhiệm hình sự;",
+      "Tích lũy đủ số tín chỉ và số môn học/học phần của chương trình đào tạo, đạt chuẩn đầu ra của chương trình đào tạo;",
+      "Điểm trung bình chung tích lũy từ 2.00 trở lên;",
+      "Có chứng chỉ Giáo dục thể chất và Giáo dục Quốc phòng – An ninh;",
+      "Đạt chuẩn ngoại ngữ và tin học theo quy định của Trường đại học Phenikaa."
+    ],
+    "core": true
+  },
+  "lt3-34": {
+    "caption": "Thang điểm",
+    "points": [],
+    "core": true
+  },
+  "lt3-35": {
+    "caption": "Sơ đồ chương trình học gắn với nghề nghiệp thực tế",
+    "points": [
+      "Sinh viên hoàn thành kiến thức nền tảng",
+      "Mục tiêu nghề nghiệp: Hiểu biết cơ bản về kinh tế, quản trị và công nghệ thông tin"
+    ],
+    "core": true
+  },
+  "lt3-36": {
+    "caption": "Sơ đồ chương trình học gắn với nghề nghiệp thực tế",
+    "points": [
+      "Sinh viên hoàn thành kiến thức chuyên sâu",
+      "Mục tiêu nghề nghiệp: Tăng cường kiến thức chuyên ngành và kỹ năng quản lý"
+    ],
+    "core": true
+  },
+  "lt3-37": {
+    "caption": "Sơ đồ chương trình học gắn với nghề nghiệp thực tế",
+    "points": [
+      "Sinh viên hoàn thành kiến thức ứng dụng thực tế và tốt nghiệp",
+      "Mục tiêu nghề nghiệp: Nghiên cứu chuyên sâu, thực tập, chuẩn bị cho nghề nghiệp chuyên môn TMĐT"
+    ],
+    "core": true
+  },
+  "lt3-38": {
+    "caption": "Sơ đồ chương trình học",
+    "points": [
+      "Hiện thực hóa mục tiêu nghề nghiệp:",
+      "Sinh viên nên thực hiện các dự án thực tế, tham gia các kỳ thực tập và các hoạt động ngoại khóa liên quan đến thương mại điện tử để nâng cao kỹ năng và trải nghiệm thực tế.",
+      "Sinh viên nên tham gia các khóa học bổ sung, chứng chỉ chuyên môn cũng sẽ giúp sinh viên có lợi thế khi xin việc.",
+      "Sinh viên nên duy trì việc cập nhật kiến thức qua việc đọc sách, tham gia hội thảo và các khóa học ngắn hạn để luôn nắm bắt được những xu hướng mới nhất trong ngành."
+    ],
+    "core": true
+  },
+  "lt3-39": {
+    "caption": "Một năm học có 3 kỳ học (khối lượng TC mỗi kỳ học từ 8-14 TC)",
+    "points": [
+      "Một năm học có 3 kỳ học (khối lượng TC mỗi kỳ học từ 8-14 TC)",
+      "Thời gian học các kỳ:",
+      "Kỳ 1: tháng 10 – tháng 1",
+      "Kỳ 2: tháng 2 – tháng 5",
+      "Kỳ 3: tháng 6 – tháng 8"
+    ],
+    "core": true
+  },
+  "lt3-40": {
+    "caption": "Kế hoạch học tập dự kiến năm I",
+    "points": [],
+    "core": true
+  },
+  "lt3-41": {
+    "caption": "Kế hoạch học tập dự kiến năm II",
+    "points": [],
+    "core": true
+  },
+  "lt3-42": {
+    "caption": "Kế hoạch học tập dự kiến năm III",
+    "points": [],
+    "core": true
+  },
+  "lt3-43": {
+    "caption": "Kế hoạch học tập dự kiến năm IV",
+    "points": [],
+    "core": true
+  },
+  "lt3-44": {
+    "caption": "Chương trình đào tạo TMĐT",
+    "points": [],
+    "core": false
+  },
+  "lt3-45": {
+    "caption": "Chương trình đào tạo TMĐT",
+    "points": [],
+    "core": false
+  },
+  "lt4-1": {
+    "caption": "NHẬP MÔN NGÀNH THƯƠNG MẠI ĐIỆN TỬ - ECOMMERCE",
+    "points": [
+      "NHẬP MÔN NGÀNH",
+      "THƯƠNG MẠI ĐIỆN TỬ - ECOMMERCE",
+      "TS. Nguyễn Thị Hạnh",
+      "Khoa Công nghệ số liên ngành, ĐH Phenikaa"
+    ],
+    "core": false
+  },
+  "lt4-2": {
+    "caption": "Chương1: Tổng quan về TMĐT",
+    "points": [
+      "Chương1: Tổng quan về TMĐT",
+      "Chương 2: Các công nghệ chủ chốt trong ngành TMĐT",
+      "Chương 3: Giới thiệu chương trình đào tạo TMĐT",
+      "Chương 4: Những kỹ năng cần có để học tập và phát triển nghề nghiệp TMĐT",
+      "Chương 5: Đạo đức học đường và đạo đức nghề nghiệp trong TMĐT",
+      "Chương 6: Chủ đề thực hành TMĐT",
+      "Chương 7: Đi thăm quan doanh nghiệp"
+    ],
+    "core": true
+  },
+  "lt4-3": {
+    "caption": "Chương 4: Kỹ năng nghề nghiệp TMĐT",
+    "points": [
+      "4.1. Kỹ năng tự học, tự nghiên cứu",
+      "4.2. Kỹ năng giao tiếp và thuyết trình",
+      "4.3. Kỹ năng làm việc độc lập và làm việc nhóm",
+      "4.4. Kỹ năng tư duy phản biện và giải quyết vấn đề"
+    ],
+    "core": true
+  },
+  "lt4-4": {
+    "caption": "Kỹ năng tự học, tự nghiên cứu",
+    "points": [
+      "Khái niệm:",
+      "Kỹ năng là khả năng vận dụng có hiệu quả tri thức đã được lĩnh hội để thực hiện một hoạt động (nhiệm vụ) tương ứng",
+      "Tự học là quá trình chủ động tìm hiểu, nghiên cứu, học tập mà không cần sự hướng dẫn trực tiếp từ giảng viên hoặc người hướng dẫn. Đây là một phương pháp học tập mà người học tự đặt lịch trình, lựa chọn tài liệu học, tự quản lý quá trình học một cách độc lập",
+      "Nghiên cứu là hoạt động sáng tạo được thực hiện một cách có hệ thống nhằm làm giàu tri thức, bao gồm tri thức về con người, văn hóa và xã hội, và sử dụng vốn tri thức này để tạo ra những ứng dụng mới."
+    ],
+    "core": true
+  },
+  "lt4-5": {
+    "caption": "Kỹ năng tự học, tự nghiên cứu",
+    "points": [
+      "Khái niệm:",
+      "Tự nghiên cứu là hoạt động thể hiện quá trình bản thân tự tìm hiểu, học tập và khám phá những kiến thức mới. Đây là một quy trình gồm nhiều hoạt động để có thể tự giải quyết vấn đề về nghiên cứu khoa học hay ở một lĩnh vực bất kỳ nhằm đạt được mục đích/mục tiêu nhiệm vụ học tập đề ra",
+      "Kỹ năng tự học, tự nghiên cứu của sinh viên là khả năng thực hiện một cách có kết quả các hành động tự học, các thao tác tự học bằng cách lựa chọn và thực hiện các phương thức hành động phù hợp với hoàn cảnh nhất định nhằm đạt được mục đích nhiệm vụ học tập đặt ra"
+    ],
+    "core": true
+  },
+  "lt4-6": {
+    "caption": "Kỹ năng tự học, tự nghiên cứu",
+    "points": [
+      "Vai trò của tự học, tự nghiên cứu:",
+      "Tự xác định được mục đích, cách thức thực hiện và chủ động hơn trong mọi công việc.",
+      "Nắm vững những bài học, kiến thức đã học.",
+      "Trang bị những phương pháp học phù hợp, hiệu quả.",
+      "Ghi nhớ lâu, vận dụng những kiến thức đã học một cách hữu ích và làm kết quả học tập ngày càng được nâng cao",
+      "Chủ động, sáng tạo hơn trong học tập"
+    ],
+    "core": true
+  },
+  "lt4-7": {
+    "caption": "Kỹ năng tự học, tự nghiên cứu",
+    "points": [
+      "Khó khăn trong quá trình tự học, tự nghiên cứu:",
+      "Khó tập trung, thiếu động lực",
+      "Thiếu tương tác xã hội",
+      "Thiếu cấu trúc học tập",
+      "Phương pháp tự học chưa phù hợp"
+    ],
+    "core": true
+  },
+  "lt4-8": {
+    "caption": "Kỹ năng tự học, tự nghiên cứu",
+    "points": [
+      "Lợi ích của tự học, tự nghiên cứu:",
+      "Nâng cao kiến thức, kỹ năng",
+      "Chủ động về thời gian",
+      "Phù hợp với tốc độ học tập cá nhân",
+      "Tự phát triển kỹ năng, tự quản lý",
+      "Tiết kiệm chi phí"
+    ],
+    "core": true
+  },
+  "lt4-9": {
+    "caption": "Kỹ năng tự học, tự nghiên cứu",
+    "points": [
+      "Cách tự học hiệu quả:",
+      "Xác định mục tiêu học tập rõ ràng",
+      "Lập kế hoạch học tập chi tiết",
+      "Quản lý thời gian học tập",
+      "Tự giác trong học tập",
+      "Ghi chép cẩn thận",
+      "Chọn lọc tài liệu học",
+      "Tạo không gian yên tĩnh, tập trung cao độ khi học",
+      "Tìm ra đam mê trong quá trình học",
+      "Thường xuyên tự kiểm tra kiến thức/tìm kiếm sự hỗ trợ khi gặp khó khăn"
+    ],
+    "core": true
+  },
+  "lt4-10": {
+    "caption": "Kỹ năng tự học, tự nghiên cứu",
+    "points": [
+      "Nghiên cứu khoa học là gì?",
+      "Áp dụng các ý tưởng, nguyên lý và phương pháp khoa học để tìm ra các kiến thức mới",
+      "Nhằm đưa ra giải pháp mới giải quyết một vấn đề nào đó"
+    ],
+    "core": true
+  },
+  "lt4-11": {
+    "caption": "Kỹ năng tự học, tự nghiên cứu",
+    "points": [
+      "Qúa trình thực hiện:"
+    ],
+    "core": true
+  },
+  "lt4-12": {
+    "caption": "Kỹ năng tự học, tự nghiên cứu",
+    "points": [
+      "Phân tích vấn đề nghiên cứu:",
+      "Ví dụ: Muốn đi du lịch bằng ô tô tự lái bạn cần chuẩn bị những gì?",
+      "Đi đâu?",
+      "Khi nào đi?",
+      "Có nhiều tuyến đường không?",
+      "Đã từng đi chưa?",
+      "Có muốn dừng ở đâu để ngắm cảnh không?",
+      "Khi nào dừng để ăn hoặc đổ xăng?",
+      "Có người quen đã từng đến đó chưa hoặc có nguồn thông tin nào về địa điểm đó không?",
+      "Bạn lên kế hoạch cho 1 vấn đề nghiên cứu như thế nào?"
+    ],
+    "core": true
+  },
+  "lt4-13": {
+    "caption": "Kỹ năng tự học, tự nghiên cứu",
+    "points": [
+      "Kỹ năng phân tích:",
+      "Kỹ năng phân tích có thể gom vào một chữ– “hỏi.” Người phân tích là người biết đặt câu hỏi, như chuyên viên điều tra.",
+      "Trong các chương trình giảng dạy về điều tra, người ta dạy một công thức hỏi giản dị– 5W1H:",
+      "what, where, when, who, why và how",
+      "Chuyện gì xảy ra, ở đâu, lúc nào, xảy ra với ai, tại sao xảy ra, xảy ra cách nào."
+    ],
+    "core": true
+  },
+  "lt4-14": {
+    "caption": "Kỹ năng tự học, tự nghiên cứu",
+    "points": [
+      "Ví dụ về kỹ năng phân tích:",
+      "Trời ơi, sân bay X có vấn đề rồi.",
+      "Vậy hả? Cái gì xảy ra vậy? (what) CSDL chuyến bay và CSDL khách hàng của hãng hàng không V bị tấn công. Giờ phải làm thủ tục check-in bằng tay.",
+      "Các máy tính ở đó thế nào (how) Màn hình thông tin chuyến bay và hệ thống phát thanh của sân bay bị chèn nội dung xuyên tạc về Biển Đông. Bây giờ dừng hoạt động rồi.",
+      "Chỗ nào? (where) Nhà ga hành khách T1",
+      "Bị lúc nào thế? (when) khoảng 16h thứ 6 29/7",
+      "Tại sao lại bị vậy? (Why) Tin tặc tấn công",
+      "Ai gây ra vụ này? (who) Chưa xác định chính xác, nhưng chắc là tin tặc Tàu."
+    ],
+    "core": true
+  },
+  "lt4-15": {
+    "caption": "Kỹ năng tự học, tự nghiên cứu",
+    "points": [
+      "Sơ đồ tư duy về các thành phần của Marketing"
+    ],
+    "core": true
+  },
+  "lt4-16": {
+    "caption": "Kỹ năng tự học, tự nghiên cứu",
+    "points": [
+      "Sơ đồ tư duy:",
+      "Tiết kiệm thời gian vì nó chỉ tận dụng các từ khóa",
+      "Tận dụng được các nguyên tắc của trí nhớ siêu đẳng",
+      "Sự hình dung (hình ảnh)",
+      "Sự liên tưởng (liên kết các ý tưởng)",
+      "Làm nổi bật sự việc (sử dụng màu sắc, kích cỡ, hình ảnh đa dạng)",
+      "Sử dụng cả hai bán cầu não cùng một lúc"
+    ],
+    "core": true
+  },
+  "lt4-17": {
+    "caption": "Kỹ năng tự học, tự nghiên cứu",
+    "points": [
+      "Các bước vẽ sơ đồ tư duy:",
+      "Bước 1: Chọn nền tảng để tạo sơ đồ trung tâm.",
+      "Bước 2: Xác định đề tài, chủ đề và tạo ý tưởng trung tâm.",
+      "Bước 3: Vẽ thêm các nhánh chính, nhánh con để phát triển chủ đề chính.",
+      "Bước 4: Thêm từ khóa vào sơ đồ để mở rộng nội dung các nhánh.",
+      "Bước 5: Phân màu cho các nhánh.",
+      "Bước 6: Trang trí sơ đồ tư duy bằng hình ảnh."
+    ],
+    "core": true
+  },
+  "lt4-18": {
+    "caption": "Kỹ năng tự học, tự nghiên cứu",
+    "points": [
+      "Các công cụ hỗ trợ vẽ sơ đồ tư duy:",
+      "Mind map, Imind map, Edraw Mind Map, Open Mind, …",
+      "Bài tập: Vẽ sơ đồ tư duy cho vấn đề nghiên cứu:",
+      "1. Các vấn đề và thách thức của TMĐT hiện nay và cách giải quyết vấn đề",
+      "2. Các kỹ năng cần có khi học ngành TMĐT"
+    ],
+    "core": true
+  },
+  "lt4-19": {
+    "caption": "Kỹ năng tự học, tự nghiên cứu",
+    "points": [
+      "Kỹ năng tìm kiếm:",
+      "Các nguồn thông tin:",
+      "Giáo trình, sách tham khảo",
+      "Giáo viên",
+      "Bạn bè",
+      "Thư viện",
+      "Cơ sở dữ liệu",
+      "Dựa trên TLTK của sách báo",
+      "Internet",
+      "Diễn đàn chuyên ngành"
+    ],
+    "core": true
+  },
+  "lt4-20": {
+    "caption": "Kỹ năng tự học, tự nghiên cứu",
+    "points": [
+      "Một số kỹ thuật tra cứu thông tin trên Internet:",
+      "Kết hợp các từ khóa",
+      "Tìm kiếm theo cụm từ",
+      "Sử dụng các trường tìm kiếm",
+      "Dùng ký hiệu / từ chặt cụt / từ thay thế",
+      "Tiêu đề đề mục hay từ mô tả",
+      "Hiệu chỉnh phép tra cứu"
+    ],
+    "core": true
+  },
+  "lt4-21": {
+    "caption": "Kỹ năng tự học, tự nghiên cứu",
+    "points": [
+      "Một số kỹ thuật tra cứu thông tin trên Internet:",
+      "Sử dụng toán tử “AND/OR/NOT ”",
+      "AND: trả về các tài liệu chứa tất cả các thuật ngữ.",
+      "OR: trả về các tài liệu chứa một trong số các thuật ngữ.",
+      "NOT: trả về các tài liệu không chứa các thuật ngữ.",
+      "Sử dụng các từ Đồng nghĩa:",
+      "Một từ đồng nghĩa với một từ khác hay một từ ở ngôn ngữ khác",
+      "Ví dụ: Woman và Female là từ đồng nghĩa",
+      "Tìm kiếm “Woman or female”"
+    ],
+    "core": true
+  },
+  "lt4-22": {
+    "caption": "Kỹ năng tự học, tự nghiên cứu",
+    "points": [
+      "Một số kỹ thuật tra cứu thông tin trên Internet:",
+      "Từ chặt cụt/Từ thay thế",
+      "Dùng dấu * để gộp tất cả thuật ngữ vào cùng 1 từ gốc",
+      "Ví dụ: LIBRA* có thể là library, libraries, librarians,v.v.",
+      "Không phải tất cả CSDL đều có khả năng chọn lựa này",
+      "Từ bỏ qua",
+      "Từ bỏ qua là những từ nhỏ không được đánh chỉ mục trong các CSDL điện tử ví dụ mục lục thư viện, CSDL báo chí hay máy dò tìm thông tin.",
+      "Ví dụ : a, and, in, of, on hay to",
+      "Các bộ máy dò tìm thông tin sẽ có danh sách từ bỏ qua khác nhau."
+    ],
+    "core": true
+  },
+  "lt4-23": {
+    "caption": "Kỹ năng tự học, tự nghiên cứu",
+    "points": [
+      "Lời khuyên: tập trung vào vấn đề nghiên cứu",
+      "Cần biết tìm kiếm thế nào là đủ và khoanh vùng tài liệu",
+      "Tìm kiếm dần ra những tài liệu đủ tốt",
+      "Tìm kiếm có mục đích",
+      "Tinh chỉnh từ khóa tìm kiếm",
+      "Chọn CSDL phù hợp",
+      "Thực hành: tìm kiếm tài liệu cho vấn đề nghiên cứu: tình hình giao thông ở Hà Nội",
+      "Cần quan tâm tới những người khác trong lĩnh vực nói gì -> diễn đàn",
+      "Họ đã làm được gì",
+      "Họ đang thảo luận về những vấn đề gì",
+      "Xu hướng hiện tại giải quyết vấn đề nghiên cứu là gì",
+      "Không muốn nghiên cứu cái mà không ai nghiên cứu, không ai quan tâm"
+    ],
+    "core": true
+  },
+  "lt4-24": {
+    "caption": "Kỹ năng tự học, tự nghiên cứu",
+    "points": [
+      "Lời khuyên: lưu vết tài liệu tham khảo",
+      "Lưu vết là vấn đề rất quan trọng trong nghiên cứu - cần ghi lại nguồn thông tin mình lấy và trích dẫn trong bài báo",
+      "Lưu các trích dẫn trong file excel/word",
+      "email các trích dẫn cho chính mình",
+      "Sử dụng phần mềm quản lý các tham khảo",
+      "Lời khuyên: lưu vết kết quả",
+      "Lưu lại tất cả những thứ mình viết",
+      "Viết cần có định hướng",
+      "Lưu lại thông tin quan trọng khi đọc: lưu lại cả bài hoặc chỉ các đoạn quan tâm",
+      "Lưu lại các ý nảy sinh khi đọc"
+    ],
+    "core": true
+  },
+  "lt4-25": {
+    "caption": "Kỹ năng tự học, tự nghiên cứu",
+    "points": [
+      "Tố chất của người làm nghiên cứu:",
+      "“Being my research problem, it was up to me to solve…The crucial lesson was that the scope of things I didn’t know wasn’t merely vast; it was, for all practical purposes, infinite. That realization, instead of being discouraging, was liberating. If our ignorance is infinite the only possible course of action is to muddle through as best we can (Schwartz 2008)",
+      "Dịch: Trước 1 vấn đề nghiên cứu, giải quyết thế nào là quyền của tôi… Bài học cốt yếu là những gì tôi chưa biết không chỉ rất lớn mà là vô tận. Trước thực tế đó, thay vì chùn bước, đó là sự tự do. Nếu những thứ ta chưa biết là vô tận thì điều ta có thể làm là xắn tay vào làm tốt nhất có thể (Schwartz 2008)",
+      "Tính sáng tạo; Óc phán đoán; Sự trao đổi; Tính tổ chức; Sự kiên nhẫn"
+    ],
+    "core": true
+  },
+  "lt4-26": {
+    "caption": "Kỹ năng tự học, tự nghiên cứu",
+    "points": [
+      "Bài tập:",
+      "1. Nghiên cứu về xu hướng và công nghệ mới trong thương mại điện tử",
+      "2. nghiên cứu về chiến lược marketing và kinh doanh trong thương mại điện tử",
+      "Yêu cầu:",
+      "Tìm và đọc các bài báo khoa học, bài viết chuyên sâu, báo cáo thị trường về chủ đề này.",
+      "Xem các bài phát biểu, diễn giả từ các sự kiện, hội nghị, webinar liên quan.",
+      "Phân tích ảnh hưởng của xu hướng đối với doanh nghiệp thương mại điện tử và khách hàng.",
+      "Kết quả: hoàn thành slide thuyết trình bài tập được giao"
+    ],
+    "core": true
+  },
+  "lt4-27": {
+    "caption": "Chương 4: Kỹ năng nghề nghiệp TMĐT",
+    "points": [
+      "4.1. Kỹ năng tự học, tự nghiên cứu",
+      "4.2. Kỹ năng giao tiếp và thuyết trình",
+      "4.3. Kỹ năng làm việc độc lập và làm việc nhóm",
+      "4.4. Kỹ năng tư duy phản biện và giải quyết vấn đề"
+    ],
+    "core": true
+  },
+  "lt4-28": {
+    "caption": "Kỹ năng giao tiếp và thuyết trình",
+    "points": [
+      "Khái niệm giao tiếp",
+      "Giao tiếp là sự tiếp xúc tâm lý giữa người với người nhằm trao đổi thông tin, cảm xúc, tri giác lẫn nhau, ảnh hưởng tác động qua lại lẫn nhau thông qua ngôn ngữ và phi ngôn ngữ.",
+      "Kỹ năng giao tiếp là một công cụ quan trọng trong cuộc hành trình theo đuổi mục tiêu, dù là với gia đình, đồng nghiệp hay khách hàng của bạn. (Les Brown)"
+    ],
+    "core": true
+  },
+  "lt4-29": {
+    "caption": "Kỹ năng giao tiếp và thuyết trình",
+    "points": [
+      "Những đặc trưng cơ bản của giao tiếp:",
+      "Tính xã hội",
+      "Tính lịch sử",
+      "Tính chủ thể",
+      "Tính nhận thức và tự nhận thức",
+      "Tính truyền cảm"
+    ],
+    "core": true
+  },
+  "lt4-30": {
+    "caption": "Kỹ năng giao tiếp và thuyết trình",
+    "points": [
+      "Phân loại giao tiếp:",
+      "Căn cứ vào tính chất tiếp xúc",
+      "Căn cứ vào mục đích giao tiếp",
+      "Căn cứ vào đối tượng tham gia",
+      "Căn cứ vào nghề nghiệp"
+    ],
+    "core": true
+  },
+  "lt4-31": {
+    "caption": "Kỹ năng giao tiếp và thuyết trình",
+    "points": [
+      "Một số nguyên tắc cơ bản của giao tiếp:",
+      "Tôn trọng đối tượng giao tiếp",
+      "Có thiện chí trong giao tiếp",
+      "Tìm điểm tương đồng, mối quan tâm chung để hợp tác",
+      "Kiên nhẫn và biết chờ đợi",
+      "Chấp nhận nhau, chấp nhận hoàn cảnh của nhau",
+      "Mình vì mọi người, mọi người vì mình"
+    ],
+    "core": true
+  },
+  "lt4-32": {
+    "caption": "Kỹ năng giao tiếp và thuyết trình",
+    "points": [
+      "Một số kỹ năng giao tiếp cơ bản:",
+      "Kỹ năng tạo lập mối quan hệ",
+      "Kỹ năng tự nhận thức bản thân",
+      "Kỹ năng quan sát",
+      "Kỹ năng lắng nghe",
+      "Kỹ năng phản hồi",
+      "Kỹ năng đặt câu hỏi",
+      "Kỹ năng thuyết trình",
+      "Kỹ năng viết thư tín",
+      "Kỹ năng giao tiếp qua điện thoại"
+    ],
+    "core": true
+  },
+  "lt4-33": {
+    "caption": "Kỹ năng giao tiếp và thuyết trình",
+    "points": [
+      "Khái niệm thuyết trình:",
+      "Thuyết trình: là trình bày một vấn đề một cách bài bản, hệ thống trước một nhóm người hay nhiều người để nhằm cung cấp thông tin, tri thức cần thiết cho đối tượng nghe.",
+      "Kỹ năng thuyết trình: là việc sử dụng lời nói, ngôn ngữ sinh động, thuyết phục để truyền thông tin theo chủ đề nhằm đạt được mục tiêu xác định."
+    ],
+    "core": true
+  },
+  "lt4-34": {
+    "caption": "Kỹ năng giao tiếp và thuyết trình",
+    "points": [
+      "Vai trò của thuyết trình",
+      "Trong công việc:",
+      "Rèn được sự tự tin trước đám đông",
+      "Nâng cao hiệu quả giao tiếp",
+      "Tạo thuận lợi và suôn sẻ trong công việc",
+      "Trong học tập:",
+      "Thuyết trình là kỹ năng bắt buộc cần có của người học",
+      "Là khả năng, cơ hội để người học rèn luyện và trau dồi khả năng trình bày trước đám đông",
+      "Là hành trang trong cuộc sống"
+    ],
+    "core": true
+  },
+  "lt4-35": {
+    "caption": "Kỹ năng giao tiếp và thuyết trình",
+    "points": [
+      "Nguyên tắc khi thuyết trình theo nguyên lý AIDA:",
+      "Attention: Mục đích : Đánh thức sự chú ý",
+      "Bằng cách: Sử dụng các hình vẽ, ví dụ đặc biệt",
+      "Interest: Mục đích: Đánh thức sự thích thú",
+      "Bằng cách: Mô tả một trường hợp quen thuộc",
+      "Desire: Mục đích: Tạo ra mong muốn ở người nghe",
+      "Bằng cách: Đề xuất một vài biện pháp cải tiến",
+      "Action: Mục đích: Thỏa mãn mong muốn",
+      "Bằng cách: Giải quyết các biện pháp cải tiến"
+    ],
+    "core": true
+  },
+  "lt4-36": {
+    "caption": "Kỹ năng giao tiếp và thuyết trình",
+    "points": [
+      "Bước chuẩn bị:",
+      "Trước khi trình bày, trả lời các câu hỏi:",
+      "Ai là đối tượng chính của buổi thuyết trình?",
+      "Nếu như ai đó chỉ nhớ được một vấn đề duy nhất trong bản báo cáo, chúng ta muốn đó là vấn đề nào?",
+      "Có bao nhiêu thời gian?",
+      "Có bao nhiêu người nghe?",
+      "Người trình bày trước có cùng chủ đề?",
+      "Trình bày thử trước đồng nghiệp"
+    ],
+    "core": true
+  },
+  "lt4-37": {
+    "caption": "Kỹ năng giao tiếp và thuyết trình",
+    "points": [
+      "Bố cục bài thuyết trình tốt:",
+      "Bước 1: Mở đầu: Giới thiệu tổng quan",
+      "Chưa tập trung vào trình tự.",
+      "Nói rõ, bạn sẽ trình bày về vấn đề gì",
+      "Bước 2: Mục đích: Nêu rõ mục đích của bài thuyết trình",
+      "Bước 3: Nội dung: sử dụng sáng tạo các phương pháp để trình bày theo:",
+      "logic",
+      "theo thứ tự thời gian",
+      "từ tổng thể tới cụ thể",
+      "từ điều đã biết đến cái chưa biết",
+      "từ những điều đã được chấp nhận tới những mâu thuẫn",
+      "Bước 4: Kết luận: Nêu được điểm nhấn của bài trình bày.",
+      "Vấn đề vừa Trình bày là gì",
+      "Đã giải quyết được đến đâu"
+    ],
+    "core": true
+  },
+  "lt4-38": {
+    "caption": "Kỹ năng giao tiếp và thuyết trình",
+    "points": [
+      "Chuẩn bị nội dung: nắm chắc kiến thức, thông tin: Hiểu rõ những gì cần nói",
+      "Chuẩn bị tinh thần: Tạo tâm thế thoải mái; Giải tỏa cảm xúc tiêu cực; Phải biết rằng, ai cũng có những lần thất bại",
+      "Tập thuyết trình thử: Tập trước gương, trước đồng nghiệp, bạn bè, người thân…",
+      "Một số điều cần nhớ:"
+    ],
+    "core": true
+  },
+  "lt4-39": {
+    "caption": "Kỹ năng giao tiếp và thuyết trình",
+    "points": [
+      "Một số điều cần tránh:",
+      "Trang phục thuyết trình không chỉn chu",
+      "Không tự tin trong quá trình thuyết trình",
+      "Thuyết trình như đọc từ văn bản viết sẵn",
+      "Không tập dượt trước khi thuyết trình",
+      "Đứng yên như pho tượng, không có sự kết nối giữa ngôn ngữ và phi ngôn ngữ",
+      "Nói quá dài, tạo cảm giác chán nản cho người nghe",
+      "Kết thúc bài thuyết trình một cách khô khan, không gây ấn tượng"
+    ],
+    "core": true
+  },
+  "lt4-40": {
+    "caption": "Kỹ năng giao tiếp và thuyết trình",
+    "points": [
+      "Một số điểm cần lưu ý khi thuyết trình:",
+      "Nói: Nói chứ không phải là đọc bài:",
+      "Nói đủ lớn để mọi người nghe rõ, phát âm chuẩn xác, không nói quá nhanh hay quá chậm.",
+      "Thay đổi âm lượng, nhịp điệu, âm điệu của giọng nói. Tránh nói đều đều một cách buồn tẻ.",
+      "Cần đặt câu hỏi cho người nghe; cần trao đổi nhiều",
+      "Ghi nhớ câu đầu tiên + câu cuối cùng của bài trình bày"
+    ],
+    "core": true
+  },
+  "lt4-41": {
+    "caption": "Kỹ năng giao tiếp và thuyết trình",
+    "points": [
+      "Một số điểm cần lưu ý khi thuyết trình:",
+      "Đứng: Đứng và di chuyển",
+      "Đứng thuyết trình trừ phi bị bắt buộc phải ngồi nói..",
+      "Thỉnh thoảng di chuyển và có điệu bộ chứ không nên đứng yên một chỗ",
+      "Đừng đút tay vào túi, đừng hấp tấp…"
+    ],
+    "core": true
+  },
+  "lt4-42": {
+    "caption": "Kỹ năng giao tiếp và thuyết trình",
+    "points": [
+      "Một số điểm cần lưu ý khi thuyết trình:",
+      "Điểm chính: Trọng tâm",
+      "Tập trung vào điểm chính, tránh sa đà vào chi tiết.",
+      "Tổng kết những điểm chính trước khi nói và sau khi kết thúc bài thuyết trình.",
+      "Công cụ:",
+      "Sử dụng công cụ hỗ trợ nhuần nhuyễn, chính xác",
+      "Tránh nói với màn hinh mà nói với cử tọa"
+    ],
+    "core": true
+  },
+  "lt4-43": {
+    "caption": "Kỹ năng giao tiếp và thuyết trình",
+    "points": [
+      "Một số điểm cần lưu ý khi thuyết trình:",
+      "Giới hạn thời gian",
+      "Giành đủ thời gian cho các câu hỏi và nhận xét",
+      "Cần phân rõ thời gian cho từng nội dung",
+      "Kiểm soát thời gian để hoàn tất bài thuyết trình",
+      "Có quá nhiều vấn đề trong thời gian ngắn:",
+      "Đưa ra trọng tâm",
+      "Phải thử nhiều lần",
+      "Khẩn cấp: Có thể bỏ qua vài slide",
+      "Tăng tốc độ: Không bao giờ!"
+    ],
+    "core": true
+  },
+  "lt4-44": {
+    "caption": "Kỹ năng giao tiếp và thuyết trình",
+    "points": [
+      "Một số điểm cần lưu ý khi thuyết trình:",
+      "Diện mạo",
+      "phù hợp hoàn cảnh",
+      "Chiến lược trình bày",
+      "Bám sát theo đúng nội dung và thời gian thuyết trình, tránh lạc đề",
+      "Giữ đúng tiến độ  Truyền tải thông tin đơn giản và trực tiếp",
+      "Chuyển dần từ đơn giản đến phức tạp"
+    ],
+    "core": true
+  },
+  "lt4-45": {
+    "caption": "Kỹ năng giao tiếp và thuyết trình",
+    "points": [
+      "Kết luận:",
+      "Trình bày >>> hiểu vấn đề đó",
+      "Muốn chuyên nghiệp -> phải trình bày tốt",
+      "Để nâng cao kỹ năng trình bày:",
+      "Chỉ khi thực sự muốn điều đó",
+      "Và phải luyện tập nhiều",
+      "Bài tập: Làm slide trình bày một chủ đề liên quan đến ngành học của em."
+    ],
+    "core": true
+  },
+  "lt4-46": {
+    "caption": "Chương 4: Kỹ năng nghề nghiệp TMĐT",
+    "points": [
+      "4.1. Kỹ năng tự học, tự nghiên cứu",
+      "4.2. Kỹ năng giao tiếp và thuyết trình",
+      "4.3. Kỹ năng làm việc độc lập và làm việc nhóm",
+      "4.4. Kỹ năng tư duy phản biện và giải quyết vấn đề"
+    ],
+    "core": true
+  },
+  "lt4-47": {
+    "caption": "Kỹ năng làm việc độc lập và làm việc nhóm",
+    "points": [
+      "Kỹ năng làm việc độc lập",
+      "Khái niệm: Kỹ năng làm việc độc lập là khả năng tự xử lý công việc từ A đến Z, tự xác lập mục tiêu cho công việc, lập kế hoạch rõ ràng, thu thập thông tin, chuẩn bị nguồn lực, triển khai thực hiện công việc và báo cáo, lượng giá kết quả một cách độc lập và hiệu quả."
+    ],
+    "core": true
+  },
+  "lt4-48": {
+    "caption": "Kỹ năng làm việc độc lập và làm việc nhóm",
+    "points": [
+      "Kỹ năng làm việc độc lập được biểu hiện thông qua nhiều khía cạnh:",
+      "Cách học tập",
+      "Năng lực suy xét độc lập",
+      "Tư duy logic",
+      "Tính chủ động giải quyết công việc",
+      "Cách quản lí thời gian, phân chia công việc",
+      "Thái độ cầu tiến, chịu học hỏi"
+    ],
+    "core": true
+  },
+  "lt4-49": {
+    "caption": "Kỹ năng làm việc độc lập và làm việc nhóm",
+    "points": [
+      "Tầm quan trọng của làm việc độc lập:",
+      "Hạn chế mâu thuẫn không cần thiết",
+      "Gia tăng mức độ tập trung",
+      "Nâng cao hiệu quả và thành tích công việc",
+      "Phát triển được nhiều kỹ năng: lập kế hoạch, quản lý thời gian, kỷ luật cá nhân,…",
+      "Có tinh thần trách nhiệm và luôn chủ động khi được giao nhiệm vụ"
+    ],
+    "core": true
+  },
+  "lt4-50": {
+    "caption": "Kỹ năng làm việc độc lập và làm việc nhóm",
+    "points": [
+      "Kỹ năng làm việc nhóm",
+      "Khái niệm",
+      "Nhóm: một tập hợp những cá nhân (từ 2 thành viên trở lên) có thời gian làm việc với nhau, cùng nhau chia sẻ, hỗ trợ nhau để thực hiện một mục tiêu chung, những cá nhân này sẽ tương tác khi làm việc với nhau và tuân thủ các quy định chung mà nhóm đã thống nhất",
+      "Kỹ năng làm việc nhóm: Là khả năng hợp tác và tương tác hiệu quả với các thành viên khác trong một nhóm để đạt được mục tiêu chung, thường diễn ra trong các cuộc thảo luận, dự án, cuộc họp hay các hoạt động hợp tác khác. Bao gồm khả năng giao tiếp, hợp tác, thích ứng, lãnh đạo, giải quyết xung đột và nhiều khía cạnh khác liên quan đến việc làm việc trong môi trường nhóm."
+    ],
+    "core": true
+  },
+  "lt4-51": {
+    "caption": "Kỹ năng làm việc độc lập và làm việc nhóm",
+    "points": [
+      "Làm việc nhóm giúp:",
+      "Tận dụng sức mạnh của sự đa dạng",
+      "Phân chia trách nhiệm của các thành viên",
+      "Học hỏi và phát triển",
+      "Tăng cường động lực",
+      "Nâng cao chất lượng công việc"
+    ],
+    "core": true
+  },
+  "lt4-52": {
+    "caption": "Kỹ năng làm việc độc lập và làm việc nhóm",
+    "points": [
+      "Vai trò và lợi ích của làm việc nhóm:",
+      "Phát triển kỹ năng giao tiếp giữa các thành viên",
+      "Xây dựng mối quan hệ tốt đẹp với đồng nghiệp, giúp giải quyết xung đột hiệu quả. Nâng cao năng lực tổ chức công việc, tăng cường hiệu suất làm việc",
+      "Thúc đẩy sự sáng tạo và đưa ra quyết định đúng đắn",
+      "Rèn luyện tính kỷ luật"
+    ],
+    "core": true
+  },
+  "lt4-53": {
+    "caption": "Kỹ năng làm việc độc lập và làm việc nhóm",
+    "points": [
+      "Tại sao phải hình thành nhóm:",
+      "Để có thể hoàn tất những dự án lớn",
+      "Để có thể triển khai được nhiều giải pháp",
+      "Dễ phát hiện được những khiếm khuyết trong một giải pháp",
+      "Xây dựng được những quan hệ đồng nghiệp tốt với nhau nơi làm việc"
+    ],
+    "core": true
+  },
+  "lt4-54": {
+    "caption": "Kỹ năng làm việc độc lập và làm việc nhóm",
+    "points": [
+      "Lợi ích của nhóm:",
+      "Ngoài 4 lợi ích chính đã nêu, nhóm còn có một số lợi ích sau đây:",
+      "Tạo cơ hội tiếp cận nhiều quan điểm khác nhau",
+      "Phát triển những kỹ năng truyền thông, kỹ năng làm việc với con người",
+      "Phát triển khả năng suy nghĩ có phê phán và các kỹ năng đánh giá",
+      "Phát triển kỹ năng giải quyết xung đột"
+    ],
+    "core": true
+  },
+  "lt4-55": {
+    "caption": "Kỹ năng làm việc độc lập và làm việc nhóm",
+    "points": [
+      "Lợi ích của nhóm:",
+      "Tạo cơ hội tiếp cận nhiều quan điểm khác nhau",
+      "Mỗi thành viên được tiếp xúc với nhiều ý tưởng khác nhau mà các thành viên khác có",
+      "Mỗi thành viên học được nhiều cách tiếp cận vấn đề khác nhau",
+      "Phát triển những kỹ năng truyền thông, kỹ năng làm việc với con người",
+      "Học cách lắng nghe một cách tích cực và hữu hiệu những thành viên khác",
+      "Học cách diễn đạt một cách hữu hiệu",
+      "Học cách cung cấp những phản hồi chân thực đến cho các thành viên khác trong nhóm"
+    ],
+    "core": true
+  },
+  "lt4-56": {
+    "caption": "Kỹ năng làm việc độc lập và làm việc nhóm",
+    "points": [
+      "Lợi ích của nhóm:",
+      "Phát triển khả năng suy nghĩ có phê phán và các kỹ năng đánh giá",
+      "Các thành viên thường phải phê phán, đánh giá đề án",
+      "Có kỹ năng lập ra những giải pháp và những kế hoạch hữu hiệu",
+      "Phát triển kỹ năng giải quyết xung đột",
+      "Nhóm luôn luôn có những xung đột",
+      "Nhưng với sự rèn luyện đúng đắn về kỹ năng giao tiếp, các thành viên có thể học được những cách giải quyết những xung đột"
+    ],
+    "core": true
+  },
+  "lt4-57": {
+    "caption": "Kỹ năng làm việc độc lập và làm việc nhóm",
+    "points": [
+      "Hạn chế của làm việc nhóm:",
+      "Khi 1 dự án được chia thành các phần việc nhỏ, mỗi thành viên có thể không hiểu hết tất cả các vấn đề trong dự án",
+      "Một vài thành viên thích làm việc và được đánh giá độc lập",
+      "Có rủi ro cao hơn",
+      "Vài thành viên không chịu làm việc",
+      "Điểm của thành viên bị ảnh hưởng bởi điểm của nhóm",
+      "Vài thành viên có xu hướng chuyên quyền độc đoán và điều khiển tiến độ công việc",
+      "Động lực làm việc của nhóm có thể sụp đổ",
+      "Ý kiến nhóm lấn át ý kiến cá nhân"
+    ],
+    "core": true
+  },
+  "lt4-58": {
+    "caption": "Kỹ năng làm việc độc lập và làm việc nhóm",
+    "points": [
+      "Các tiêu chí để nhóm hoạt động thành công:",
+      "Có trưởng nhóm và kế hoạch làm việc cụ thể",
+      "Cần phân định trách nhiệm các thành viên và yêu cầu về kết quả mong muốn",
+      "Cần chuẩn bị trước khi họp: phân công công việc, đọc trước tài liệu, ghi chú",
+      "Tránh phàn nàn đổ lỗi, nếu cần để đến cuối buổi",
+      "Có phản hồi trước những ý kiến của thành viên nhóm và cố gắng hiểu quan điểm của họ; tránh chỉ trích, bình luận mang tính cá nhân. Cần có kỹ năng nghe.",
+      "Nếu có vấn đề xảy ra, cần giải quyết sớm để các thành viên không làm phiền nhau và nhóm",
+      "Nếu sau một thời gian, nhóm vẫn không hoạt động tốt -> chấp nhận nó, tìm trợ giúp hoặc giải tán nhóm"
+    ],
+    "core": true
+  },
+  "lt4-59": {
+    "caption": "Kỹ năng làm việc độc lập và làm việc nhóm",
+    "points": [
+      "Các câu hỏi để đánh giá nhóm:",
+      "Các thành viên của nhóm có đến dự họp đúng giờ không?",
+      "Các thành viên có chuẩn bị trước khi đến dự họp không?",
+      "Các cuộc họp có được tổ chức tốt?",
+      "Nhóm có theo đúng chương trình nghị sự của cuộc họp không?",
+      "Các thành viên có đóng góp một cách đồng đều?",
+      "Nhóm có quyết tâm thực hiện những quyết định đã đặt ra không?",
+      "Nhóm có thực hiện được những kết quả mong muốn không?"
+    ],
+    "core": true
+  },
+  "lt4-60": {
+    "caption": "Kỹ năng làm việc độc lập và làm việc nhóm",
+    "points": [
+      "Một số phần mềm hỗ trợ làm việc nhóm:",
+      "Teamviewer: sau khi cài và đăng nhập, có thể trao đổi với bạn bè qua tin nhắn hoặc truy cập vào máy tính của bạn bè khi được cấp phép",
+      "Google drive: chia sẻ tài liệu, hình ảnh",
+      "SVN: quản lý project của nhóm, cho phép các thành viên của nhóm cùng nhìn thấy mã nguồn của project, mỗi cá nhân có thể sửa đổi mã nguồn, có giải quyết xung đột khi cả 2 người cùng sửa 1 file",
+      "Microsoft Visual SourceSafe ( VSS ): quản lý mã nguồn của nhóm, tích hợp sẵn vào Visual studio"
+    ],
+    "core": true
+  },
+  "lt4-61": {
+    "caption": "Chương 4: Kỹ năng nghề nghiệp TMĐT",
+    "points": [
+      "4.1. Kỹ năng tự học, tự nghiên cứu",
+      "4.2. Kỹ năng giao tiếp và thuyết trình",
+      "4.3. Kỹ năng làm việc độc lập và làm việc nhóm",
+      "4.4. Kỹ năng tư duy phản biện và giải quyết vấn đề"
+    ],
+    "core": true
+  },
+  "lt4-62": {
+    "caption": "Kỹ năng tư duy phản biện và giải quyết vấn đề",
+    "points": [
+      "Kỹ năng tư duy phản biện",
+      "Khái niệm",
+      "Sinh học: Tư duy được hiểu là một hình thức hoạt động của hệ thần kinh thể hiện qua việc tạo ra các liên kết giữa các phần tử đã ghi nhớ được chọn lọc và kích thích chúng hoạt động để thực hiện sự nhận thức về thế giới xung quanh, định hướng cho hành vi phù hợp với môi trường sống.",
+      "Tâm lý học: Tư duy là một hiện tượng tâm lý, là hoạt động nhận thức bậc cao ở con người. Tư duy là một quá trình tâm lý phản ảnh những thuộc tính bản chất, những mối liên hệ và quan hệ bên trong, có tính chất qui luật của sự vật, hiện tượng trong hiện thực khách quan.",
+      "Triết học: Tư duy là một phạm trù để chỉ hoạt động tinh thần, trí tuệ của con người nhằm nhận thức, cải tạo thế giới hiện thực khách quan và bản thân con người thông qua hoạt động vật chất, hoạt động thực tiễn"
+    ],
+    "core": true
+  },
+  "lt4-63": {
+    "caption": "Kỹ năng tư duy phản biện và giải quyết vấn đề",
+    "points": [
+      "Tư duy phản biện (TDPB): Là loại hình, phương pháp tư duy nhằm đánh giá kết quả nhận thức, thông tin, vấn đề dựa trên cách tiếp cận, phân tích, lập luận đa chiều của chủ thể nhằm làm sáng tỏ, khẳng định tính phù hợp, chính xác nhận thức, thông tin, vấn đề.",
+      "TDPB có vai trò quan trọng trong hoạt động nhận thức, hoạt động thực tiễn cũng như trong học tập, nghiên cứu khoa học."
+    ],
+    "core": true
+  },
+  "lt4-64": {
+    "caption": "Các bước thực hiện tư duy phản biện",
+    "points": [
+      "Bước 1: Phân tích và đánh giá thông tin:",
+      "Phân tích thông tin",
+      "Đánh giá độ chính xác của thông tin",
+      "Bước 2: Nhận diện các mẫu suy nghĩ sai lầm:",
+      "Bước 3: Đề xuất và lựa chọn giải pháp:",
+      "4.4. Kỹ năng tư duy phản biện và giải quyết vấn đề"
+    ],
+    "core": true
+  },
+  "lt4-65": {
+    "caption": "Ví dụ tư duy phản biện: Đánh giá chiến lược giảm giá trong TMĐT",
+    "points": [
+      "Bối cảnh: Bạn là một nhà quản lý trong một công ty bán lẻ trực tuyến. Công ty đang đề xuất một chiến lược giảm giá nhằm thu hút khách hàng mới và gia tăng doanh thu. Tuy nhiên, bạn cần áp dụng tư duy phản biện để đánh giá liệu chiến lược này có mang lại lợi ích dài hạn hay không.",
+      "Bước 1: Phân tích và đánh giá thông tin:",
+      "Phân tích chiến lược: Xem xét chi tiết chiến lược giảm giá bao gồm mức độ giảm giá, thời gian áp dụng, và mục tiêu đối tượng khách hàng.",
+      "Đánh giá tác động: Phân tích tác động của chiến lược đến lợi nhuận, hình ảnh thương hiệu và khả năng cạnh tranh.",
+      "Bước 2: Nhận diện các mẫu suy nghĩ sai lầm:",
+      "Giả định về tăng trưởng doanh thu: Nếu không có phân tích kỹ lưỡng, có thể giả định rằng chiến lược giảm giá sẽ tự động dẫn đến tăng trưởng doanh thu mà không xem xét đến giảm giá hao phí.",
+      "Bước 3: Đề xuất và lựa chọn giải pháp:",
+      "Đề xuất các phương án thay thế: Thay vì giảm giá trực tiếp, bạn có thể đề xuất các chương trình khuyến mãi khác như tặng phẩm, dịch vụ bổ sung hoặc gói sản phẩm.",
+      "4.4. Kỹ năng tư duy phản biện và giải quyết vấn đề"
+    ],
+    "core": true
+  },
+  "lt4-66": {
+    "caption": "Kỹ năng tư duy phản biện và giải quyết vấn đề",
+    "points": [
+      "Giải quyết vấn đề",
+      "Vấn đề: được coi là những tình huống không chắc chắn hoặc mông lung khó hiểu, một cái gì đó khó kiểm soát và gây gián đoạn sự tiến triển bình thường, cũng có thể được xem là khoảng cách giữa thực tại và mong muốn.",
+      "Giải quyết vấn đề: là tìm ra một cách thức phù hợp để đạt được mục tiêu đề ra hoặc thoát khỏi những tình huống khó khăn mà chúng ta đang đối mặt nhằm chọn ra những giải pháp tối ưu, triển khai và đánh giá nhằm loại bỏ những mâu thuẫn để đạt được mục đích đề ra"
+    ],
+    "core": true
+  },
+  "lt4-67": {
+    "caption": "Kỹ năng tư duy phản biện và giải quyết vấn đề",
+    "points": [
+      "Các phương pháp chính để giải quyết vấn đề.",
+      "Phân tích vấn đề và xác định nguyên nhân.",
+      "Thu thập dữ liệu và thông tin liên quan.",
+      "Đề xuất và đánh giá các giải pháp.",
+      "Lựa chọn và thực hiện giải pháp hiệu quả."
+    ],
+    "core": true
+  },
+  "lt4-68": {
+    "caption": "Ví dụ giải quyết vấn đề: Giảm tỷ lệ bỏ giỏ hàng trên website thương mại điện tử",
+    "points": [
+      "Bối cảnh: Bạn là một nhà quản lý sản phẩm của một công ty thương mại điện tử bán quần áo trực tuyến. Gần đây, bạn nhận thấy tỷ lệ bỏ giỏ hàng (abandonment rate) trên trang web của công ty tăng cao, đặc biệt là tại bước thanh toán.",
+      "Bước 1: Phân tích vấn đề:",
+      "Thu thập dữ liệu: Bạn bắt đầu bằng việc thu thập dữ liệu về hành vi của khách hàng, bao gồm các bước họ thực hiện trên trang web trước khi bỏ giỏ hàng và các lý do họ có thể từ chối thanh toán.",
+      "Phân tích nguyên nhân: Sử dụng phương pháp Five Whys để phân tích sâu hơn về nguyên nhân gốc rễ của vấn đề. Ví dụ, bạn có thể phát hiện rằng chi phí vận chuyển cao, quá trình thanh toán phức tạp hoặc thiếu thông tin sản phẩm chi tiết có thể làm giảm sự hoàn thành giao dịch.",
+      "4.4. Kỹ năng tư duy phản biện và giải quyết vấn đề"
+    ],
+    "core": true
+  },
+  "lt4-69": {
+    "caption": "Bước 2: Đề xuất giải pháp",
+    "points": [
+      "Cải thiện trang thanh toán: Đề xuất cải thiện giao diện trang thanh toán để làm cho quá trình thanh toán nhanh chóng, thuận tiện và đơn giản hơn.",
+      "Tối ưu hóa chi phí vận chuyển: Đề xuất các chương trình giảm giá hoặc miễn phí vận chuyển cho đơn hàng có giá trị lớn hơn một mức nhất định.",
+      "Cung cấp thông tin sản phẩm rõ ràng: Đề xuất bổ sung thông tin chi tiết về sản phẩm, đánh giá từ người dùng, hình ảnh thực tế và các thông tin khác để tăng tính xác thực và niềm tin của khách hàng.",
+      "Bước 3: Thực hiện và đánh giá kết quả:",
+      "Triển khai giải pháp: Thực hiện các cải thiện được đề xuất lên trang web.",
+      "Đánh giá hiệu quả: Theo dõi các chỉ số như tỷ lệ hoàn tất thanh toán, tỷ lệ bỏ giỏ hàng sau khi triển khai các thay đổi để đánh giá hiệu quả của các giải pháp đã áp dụng",
+      "4.4. Kỹ năng tư duy phản biện và giải quyết vấn đề"
+    ],
+    "core": true
+  },
+  "lt4-70": {
+    "caption": "Chọn chủ đề liên quan đến lĩnh vực TMĐT",
+    "points": [
+      "Vận dụng kiến thức đã học về thương mại điện tử, các công nghệ chủ chốt trong ngành TMĐT và các kỹ năng làm việc để hoàn thành các việc sau:",
+      "1. Chọn chủ đề về ngành TMĐT",
+      "2. Tìm hiểu kiến thức, xây dựng kịch bản",
+      "3. Quay video giới thiệu về ngành, Khoa, Trường ĐH Phenikaa dựa trên kiến thức được học và tìm hiểu",
+      "Bài tập kết thúc chương"
+    ],
+    "core": true
+  },
+  "lt4-71": {
+    "caption": "Kỹ năng trong ngành TMĐT",
+    "points": [],
+    "core": false
+  },
+  "lt4-72": {
+    "caption": "Kỹ năng trong ngành TMĐT",
+    "points": [],
+    "core": false
+  },
+  "lt5-1": {
+    "caption": "NHẬP MÔN NGÀNH THƯƠNG MẠI ĐIỆN TỬ - ECOMMERCE",
+    "points": [
+      "NHẬP MÔN NGÀNH",
+      "THƯƠNG MẠI ĐIỆN TỬ - ECOMMERCE",
+      "TS. Nguyễn Thị Hạnh",
+      "Khoa Công nghệ số liên ngành, ĐH Phenikaa"
+    ],
+    "core": false
+  },
+  "lt5-2": {
+    "caption": "Chương1: Tổng quan về TMĐT",
+    "points": [
+      "Chương1: Tổng quan về TMĐT",
+      "Chương 2: Các công nghệ chủ chốt trong ngành TMĐT",
+      "Chương 3: Giới thiệu chương trình đào tạo TMĐT",
+      "Chương 4: Những kỹ năng cần có để học tập và phát triển nghề nghiệp TMĐT",
+      "Chương 5: Đạo đức học đường và đạo đức nghề nghiệp trong TMĐT",
+      "Chương 6: Chủ đề thực hành TMĐT",
+      "Chương 7: Đi thăm quan doanh nghiệp"
+    ],
+    "core": true
+  },
+  "lt5-3": {
+    "caption": "Chương 5: Đạo đức học đường và đạo đức nghề nghiệp TMĐT",
+    "points": [
+      "5.1 Định nghĩa đạo đức",
+      "5.2 Đạo đức trong giảng đường",
+      "5.3 Đạo đức trong doanh nghiệp"
+    ],
+    "core": true
+  },
+  "lt5-4": {
+    "caption": "Định nghĩa đạo đức",
+    "points": [
+      "Khái niệm:",
+      "Đạo đức liên quan đến các giá trị chuẩn mực của cá nhân, làm cơ sở cho sự lựa chọn và hành vi của từng cá nhân trong tình huống cụ thể. Các giá trị chuẩn mực này lại chịu ảnh hưởng của chính kiến, tôn giáo, quan niệm sống, từng giai đoạn phát triển của xã hội, v.v…",
+      "Nhìn chung, có một số chuẩn mực được đồng thuận là cần thiết cho xã hội như: trung thực, giữ lời, thẳng thắn, trung thành, quan tâm đến người khác, v.v…"
+    ],
+    "core": true
+  },
+  "lt5-5": {
+    "caption": "Định nghĩa đạo đức",
+    "points": [
+      "Các yếu tố cấu thành đạo đức:",
+      "Tính trung thực và minh bạch.",
+      "Tôn trọng quyền riêng tư và đối xử công bằng.",
+      "Trách nhiệm xã hội và sự quan tâm đến hậu quả của hành động."
+    ],
+    "core": true
+  },
+  "lt5-6": {
+    "caption": "Tầm quan trọng của đạo đức học đường",
+    "points": [
+      "Định nghĩa:",
+      "Đạo đức học đường là tập hợp các nguyên tắc, giá trị và hành vi mà cộng đồng học đường gắn kết để đảm bảo một môi trường học tập và làm việc công bằng, minh bạch và hài hòa.",
+      "Tầm quan trọng của đạo đức học đường:",
+      "Xây dựng một môi trường học tập lành mạnh và tích cực.",
+      "Tăng cường sự tôn trọng, công bằng và trách nhiệm trong các mối quan hệ học đường.",
+      "Phát triển nhân cách, giáo dục đạo đức và kỹ năng xã hội cho sinh viên, học sinh"
+    ],
+    "core": true
+  },
+  "lt5-7": {
+    "caption": "Các nguyên tắc đạo đức trong môi trường học thuật",
+    "points": [
+      "Các nguyên tắc đạo đức trong môi trường học thuật:",
+      "Trung thực và minh bạch:",
+      "Cung cấp thông tin chính xác và đầy đủ.",
+      "Tránh gian lận trong nghiên cứu và viết báo cáo.",
+      "Đảm bảo các nguồn tài liệu được trích dẫn đúng và rõ ràng",
+      "Tôn trọng quyền riêng tư và sự công bằng",
+      "Đối xử công bằng với tất cả các thành viên trong cộng đồng học thuật.",
+      "Bảo vệ thông tin cá nhân của sinh viên và nhân viên nghiên cứu.",
+      "Không phân biệt đối xử dựa trên giới tính, sắc tộc, tôn giáo hoặc nguồn gốc dân tộc."
+    ],
+    "core": true
+  },
+  "lt5-8": {
+    "caption": "Các nguyên tắc đạo đức trong môi trường học thuật",
+    "points": [
+      "Các nguyên tắc đạo đức trong môi trường học thuật:",
+      "Trách nhiệm xã hội:",
+      "Nghiên cứu và giảng dạy với trách nhiệm cao đối với cộng đồng và xã hội.",
+      "Không lợi dụng quyền lực học thuật để hành động thiếu minh bạch hoặc không công bằng.",
+      "Đóng góp vào sự phát triển bền vững của cộng đồng qua nghiên cứu và giáo dục.",
+      "Công bằng và đối xử trung thực:",
+      "Giữ sự công bằng trong đánh giá sinh viên và đồng nghiệp.",
+      "Không che giấu hoặc làm lệch kết quả nghiên cứu hoặc thí nghiệm.",
+      "Đối xử trung thực và tử tế trong giao tiếp và hành động."
+    ],
+    "core": true
+  },
+  "lt5-9": {
+    "caption": "Ví dụ: Vụ việc của Diederik Stapel",
+    "points": [
+      "Ví dụ: Vụ việc của Diederik Stapel",
+      "Người thực hiện: Diederik Stapel, một nhà tâm lý học người Hà Lan, từng là giáo sư tại các trường đại học danh tiếng.Năm: Vụ việc được phát hiện và tiết lộ vào năm 2011.",
+      "Nội dung gian lận:",
+      "Stapel đã tạo ra dữ liệu giả trong nhiều nghiên cứu về tâm lý xã hội và nhân cách. Các dữ liệu này được sử dụng để viết báo cáo và công bố các bài báo khoa học. Stapel đã báo cáo các phát hiện không có thật, làm sai lệch kết quả nghiên cứu và phân tích dữ liệu để phù hợp với những giả thuyết mà ông muốn chứng minh",
+      "Các vấn đề đạo đức trong vụ việc này:",
+      "Gian lận dữ liệu và kết quả nghiên cứu: Stapel không chỉ gian lận dữ liệu mà còn gian lận trong cách thực hiện và báo cáo các phương pháp nghiên cứu.",
+      "Thiếu trung thực và minh bạch: Hành vi của Stapel đã làm mất đi sự tin cậy và minh bạch trong lĩnh vực nghiên cứu khoa học"
+    ],
+    "core": true
+  },
+  "lt5-10": {
+    "caption": "Đạo đức nghề nghiệp TMĐT",
+    "points": [
+      "Định nghĩa:",
+      "Là sự ưu tiên các chuẩn mực đạo đức của một doanh nghiệp hay tổ chức, sao cho mọi hành vi của tổ chức phải dựa trên nền tảng đạo đức của tổ chức đó",
+      "Các chuẩn mực đạo đức có ảnh hưởng rộng khắp trong tất cả phòng, ban, bộ phận của tổ chức cho dù các bộ phận này có những chức năng hoạt động khác nhau",
+      "Tất cả nhân viên trong tổ chức cần được trang bị và hiểu rõ các chuẩn mực đạo đức của tổ chức mình để giúp họ có thể phân biệt và có những hành vi phù hợp trong những tình huống cụ thể."
+    ],
+    "core": true
+  },
+  "lt5-11": {
+    "caption": "Đạo đức nghề nghiệp TMĐT",
+    "points": [
+      "Đặc điểm của hành vi đạo đức trong hoạt động TMĐT",
+      "Trong hoạt động TMĐT, hành vi đạo đức vừa liên quan đến cá nhân",
+      "người làm TMĐT, vừa liên quan đến tổ chức nơi họ phụng sự.",
+      "Người làm TMĐT cần phải quan tâm đến đạo đức của bản thân",
+      "cũng như các giá trị đạo đức của tổ chức, nơi họ làm việc."
+    ],
+    "core": true
+  },
+  "lt5-12": {
+    "caption": "Đạo đức nghề nghiệp TMĐT",
+    "points": [
+      "Các nhân tố ảnh hưởng đến hành vi đạo đức trong hoạt động TMĐT",
+      "Đạo đức trong hoạt động thương mại điện tử được ảnh hưởng bởi nhiều yếu tố khác nhau, bao gồm cả các yếu tố nội bộ trong tổ chức và những yếu tố bên ngoài từ môi trường xung quanh. Dưới đây là một số nhân tố quan trọng ảnh hưởng đến đạo đức trong hoạt động TMĐT:",
+      "Chính sách và quy định:",
+      "Trách nhiệm xã hội và bền vững",
+      "Nhân viên và lãnh đạo",
+      "Ứng xử với khách hàng và đối tác",
+      "Công nghệ và an ninh thông tin",
+      "Thị trường và cạnh tranh"
+    ],
+    "core": true
+  },
+  "lt5-13": {
+    "caption": "Đạo đức nghề nghiệp TMĐT",
+    "points": [
+      "1) Chính sách và quy định",
+      "Quy định pháp lý: Các quy định pháp lý quy định các hành vi và hoạt động phải tuân thủ, bao gồm các quy tắc về bảo vệ người tiêu dùng, quyền riêng tư, và sự minh bạch trong giao dịch.",
+      "Chính sách nội bộ: Chính sách của tổ chức về đạo đức và phép lịch sự, như chính sách chống gian lận, bảo vệ thông tin cá nhân, và chính sách về trách nhiệm xã hội.",
+      "2) Trách nhiệm xã hội và bền vững",
+      "Tầm nhìn và giá trị của doanh nghiệp: Sự cam kết của doanh nghiệp đối với trách nhiệm xã hội và bền vững ảnh hưởng đến các quyết định về đạo đức, bao gồm cách xử lý sản phẩm tái chế, quản lý chuỗi cung ứng, và tác động đến môi trường"
+    ],
+    "core": true
+  },
+  "lt5-14": {
+    "caption": "Đạo đức nghề nghiệp TMĐT",
+    "points": [
+      "3) Nhân viên và lãnh đạo",
+      "Văn hóa tổ chức: Văn hóa tổ chức có sự ảnh hưởng mạnh mẽ đến hành vi và quyết định của cá nhân trong tổ chức. Sự lãnh đạo và sự minh bạch từ các nhà lãnh đạo là yếu tố quan trọng để tạo ra môi trường làm việc đạo đức.",
+      "Đào tạo và giáo dục: Các chương trình đào tạo về đạo đức và phép lịch sự giúp nâng cao nhận thức và hành vi đạo đức của nhân viên."
+    ],
+    "core": true
+  },
+  "lt5-15": {
+    "caption": "Đạo đức nghề nghiệp TMĐT",
+    "points": [
+      "4) Ứng xử với khách hàng và đối tác",
+      "Tôn trọng khách hàng: Cách đối xử và phục vụ khách hàng, bao gồm sự minh bạch về sản phẩm và dịch vụ, độ tin cậy trong giao dịch và xử lý khiếu nại.",
+      "Hợp tác với đối tác: Đối xử công bằng và trung thực trong các mối quan hệ với đối tác kinh doanh và nhà cung cấp."
+    ],
+    "core": true
+  },
+  "lt5-16": {
+    "caption": "Đạo đức nghề nghiệp TMĐT",
+    "points": [
+      "5) Công nghệ và an ninh thông tin",
+      "Bảo vệ thông tin cá nhân: Biện pháp bảo vệ thông tin cá nhân và tránh sự xâm nhập, lộ thông tin từ các cuộc tấn công mạng.",
+      "Phòng ngừa gian lận: Sử dụng công nghệ để phát hiện và ngăn chặn các hành vi gian lận, bao gồm gian lận tài khoản và gian lận thanh toán.",
+      "6) Thị trường và cạnh tranh",
+      "Cạnh tranh công bằng: Sự cạnh tranh lành mạnh và không bất công ảnh hưởng đến các quyết định về giá cả, chất lượng sản phẩm và dịch vụ, cũng như sự tôn trọng đối với quyền sở hữu trí tuệ."
+    ],
+    "core": true
+  },
+  "lt5-17": {
+    "caption": "Đạo đức nghề nghiệp TMĐT",
+    "points": [
+      "Mối quan hệ giữa đạo đức với các vai trò của người làm TMĐT:",
+      "Người bán hàng",
+      "Người mua hàng",
+      "Quản lý sản phẩm và dịch vụ",
+      "Phát triển kinh doanh và marketing",
+      "Quản lý dữ liệu và an ninh thông tin",
+      "Quản lý vận hành và dịch vụ khách hàng"
+    ],
+    "core": true
+  },
+  "lt5-18": {
+    "caption": "Đạo đức nghề nghiệp TMĐT",
+    "points": [
+      "Mối quan hệ giữa đạo đức với các vai trò của người làm TMĐT:",
+      "Người bán hàng:",
+      "Minh bạch và trung thực: Người bán hàng cần đảm bảo các thông tin về sản phẩm và dịch vụ là chính xác và minh bạch. Việc cung cấp thông tin sai lệch hoặc gian lận có thể dẫn đến việc mất lòng tin từ phía khách hàng và có thể dẫn đến hậu quả pháp lý.",
+      "Đảm bảo chất lượng: Đạo đức yêu cầu người bán hàng cung cấp sản phẩm và dịch vụ chất lượng, phù hợp với những gì đã được quảng cáo và cam kết. Đây là cơ sở để xây dựng sự tin tưởng lâu dài từ phía khách hàng.",
+      "Tôn trọng quyền lợi của khách hàng: Đạo đức còn yêu cầu người bán hàng phải tôn trọng quyền lợi và mong muốn của khách hàng, không áp đặt hay lừa đảo trong quá trình bán hàng."
+    ],
+    "core": true
+  },
+  "lt5-19": {
+    "caption": "Đạo đức nghề nghiệp TMĐT",
+    "points": [
+      "Mối quan hệ giữa đạo đức với các vai trò của người làm TMĐT:",
+      "2. Người mua hàng :",
+      "Trung thực và công bằng: Người mua hàng cũng cần tuân thủ các nguyên tắc đạo đức, bao gồm trung thực và công bằng trong các giao dịch mua sắm. Điều này bao gồm việc không gian lận về thông tin cá nhân, yêu cầu và cam kết.",
+      "Tôn trọng quyền lợi của người bán hàng: Đạo đức yêu cầu người mua hàng phải tôn trọng quyền lợi và sự phát triển bền vững của doanh nghiệp bán hàng. Việc thanh toán đúng hạn và đánh giá sản phẩm một cách khách quan."
+    ],
+    "core": true
+  },
+  "lt5-20": {
+    "caption": "Đạo đức nghề nghiệp TMĐT",
+    "points": [
+      "Mối quan hệ giữa đạo đức với các vai trò của người làm TMĐT:",
+      "3. Nhà quản lý sản phẩm và dịch vụ",
+      "Minh bạch và chất lượng: Đạo đức yêu cầu các nhà quản lý sản phẩm và dịch vụ phải cung cấp thông tin minh bạch về sản phẩm và dịch vụ cho khách hàng. Họ phải cam kết về chất lượng sản phẩm, đảm bảo các thông tin quảng cáo và mô tả là chính xác và khách quan.",
+      "Đáp ứng nhu cầu khách hàng: Những người quản lý sản phẩm và dịch vụ cần phải tôn trọng và đáp ứng nhu cầu thực của khách hàng một cách trung thực. Điều này bao gồm việc không đưa ra các cam kết không thể thực hiện và không sử dụng các chiêu trò gian lận để thu hút khách hàng."
+    ],
+    "core": true
+  },
+  "lt5-21": {
+    "caption": "Đạo đức nghề nghiệp TMĐT",
+    "points": [
+      "Mối quan hệ giữa đạo đức với các vai trò của người làm TMĐT:",
+      "4. Cán bộ phát triển kinh doanh và marketing",
+      "Tôn trọng quyền lợi của người tiêu dùng: Trong vai trò phát triển kinh doanh và marketing, đạo đức đòi hỏi các chuyên gia phải tôn trọng quyền lợi và sự tin tưởng của người tiêu dùng. Họ phải sử dụng các phương pháp quảng cáo và marketing công bằng, không dùng những chiêu trò lừa đảo hoặc mê hoặc để tăng doanh số.",
+      "Minh bạch và tính minh bạch: Các hoạt động marketing và quảng cáo cần tuân thủ các nguyên tắc minh bạch và tính chính xác. Điều này giúp ngăn ngừa sự nhầm lẫn và tăng cường niềm tin từ phía khách hàng."
+    ],
+    "core": true
+  },
+  "lt5-22": {
+    "caption": "Đạo đức nghề nghiệp TMĐT",
+    "points": [
+      "Mối quan hệ giữa đạo đức với các vai trò của người làm TMĐT:",
+      "5. Cán bộ quản lý dữ liệu và an ninh thông tin",
+      "Bảo vệ thông tin cá nhân: Đạo đức yêu cầu các chuyên gia quản lý dữ liệu và an ninh thông tin phải bảo vệ thông tin cá nhân của người tiêu dùng. Họ không được phép sử dụng hoặc chia sẻ thông tin cá nhân một cách trái phép hoặc không được sự đồng ý của người dùng.",
+      "Phòng ngừa gian lận và tấn công mạng: Các chuyên gia an ninh thông tin cần phải đảm bảo hệ thống mạng và dữ liệu được bảo mật, ngăn chặn các hành vi gian lận và tấn công mạng có thể gây thiệt hại đến khách hàng và doanh nghiệp."
+    ],
+    "core": true
+  },
+  "lt5-23": {
+    "caption": "Đạo đức nghề nghiệp TMĐT",
+    "points": [
+      "Mối quan hệ giữa đạo đức với các vai trò của người làm TMĐT:",
+      "6. Quản lý vận hành và dịch vụ khách hàng",
+      "Trung thực và chuyên nghiệp: Trong quản lý vận hành và dịch vụ khách hàng, đạo đức yêu cầu các chuyên gia phải hành xử trung thực và chuyên nghiệp với khách hàng. Họ cần cung cấp các dịch vụ chất lượng và đảm bảo sự hài lòng của khách hàng một cách công bằng và trung thực.",
+      "Giải quyết tranh chấp và đáp ứng khiếu nại: Các nhân viên quản lý vận hành và dịch vụ khách hàng cần giải quyết các tranh chấp và khiếu nại từ khách hàng một cách công bằng và nhanh chóng, đồng thời giữ vững sự tôn trọng và sự tin tưởng từ phía khách hàng."
+    ],
+    "core": true
+  },
+  "lt5-24": {
+    "caption": "Đạo đức nghề nghiệp TMĐT",
+    "points": [
+      "Xây dựng quy tắc đạo đức nghề nghiệp TMĐT:",
+      "Trung thực và minh bạch: Các doanh nghiệp thương mại điện tử nên cung cấp thông tin chính xác về sản phẩm và dịch vụ, giá cả và các điều khoản mua bán. Không được đưa ra thông tin đánh lừa hoặc gây hiểu lầm cho người tiêu dùng.",
+      "Bảo vệ thông tin cá nhân: Các doanh nghiệp phải tuân thủ các quy định về bảo vệ thông tin cá nhân của người dùng. Việc thu thập và sử dụng thông tin cá nhân phải được sự đồng ý của người tiêu dùng và chỉ sử dụng cho mục đích rõ ràng đã được thông báo trước.",
+      "Chính sách hoàn trả và đổi trả: Các doanh nghiệp cần có chính sách rõ ràng về hoàn trả và đổi trả hàng hóa, đảm bảo quyền lợi hợp pháp của người tiêu dùng khi mua hàng trực tuyến."
+    ],
+    "core": true
+  },
+  "lt5-25": {
+    "caption": "Đạo đức nghề nghiệp TMĐT",
+    "points": [
+      "Xây dựng quy tắc đạo đức nghề nghiệp TMĐT:",
+      "4. Chống gian lận và giả mạo: Doanh nghiệp phải hạn chế các hành vi gian lận như spam, lừa đảo, giả mạo thông tin sản phẩm hoặc dịch vụ.",
+      "5. Đạo đức về thanh toán: Các doanh nghiệp nên bảo vệ thông tin thanh toán của khách hàng, sử dụng các phương thức thanh toán an toàn và tuân thủ các quy định pháp luật về thanh toán điện tử.",
+      "6. Tôn trọng quyền sở hữu trí tuệ: Các doanh nghiệp cần tôn trọng và bảo vệ quyền sở hữu trí tuệ của bên thứ ba, đặc biệt là khi sử dụng hình ảnh, tài liệu và thông tin có bản quyền."
+    ],
+    "core": true
+  },
+  "lt5-26": {
+    "caption": "Đạo đức nghề nghiệp TMĐT",
+    "points": [
+      "Xây dựng quy tắc đạo đức nghề nghiệp TMĐT:",
+      "7. Trách nhiệm xã hội: Các doanh nghiệp thương mại điện tử cần chấp hành các quy định xã hội, đóng góp tích cực vào cộng đồng và giải quyết các vấn đề xã hội một cách có trách nhiệm.",
+      "8.Tuân thủ pháp luật: Cuối cùng, các doanh nghiệp phải tuân thủ các quy định pháp luật liên quan đến thương mại điện tử, bao gồm cả quy định về quảng cáo, bảo vệ người tiêu dùng và bảo vệ thông tin cá nhân.",
+      "Kết luận: Bộ quy tắc này không chỉ giúp bảo vệ quyền lợi của người tiêu dùng mà còn giúp tạo ra môi trường làm việc công bằng và minh bạch trong ngành thương mại điện tử. Việc áp dụng và thúc đẩy tuân thủ các nguyên tắc này sẽ nâng cao uy tín của các doanh nghiệp và hỗ trợ sự phát triển bền vững của nền kinh tế số."
+    ],
+    "core": true
+  },
+  "lt5-27": {
+    "caption": "Bài tập về đạo đức giảng đường",
+    "points": [
+      "Tình huống: Trong lớp học, sinh viên A đã hoàn thành một bài luận văn và đang chuẩn bị bảo vệ. Sinh viên B, người bạn của A, đã có bài luận văn khá tương đồng với bài của A, và cả hai đã thảo luận và chia sẻ ý tưởng với nhau trong quá trình viết bài.",
+      "Tình huống: Sinh viên A đang viết một luận văn nghiên cứu và sử dụng một bài báo khoa học đã được công bố của một nhà nghiên cứu nổi tiếng. Sinh viên A đã trích dẫn một số dẫn chứng và ý tưởng từ bài báo này nhưng không đưa ra trích dẫn hoặc chỉ định nguồn gốc chính xác.",
+      "Yêu cầu: Sinh viên hãy phân tích tình huống và đưa ra phương pháp để giải quyết tình huống trên"
+    ],
+    "core": true
+  },
+  "lt5-28": {
+    "caption": "Bài tập về đạo đức nghề nghiệp",
+    "points": [
+      "Tình huống: Một khách hàng đã mua sản phẩm trực tuyến nhưng nhận được sản phẩm bị hỏng hoặc không đúng như mô tả trên website. Khách hàng gửi khiếu nại và yêu cầu đổi trả hoặc hoàn tiền.",
+      "Tình huống: Một doanh nghiệp thương mại điện tử thu thập thông tin cá nhân của khách hàng như tên, địa chỉ, thông tin thanh toán. Họ phải bảo vệ thông tin này và chỉ sử dụng cho mục đích được đồng ý",
+      "Tình huống: Một doanh nghiệp thực hiện chiến dịch quảng cáo trên mạng xã hội cho một sản phẩm, nhưng nội dung quảng cáo có thể gây hiểu lầm hoặc không chính xác về tính năng của sản phẩm",
+      "Yêu cầu: Sinh viên hãy phân tích tình huống và đưa ra phương pháp để giải quyết tình huống trên"
+    ],
+    "core": true
+  },
+  "lt5-29": {
+    "caption": "Đạo đức học đường và nghề nghiệp",
+    "points": [],
+    "core": false
+  },
+  "lt5-30": {
+    "caption": "Đạo đức học đường và nghề nghiệp",
+    "points": [],
+    "core": false
+  },
+  "th1-1": {
+    "caption": "Buổi 1: Tổng Quan",
+    "points": [
+      "Nhập môn Generative AI & Gemini Advanced",
+      "Khám phá sức mạnh của AI tạo sinh trong kỷ nguyên số. Hướng dẫn toàn diện dành cho sinh viên."
+    ],
+    "core": false
+  },
+  "th1-2": {
+    "caption": "Phần 1: Tổng quan về Generative AI",
+    "points": [
+      "Hiểu đúng về bản chất và tiềm năng của công nghệ"
+    ],
+    "core": true
+  },
+  "th1-3": {
+    "caption": "Cơ Chế Hoạt Động",
+    "points": [
+      "Generative AI (AI tạo sinh) là một loại trí tuệ nhân tạo có khả năng tạo ra nội dung mới - bao gồm văn bản, hình ảnh, âm thanh và video - dựa trên dữ liệu đã được huấn luyện, thay vì chỉ phân tích dữ liệu cũ.",
+      "Cơ Chế Hoạt Động",
+      "Sử dụng các mô hình học sâu (Deep Learning) và mạng nơ-ron để nhận diện các quy luật trong dữ liệu, từ đó dự đoán và \"sáng tạo\" ra các thông tin mới có cấu trúc tương tự.",
+      "Generative AI là gì?"
+    ],
+    "core": true
+  },
+  "th1-4": {
+    "caption": "AI Truyền thống (Discriminative AI)",
+    "points": [
+      "Generative AI:",
+      "Chức năng chính: Phân loại, Dự đoán, Phân tích.",
+      "Ví dụ: Hệ thống gợi ý của Netflix, bộ lọc spam Gmail.",
+      "Đầu ra: Nhãn dán, Điểm số, Quyết định (Yes/No).",
+      "Chức năng chính: Sáng tạo, Tổng hợp, Mở rộng.",
+      "Ví dụ: Gemini, ChatGPT, Midjourney.",
+      "Đầu ra: Bài văn, Mã code, Hình ảnh nghệ thuật.",
+      "AI Truyền thống vs. Generative AI"
+    ],
+    "core": true
+  },
+  "th1-5": {
+    "caption": "Tại sao GenAI quan trọng ngay lúc này",
+    "points": [
+      "Tăng tốc năng suất: Tự động hóa các tác vụ lặp đi lặp lại như viết email, tóm tắt tài liệu, giúp con người tập trung vào tư duy chiến lược.",
+      "Bình dân hóa sáng tạo: Bất kỳ ai cũng có thể tạo ra hình ảnh, video chất lượng cao mà không cần kỹ năng chuyên môn sâu.",
+      "Trợ lý cá nhân hóa: Khả năng học hỏi và thích nghi theo phong cách của từng người dùng, hỗ trợ học tập và làm việc 24/7."
+    ],
+    "core": true
+  },
+  "th1-6": {
+    "caption": "Phần 2: Hệ sinh thái Google AI",
+    "points": [
+      "Làm quen với gia đình mô hình Gemini"
+    ],
+    "core": true
+  },
+  "th1-7": {
+    "caption": "Gemini Nano",
+    "points": [
+      "Phiên bản nhỏ gọn nhất, tối ưu để chạy trực tiếp trên thiết bị di động (on-device) như Pixel 8, Galaxy S24 mà không cần internet.",
+      "Gemini Pro",
+      "Mô hình cân bằng nhất, dùng cho đa số các tác vụ. Đây là phiên bản miễn phí bạn sử dụng hàng ngày trên gemini.google.com.",
+      "Gemini Ultra",
+      "Mô hình mạnh mẽ nhất, dành cho các tác vụ cực kỳ phức tạp về lý luận, lập trình và sáng tạo. Có trong gói Gemini Advanced.",
+      "Các phiên bản mô hình Gemini"
+    ],
+    "core": true
+  },
+  "th1-8": {
+    "caption": "Tính năng",
+    "points": [
+      "Gemini Ultra / 1.5 Pro",
+      "So sánh: Free vs. Advanced"
+    ],
+    "core": true
+  },
+  "th1-9": {
+    "caption": "Phần 3: Bắt đầu với Gemini",
+    "points": [
+      "Thiết lập tài khoản và làm quen giao diện"
+    ],
+    "core": true
+  },
+  "th1-10": {
+    "caption": "Truy cập",
+    "points": [
+      "Vào trang web gemini.google.com và đăng nhập bằng tài khoản Google cá nhân của bạn.",
+      "Nâng cấp",
+      "Nhấn vào menu và chọn \"Upgrade to Gemini Advanced\". Google thường tặng 1-2 tháng dùng thử miễn phí.",
+      "Xác nhận",
+      "Liên kết phương thức thanh toán (Visa/Mastercard/MoMo) để kích hoạt gói Google One AI Premium.",
+      "Quy trình đăng ký Gemini Advanced"
+    ],
+    "core": true
+  },
+  "th1-11": {
+    "caption": "Sidebar: Quản lý lịch sử chat và ghim các đoạn hội thoại quan trọng",
+    "points": [
+      "Cửa sổ chat: Nơi nhập câu lệnh (prompt) và nhận phản hồi.",
+      "Upload: Tải lên hình ảnh, PDF, CSV để AI phân tích.",
+      "Voice: Nhập liệu bằng giọng nói.",
+      "Drafts: Xem các phiên bản trả lời khác nhau của AI.",
+      "Giao diện làm việc"
+    ],
+    "core": true
+  },
+  "th1-12": {
+    "caption": "Google Workspace",
+    "points": [
+      "Tìm kiếm và tóm tắt thông tin trực tiếp từ Gmail, Docs và Drive cá nhân của bạn.",
+      "Google Maps & Flights",
+      "Lập kế hoạch du lịch, tìm chuyến bay và khách sạn theo thời gian thực.",
+      "YouTube",
+      "Hỏi đáp và tìm kiếm nội dung cụ thể bên trong các video YouTube mà không cần xem hết.",
+      "Tính năng mở rộng (Extensions)"
+    ],
+    "core": true
+  },
+  "th1-13": {
+    "caption": "Phần 4: Tư duy làm việc với AI",
+    "points": [
+      "AI là công cụ, bạn là người điều khiển"
+    ],
+    "core": true
+  },
+  "th1-14": {
+    "caption": "Một sai lầm phổ biến là giao phó toàn bộ công việc cho AI (Autopilot)",
+    "points": [
+      "Tư duy đúng (Copilot):",
+      "Bạn là phi cơ trưởng: Đặt mục tiêu, kiểm soát hướng đi.",
+      "AI là phi cơ phó: Hỗ trợ điều hướng, xử lý số liệu, đề xuất phương án.",
+      "Kết quả cuối cùng phải do con người chịu trách nhiệm.",
+      "AI là Copilot, không phải Autopilot"
+    ],
+    "core": true
+  },
+  "th1-15": {
+    "caption": "Đạo đức & Xác thực thông tin",
+    "points": [
+      "Hallucination (Ảo giác): AI có thể tự tin đưa ra thông tin sai lệch hoặc bịa đặt trích dẫn. Luôn luôn kiểm chứng (Double-check).",
+      "Tính bảo mật: Không nhập thông tin cá nhân nhạy cảm, mật khẩu hoặc dữ liệu bí mật của công ty lên cửa sổ chat công khai.",
+      "Sử dụng nút \"G\": Gemini có nút chữ G bên dưới câu trả lời để kiểm tra chéo thông tin với Google Search."
+    ],
+    "core": true
+  },
+  "th1-16": {
+    "caption": "Phần 5: Bài tập thực hành",
+    "points": [
+      "Trải nghiệm tương tác đầu tiên với Gemini"
+    ],
+    "core": true
+  },
+  "th1-17": {
+    "caption": "Hãy mở Gemini và thử nhập câu lệnh sau",
+    "points": [
+      "Sau khi nhận kết quả, hãy thử hỏi thêm: \"Hãy lập cho tôi một lộ trình học tập 3 tháng để bắt đầu với xu hướng thứ nhất.\"",
+      "Thử nghiệm Prompt đầu tiên"
+    ],
+    "core": true
+  },
+  "th1-18": {
+    "caption": "Kiến thức cốt lõi",
+    "points": [
+      "Hành động tiếp theo",
+      "Hiểu sự khác biệt giữa AI truyền thống (phân tích) và GenAI (sáng tạo).",
+      "Nắm rõ hệ sinh thái Gemini: Nano, Pro, Ultra.",
+      "Tư duy \"Copilot\": Sử dụng AI như trợ lý, không phụ thuộc hoàn toàn.",
+      "Hoàn tất đăng ký tài khoản Gemini.",
+      "Cài đặt App Gemini trên điện thoại (nếu có).",
+      "Chuẩn bị cho Buổi 2: Khám phá Google Labs & các công cụ AI sáng tạo khác.",
+      "Tổng kết buổi 1"
+    ],
+    "core": true
+  },
+  "th1-19": {
+    "caption": "Hỏi & Đáp",
+    "points": [],
+    "core": false
+  },
+  "th1-20": {
+    "caption": "Image Sources",
+    "points": [
+      "Image Sources"
+    ],
+    "core": false
+  },
+  "th1-21": {
+    "caption": "https://cuq-ulster.edu.qa/wp-content/uploads/2025/06/WhatsApp-Image-2025-06-26-at-8.50.42-AM-scaled.jpeg",
+    "points": [
+      "Image Sources"
+    ],
+    "core": false
+  },
+  "th2-1": {
+    "caption": "Sáng tạo",
+    "points": [
+      "không giới hạn",
+      "với Google Labs",
+      "Khám phá \"Sandbox\" công nghệ - Nơi ý tưởng điên rồ trở thành hiện thực."
+    ],
+    "core": false
+  },
+  "th2-2": {
+    "caption": "Google Labs là gì",
+    "points": [
+      "Một \"Sandbox\" Công Nghệ",
+      "Hãy tưởng tượng một sân chơi cát (sandbox) nơi Google thử nghiệm những công nghệ AI mới nhất, sơ khai nhất. Nó chưa hoàn hảo, nhưng nó mới mẻ và đầy tiềm năng.",
+      "Vườn ươm ý tưởng",
+      "Nơi các kỹ sư và người dùng cùng nhau khám phá biên giới của AI. Bạn không chỉ là người dùng, bạn là người thử nghiệm (tester) đầu tiên."
+    ],
+    "core": true
+  },
+  "th2-3": {
+    "caption": "Tại sao lại có Labs",
+    "points": [
+      "Tốc độ đổi mới: Đưa công nghệ đến tay người dùng nhanh hơn thay vì chờ đợi hoàn hảo.",
+      "Vòng lặp phản hồi: Google cần biết bạn thích gì, ghét gì để cải thiện sản phẩm trước khi ra mắt chính thức.",
+      "Tinh thần \"Dám thử\": Khuyến khích văn hóa chấp nhận rủi ro và sai sót để tìm ra đột phá."
+    ],
+    "core": true
+  },
+  "th2-4": {
+    "caption": "Tại sao sinh viên nên quan tâm",
+    "points": [
+      "Tư duy mở",
+      "Sinh viên là nhóm đối tượng có sự tò mò và khả năng thích nghi cao nhất với công nghệ mới.",
+      "Công cụ miễn phí",
+      "Hầu hết các tool trong Labs đều miễn phí thử nghiệm, là cơ hội tuyệt vời để sáng tạo mà không tốn kém.",
+      "Kỹ năng tương lai",
+      "Làm quen với AI sớm giúp bạn có lợi thế cạnh tranh lớn khi ra trường."
+    ],
+    "core": true
+  },
+  "th2-5": {
+    "caption": "Khám Phá Công Cụ",
+    "points": [
+      "Đi sâu vào những \"đồ chơi\" thú vị nhất trong Google Labs hiện nay"
+    ],
+    "core": true
+  },
+  "th2-6": {
+    "caption": "Tool #1: Whisk (Image FX)",
+    "points": [
+      "Sáng tạo hình ảnh không cần vẽ",
+      "Whisk là một công cụ \"remix\" hình ảnh cực mạnh. Thay vì chỉ gõ prompt (câu lệnh), bạn có thể tải lên các hình ảnh tham chiếu để AI hiểu chính xác bạn muốn gì.",
+      "Điểm đặc biệt: Khả năng kiểm soát phong cách (style) và bố cục (composition) vượt trội so với các công cụ tạo ảnh thông thường."
+    ],
+    "core": true
+  },
+  "th2-7": {
+    "caption": "Bí mật bên trong: Nano Banana",
+    "points": [
+      "Sức mạnh từ Gemini",
+      "Whisk được vận hành bởi các mô hình tạo sinh ảnh tiên tiến của Google (thường được cộng đồng gọi vui là \"Nano Banana\" hay chính xác là Gemini Flash Image model). Tốc độ xử lý cực nhanh cho phép bạn thử nghiệm hàng chục ý tưởng chỉ trong vài phút.",
+      "Cách dùng (Demo nhanh)",
+      "Upload Subject: Tải ảnh đối tượng chính (ví dụ: con mèo của bạn).",
+      "Upload Style: Tải ảnh phong cách (ví dụ: tranh sơn dầu Van Gogh).",
+      "Prompt: Gõ thêm \"đang bay trong vũ trụ\".",
+      "Kết quả: Con mèo của bạn, phong cách Van Gogh, đang bay!"
+    ],
+    "core": true
+  },
+  "th2-8": {
+    "caption": "Tool #2: NotebookLM",
+    "points": [
+      "Trợ lý nghiên cứu tối thượng",
+      "NotebookLM không chỉ là một chatbot. Nó là một AI được \"grounding\" (neo đậu) vào chính tài liệu của BẠN.",
+      "Bạn tải lên PDF giáo trình, slide bài giảng, ghi chú... và NotebookLM sẽ trở thành chuyên gia về chính những tài liệu đó, trả lời câu hỏi chính xác mà không \"chém gió\" (hallucinate)."
+    ],
+    "core": true
+  },
+  "th2-9": {
+    "caption": "Tính năng \"Killer\": Audio Overview",
+    "points": [
+      "Biến tài liệu thành Podcast",
+      "Đây là tính năng gây bão nhất hiện nay. Chỉ cần 1 click, NotebookLM sẽ tạo ra một đoạn hội thoại (podcast) giữa hai AI host, thảo luận sôi nổi về nội dung tài liệu của bạn.",
+      "Nghe bài giảng khi đang đi xe bus.",
+      "Hiểu nhanh ý chính qua cuộc trò chuyện tự nhiên.",
+      "Giọng đọc cực kỳ cảm xúc và chân thực."
+    ],
+    "core": true
+  },
+  "th2-10": {
+    "caption": "Tool #3: MusicFX",
+    "points": [
+      "Nhạc sĩ AI của riêng bạn",
+      "Bạn muốn một đoạn nhạc \"Lo-fi chill hop kết hợp tiếng sáo trúc\"? MusicFX sẽ tạo ra nó trong tích tắc.",
+      "DJ Mode: Cho phép bạn phối khí, thay đổi nhịp điệu (tempo), nhạc cụ trực tiếp trên giao diện như một DJ chuyên nghiệp. Tuyệt vời để làm nhạc nền cho video TikTok hay thuyết trình."
+    ],
+    "core": true
+  },
+  "th2-11": {
+    "caption": "Tool #4: GenType",
+    "points": [
+      "Bảng chữ cái \"độc nhất vô nhị\"",
+      "GenType cho phép bạn tạo ra cả một bộ font chữ từ... bất cứ thứ gì.",
+      "Cực hữu ích cho việc thiết kế poster, banner sự kiện cần sự phá cách.",
+      "Chữ cái làm từ dây cáp điện? Có.",
+      "Chữ cái làm từ rau củ quả? Có.",
+      "Chữ cái làm từ khói? Có luôn."
+    ],
+    "core": true
+  },
+  "th2-12": {
+    "caption": "Tool #5: Food Mood",
+    "points": [
+      "Đầu bếp AI ngẫu hứng",
+      "Bạn chọn 2 quốc gia (ví dụ: Việt Nam và Ý). Food Mood sẽ sáng tạo ra một món ăn \"fusion\" kết hợp ẩm thực 2 nước này, kèm theo cả hình ảnh và công thức.",
+      "Ví dụ: \"Phở Pizza\" hay \"Spaghetti Bún Chả\". Một cách tuyệt vời để tìm cảm hứng nấu ăn hoặc chỉ đơn giản là giải trí với bạn bè."
+    ],
+    "core": true
+  },
+  "th2-13": {
+    "caption": "Tool #6: Say What You See",
+    "points": [
+      "Luyện mắt",
+      "Google đưa cho bạn một bức ảnh do AI tạo ra.",
+      "Luyện Prompt",
+      "Nhiệm vụ của bạn là viết mô tả (prompt) sao cho AI tạo ra bức ảnh giống hệt ảnh gốc.",
+      "Lên trình",
+      "Qua game này, bạn sẽ học được cách máy tính \"nhìn\" và hiểu ngôn ngữ, từ đó viết prompt chuẩn xác hơn."
+    ],
+    "core": true
+  },
+  "th2-14": {
+    "caption": "Tool #7: Mixboard",
+    "points": [
+      "Bảng ý tưởng (Moodboard) tốc độ cao",
+      "Dành cho dân thiết kế, kiến trúc hay tổ chức sự kiện. Mixboard giúp bạn gom nhặt ý tưởng, phối màu, sắp xếp bố cục trên một bảng trắng vô hạn.",
+      "AI sẽ tự động gợi ý các hình ảnh, texture, palette màu phù hợp với vibe bạn đang xây dựng."
+    ],
+    "core": true
+  },
+  "th2-15": {
+    "caption": "Ứng Dụng Thực Tế",
+    "points": [
+      "Không chỉ để chơi, hãy dùng Labs để bứt phá"
+    ],
+    "core": true
+  },
+  "th2-16": {
+    "caption": "Brainstorming Ý Tưởng",
+    "points": [
+      "Bí tắc? Đã có Labs lo!",
+      "Dùng Mixboard để trực quan hóa ý tưởng dự án nhóm.",
+      "Dùng NotebookLM để tóm tắt nhanh hàng đống tài liệu tham khảo, tìm ra các lỗ hổng kiến thức.",
+      "Đừng bắt đầu từ trang giấy trắng, hãy bắt đầu từ một gợi ý của AI."
+    ],
+    "core": true
+  },
+  "th2-17": {
+    "caption": "Cảm Hứng Nghệ Thuật",
+    "points": [
+      "Phá vỡ lối mòn",
+      "Thử kết hợp những phong cách đối lập trong Whisk (ví dụ: Cyberpunk + Tranh Đông Hồ) để tìm ra ngôn ngữ thiết kế mới.",
+      "Typography",
+      "Tạo tiêu đề bài thuyết trình cực chất với GenType mà không cần mở Photoshop."
+    ],
+    "core": true
+  },
+  "th2-18": {
+    "caption": "Hack năng suất học tập",
+    "points": [
+      "Ôn thi cấp tốc",
+      "Ném toàn bộ slide bài giảng của cả kỳ vào NotebookLM. Yêu cầu nó tạo ra bộ câu hỏi trắc nghiệm (Quiz) để tự kiểm tra kiến thức.",
+      "Nghe bài giảng thụ động",
+      "Biến tài liệu ôn thi thành Audio Overview và nghe trong lúc đi bộ, tập gym hay nấu ăn. Tiết kiệm thời gian, tăng khả năng ghi nhớ."
+    ],
+    "core": true
+  },
+  "th2-19": {
+    "caption": "Tư Duy \"Test & Learn\"",
+    "points": [
+      "Dám sai để sáng tạo"
+    ],
+    "core": true
+  },
+  "th2-20": {
+    "caption": "Đừng sợ \"Hỏng\"",
+    "points": [
+      "Fail Fast, Learn Faster",
+      "Các công cụ trong Labs thường xuyên có lỗi (bug) hoặc đưa ra kết quả kỳ quặc. Đừng nản lòng!",
+      "Đó chính là bản chất của sự đổi mới. Mỗi lần AI làm sai là một lần bạn hiểu hơn về cách nó vận hành và giới hạn của nó."
+    ],
+    "core": true
+  },
+  "th2-21": {
+    "caption": "Quyền lực của Feedback",
+    "points": [
+      "Report Lỗi",
+      "Thấy AI nói sai? Report ngay. Bạn đang giúp AI thông minh hơn cho cả cộng đồng.",
+      "Góp ý tính năng",
+      "Rất nhiều tính năng của Google hiện nay đến từ ý tưởng của người dùng Labs.",
+      "Cộng đồng",
+      "Tham gia các nhóm Discord hoặc forum của Google Labs để chia sẻ \"kết quả điên rồ\" của bạn."
+    ],
+    "core": true
+  },
+  "th2-22": {
+    "caption": "Hoạt Động Thực Hành",
+    "points": [
+      "\"The 5-Minute Remix\"",
+      "1. Mở Food Mood hoặc Whisk.",
+      "2. Tạo một sản phẩm kết hợp 2 thứ không liên quan nhất (VD: Sushi kẹp Chocolate).",
+      "3. Chia sẻ kết quả và đặt tên thật kêu cho tác phẩm của bạn!"
+    ],
+    "core": true
+  },
+  "th2-23": {
+    "caption": "Q & A",
+    "points": [],
+    "core": false
+  },
+  "th2-24": {
+    "caption": "Image Sources",
+    "points": [],
+    "core": false
+  },
+  "th2-25": {
+    "caption": "Image Sources",
+    "points": [],
+    "core": false
+  },
+  "th3-1": {
+    "caption": "Phân tích dữ liệu &",
+    "points": [
+      "Tư duy phản biện",
+      "Với NotebookLM",
+      "Tiếp cận Grounded AI trong nghiên cứu học thuật và chuyên nghiệp"
+    ],
+    "core": false
+  },
+  "th3-2": {
+    "caption": "Nội dung chính",
+    "points": [
+      "Vấn đề của LLM",
+      "Hiện tượng \"ảo giác\" và rủi ro trong phân tích dữ liệu chuyên sâu.",
+      "Giải pháp NotebookLM",
+      "Khái niệm \"Grounded AI\" và kiến trúc RAG cơ bản.",
+      "Quy trình làm việc",
+      "Từ upload tài liệu đến trích xuất thông tin chính xác.",
+      "Tư duy phản biện",
+      "Kỹ năng kiểm chứng và phân tích nguồn trích dẫn."
+    ],
+    "core": true
+  },
+  "th3-3": {
+    "caption": "Phần 1: Vấn đề của LLM",
+    "points": [
+      "Tại sao không nên tin tưởng tuyệt đối vào AI tổng quát?"
+    ],
+    "core": false
+  },
+  "th3-4": {
+    "caption": "Hiện tượng \"Ảo giác\" (Hallucination)",
+    "points": [
+      "Định nghĩa",
+      "Trong AI, ảo giác là khi mô hình ngôn ngữ lớn (LLM) tạo ra thông tin có vẻ logic và thuyết phục nhưng hoàn toàn sai sự thật hoặc không có căn cứ.",
+      "Bịa đặt số liệu thống kê.",
+      "Trích dẫn các bài báo không tồn tại.",
+      "Kết nối các sự kiện không liên quan."
+    ],
+    "core": true
+  },
+  "th3-5": {
+    "caption": "Cơ chế: \"Con vẹt ngẫu nhiên\"",
+    "points": [
+      "Bản chất xác suất",
+      "LLM không \"biết\" sự thật. Chúng chỉ dự đoán từ tiếp theo dựa trên xác suất thống kê từ hàng tỷ văn bản đã học.",
+      "Thiếu ngữ cảnh thực tế",
+      "Các mô hình như GPT-4 (trước khi có RAG) không truy cập được dữ liệu riêng tư của doanh nghiệp hoặc các nghiên cứu mới nhất vừa xuất bản."
+    ],
+    "core": true
+  },
+  "th3-6": {
+    "caption": "Rủi ro sai lệch theo lĩnh vực",
+    "points": [
+      "Tỷ lệ ảo giác tăng cao khi dữ liệu yêu cầu độ chính xác tuyệt đối."
+    ],
+    "core": true
+  },
+  "th3-7": {
+    "caption": "Hậu quả trong nghiên cứu",
+    "points": [
+      "Trích dẫn giả",
+      "AI có thể bịa ra tên tác giả, năm xuất bản và tiêu đề bài báo nghe rất \"khoa học\".",
+      "Sai lệch số liệu",
+      "Làm sai lệch kết quả phân tích định lượng, dẫn đến kết luận sai lầm.",
+      "Đạo văn vô thức",
+      "AI tổng hợp lại các ý tưởng mà không ghi nguồn rõ ràng, vi phạm liêm chính học thuật."
+    ],
+    "core": true
+  },
+  "th3-8": {
+    "caption": "Phần 2: Giải pháp NotebookLM",
+    "points": [
+      "Tiếp cận Grounded AI và công nghệ RAG"
+    ],
+    "core": true
+  },
+  "th3-9": {
+    "caption": "NotebookLM là gì",
+    "points": [
+      "NotebookLM là một trợ lý nghiên cứu AI của Google, được xây dựng dựa trên nguyên lý \"Grounded AI\" (AI có căn cứ).",
+      "Sự khác biệt cốt lõi:",
+      "Phạm vi đóng: AI chỉ trả lời dựa trên tài liệu BẠN cung cấp.",
+      "Minh bạch: Mọi câu trả lời đều đi kèm trích dẫn (citation) dẫn về nguồn gốc.",
+      "Mô hình: Sử dụng Gemini 1.5 Pro với cửa sổ ngữ cảnh (context window) cực lớn."
+    ],
+    "core": true
+  },
+  "th3-10": {
+    "caption": "Kiến trúc RAG (Retrieval-Augmented Generation)",
+    "points": [
+      "Cách thức hoạt động",
+      "Retrieval (Truy xuất): Khi bạn đặt câu hỏi, hệ thống tìm kiếm các đoạn văn bản liên quan nhất trong tài liệu đã upload.",
+      "Augmentation (Tăng cường): Các đoạn văn bản này được ghép vào câu hỏi của bạn làm \"ngữ cảnh\".",
+      "Generation (Tạo sinh): AI trả lời câu hỏi DỰA TRÊN ngữ cảnh vừa được cung cấp, không phải từ dữ liệu huấn luyện bên ngoài."
+    ],
+    "core": true
+  },
+  "th3-11": {
+    "caption": "So sánh: ChatGPT vs. NotebookLM",
+    "points": [
+      "ChatGPT / Claude (Standard)"
+    ],
+    "core": true
+  },
+  "th3-12": {
+    "caption": "Triết lý \"Source-First\"",
+    "points": [
+      "\"Nếu thông tin không có trong tài liệu của bạn, NotebookLM sẽ từ chối trả lời thay vì bịa đặt.\"",
+      "Nguyên tắc an toàn dữ liệu"
+    ],
+    "core": true
+  },
+  "th3-13": {
+    "caption": "Phần 3: Quy trình làm việc",
+    "points": [
+      "Workflows tối ưu hóa hiệu suất phân tích"
+    ],
+    "core": true
+  },
+  "th3-14": {
+    "caption": "Bước 1: Nhập dữ liệu (Ingestion)",
+    "points": [
+      "Đa dạng nguồn dữ liệu",
+      "NotebookLM cho phép tạo \"Notebook\" chứa tối đa 50 nguồn tài liệu. Mỗi nguồn có thể lên đến 500.000 từ.",
+      "PDF: Bài báo khoa học, báo cáo tài chính.",
+      "Google Docs/Slides: Ghi chú, bài thuyết trình.",
+      "Text File (.txt): Dữ liệu thô, transcripts.",
+      "Copied Text: Dán trực tiếp nội dung từ clipboard."
+    ],
+    "core": true
+  },
+  "th3-15": {
+    "caption": "Bước 2: Kỹ thuật đặt câu hỏi (Querying)",
+    "points": [
+      "Câu hỏi Tóm tắt",
+      "\"Tóm tắt 5 luận điểm chính của bài báo này dưới dạng danh sách.\"",
+      "Câu hỏi Tổng hợp",
+      "\"So sánh quan điểm của tác giả A (Tài liệu 1) và tác giả B (Tài liệu 2) về lạm phát.\"",
+      "Câu hỏi Phản biện",
+      "\"Tìm các điểm yếu hoặc lỗ hổng logic trong lập luận của tài liệu này.\""
+    ],
+    "core": true
+  },
+  "th3-16": {
+    "caption": "Audio Overview: Học qua thính giác",
+    "points": [
+      "Tính năng \"Podcast\" tự động",
+      "Biến tài liệu khô khan thành một cuộc hội thoại sinh động giữa hai \"host\" AI (một nam, một nữ).",
+      "Deep Dive: Hai host sẽ thảo luận, tranh luận và sử dụng các phép ẩn dụ để giải thích khái niệm phức tạp.",
+      "Học thụ động: Nghe khi đang di chuyển (On-the-go learning).",
+      "Góc nhìn mới: Cách diễn đạt văn nói giúp phát hiện các ý tưởng mà khi đọc văn bản có thể bỏ qua."
+    ],
+    "core": true
+  },
+  "th3-17": {
+    "caption": "Ghi chú và Ghim (Saved Notes)",
+    "points": [
+      "Quy trình tinh lọc",
+      "Raw Data Q&A Saved Note Final Report",
+      "Lưu trữ kết quả: Bất kỳ câu trả lời nào của AI đều có thể được lưu lại thành một \"Note\".",
+      "Biến đổi dữ liệu: Chọn một nhóm các Note đã lưu và yêu cầu AI tổng hợp chúng thành:",
+      "Bản đề cương (Outline).",
+      "Bài hướng dẫn (Study Guide).",
+      "Dàn ý bài viết (Briefing Doc)."
+    ],
+    "core": true
+  },
+  "th3-18": {
+    "caption": "Làm việc cộng tác",
+    "points": [
+      "Phân tích dữ liệu không còn là công việc đơn độc. NotebookLM hỗ trợ chia sẻ Notebook như Google Docs.",
+      "Chia sẻ quyền xem/sửa: Mời đồng nghiệp cùng tham gia phân tích một tập dữ liệu.",
+      "Đồng bộ kiến thức: Đảm bảo cả team đều đang \"chat\" với cùng một tập tài liệu nguồn, tránh tam sao thất bản."
+    ],
+    "core": true
+  },
+  "th3-19": {
+    "caption": "Tổng hợp quy trình xử lý",
+    "points": [
+      "1. Input",
+      "Upload PDF, Docs, Slides, Txt",
+      "2. Process",
+      "Gemini 1.5 Pro + RAG Indexing",
+      "3. Interact",
+      "Q&A, Audio Overview, Summary",
+      "4. Output",
+      "Notes, Reports, Insights"
+    ],
+    "core": true
+  },
+  "th3-20": {
+    "caption": "Khả năng đa phương thức (Multimodal)",
+    "points": [
+      "Đọc hiểu biểu đồ",
+      "NotebookLM có khả năng phân tích hình ảnh và biểu đồ nằm trong file PDF/Slides, không chỉ văn bản thuần túy.",
+      "Xử lý đa ngôn ngữ",
+      "Có thể upload tài liệu tiếng Anh, tiếng Nhật... và yêu cầu hỏi đáp, tóm tắt bằng tiếng Việt một cách mượt mà."
+    ],
+    "core": true
+  },
+  "th3-21": {
+    "caption": "Phần 4: Kỹ năng phân tích",
+    "points": [
+      "Vai trò của con người trong vòng lặp AI"
+    ],
+    "core": true
+  },
+  "th3-22": {
+    "caption": "Human-in-the-loop",
+    "points": [
+      "AI là công cụ, không phải tác giả",
+      "Mặc dù NotebookLM giảm thiểu ảo giác, sai sót vẫn có thể xảy ra (do hiểu sai ngữ cảnh hoặc tài liệu nguồn bị sai).",
+      "Nhiệm vụ của nhà phân tích:",
+      "Đặt câu hỏi đúng hướng.",
+      "Kiểm chứng các khẳng định quan trọng.",
+      "Tổng hợp các mảnh ghép rời rạc thành bức tranh lớn."
+    ],
+    "core": true
+  },
+  "th3-23": {
+    "caption": "Đọc trích dẫn (Citations)",
+    "points": [
+      "Cơ chế xác thực",
+      "Mỗi câu trả lời của NotebookLM đều đi kèm các số nhỏ (footnotes) [1], [2].",
+      "Hành động bắt buộc:",
+      "Rê chuột vào số trích dẫn để xem đoạn văn bản gốc.",
+      "Click vào số để nhảy đến vị trí chính xác trong tài liệu nguồn.",
+      "So sánh: Ý AI diễn giải có khớp với ý tác giả không?"
+    ],
+    "core": true
+  },
+  "th3-24": {
+    "caption": "Quy trình xác thực thông tin",
+    "points": [
+      "Mức độ tin cậy của một thông tin ($C$) tỷ lệ thuận với Chất lượng nguồn ($Q_s$) và Độ khớp của trích dẫn ($A_c$).",
+      "$Q_s$: Tài liệu nguồn có uy tín không? (Bài báo khoa học > Blog cá nhân).",
+      "$A_c$: AI có diễn giải đúng ý đoạn văn bản gốc không?"
+    ],
+    "core": true
+  },
+  "th3-25": {
+    "caption": "Tránh \"Thiên kiến xác nhận\"",
+    "points": [
+      "Vấn đề",
+      "Chúng ta có xu hướng chỉ hỏi AI những câu hỏi củng cố niềm tin có sẵn của mình. AI sẽ tìm kiếm thông tin hỗ trợ niềm tin đó trong tài liệu.",
+      "Giải pháp",
+      "Hãy chủ động yêu cầu NotebookLM đóng vai \"Devil's Advocate\" (Người phản biện).",
+      "Ví dụ: \"Dựa trên tài liệu này, hãy đưa ra 3 lý do phản đối luận điểm X.\""
+    ],
+    "core": true
+  },
+  "th3-26": {
+    "caption": "Phần 5: Thực hành & Kết luận",
+    "points": [],
+    "core": false
+  },
+  "th3-27": {
+    "caption": "Bài tập thực hành",
+    "points": [
+      "Kịch bản",
+      "Bạn cần nắm bắt nhanh nội dung một bài nghiên cứu dài 20 trang về \"Biến đổi khí hậu tại ĐBSCL\".",
+      "Các bước thực hiện",
+      "Upload file PDF bài nghiên cứu vào NotebookLM.",
+      "Tạo \"Audio Overview\" và nghe trong 5 phút để nắm ý chính.",
+      "Hỏi: \"Tác giả đề xuất các giải pháp cụ thể nào cho vấn đề xâm nhập mặn?\"",
+      "Kiểm tra trích dẫn của câu trả lời thứ 2 để xác thực số liệu."
+    ],
+    "core": true
+  },
+  "th3-28": {
+    "caption": "Công cụ mạnh mẽ",
+    "points": [
+      "Công cụ mạnh mẽ",
+      "NotebookLM là bước tiến lớn trong việc cá nhân hóa AI và giảm thiểu ảo giác.",
+      "Tư duy cốt lõi",
+      "Công cụ chỉ hỗ trợ, tư duy phản biện và khả năng kiểm chứng của con người mới là yếu tố quyết định chất lượng phân tích.",
+      "Tương lai",
+      "Sự kết hợp giữa RAG và năng lực đa phương thức sẽ thay đổi cách chúng ta tiêu thụ tri thức."
+    ],
+    "core": true
+  },
+  "th3-29": {
+    "caption": "Hỏi & Đáp",
+    "points": [
+      "Chia sẻ kinh nghiệm và thắc mắc về NotebookLM"
+    ],
+    "core": false
+  },
+  "th3-30": {
+    "caption": "Image Sources",
+    "points": [],
+    "core": false
+  },
+  "th3-31": {
+    "caption": "Image Sources",
+    "points": [],
+    "core": false
+  },
+  "th4-1": {
+    "caption": "KỸ NĂNG CỐT LÕI CỦA KỶ NGUYÊN AI",
+    "points": [
+      "Nghệ thuật",
+      "Prompt Engineering",
+      "& Viết Kịch Bản"
+    ],
+    "core": false
+  },
+  "th4-2": {
+    "caption": "Công thức Prompt",
+    "points": [
+      "Tiêu chuẩn",
+      "Chìa khóa để mở khóa tiềm năng của AI"
+    ],
+    "core": true
+  },
+  "th4-3": {
+    "caption": "Cấu Trúc Prompt Tiêu Chuẩn",
+    "points": [
+      "Persona (Vai trò): AI đóng vai ai? Chuyên gia hay người mới?",
+      "Task (Nhiệm vụ): Hành động cụ thể cần thực hiện là gì?",
+      "Context (Bối cảnh): Thông tin nền, giới hạn và đối tượng mục tiêu.",
+      "Format (Định dạng): Kết quả đầu ra trông như thế nào?"
+    ],
+    "core": true
+  },
+  "th4-4": {
+    "caption": "Persona (Vai trò & Tính cách)",
+    "points": [
+      "Tại sao quan trọng?",
+      "Persona định hình giọng văn, góc nhìn và độ sâu của kiến thức. Nếu không có Persona, AI sẽ trả lời chung chung như một cuốn từ điển.",
+      "Ví dụ áp dụng",
+      "Thay vì: \"Viết kịch bản về AI.\"",
+      "Hãy dùng: \"Đóng vai một đạo diễn phim tài liệu công nghệ với 20 năm kinh nghiệm, hãy viết kịch bản...\""
+    ],
+    "core": true
+  },
+  "th4-5": {
+    "caption": "Task (Nhiệm vụ cụ thể)",
+    "points": [
+      "Sử dụng động từ mạnh",
+      "Tránh các từ mơ hồ như \"nghĩ về\", \"xem xét\". Hãy dùng các động từ hành động rõ ràng: \"Phân tích\", \"Tóm tắt\", \"So sánh\", \"Viết lại\", \"Lên dàn ý\".",
+      "Chia nhỏ nhiệm vụ",
+      "Nếu nhiệm vụ quá phức tạp, hãy yêu cầu AI thực hiện từng bước (Chain of Thought). Ví dụ: \"Đầu tiên, hãy nghiên cứu... Sau đó, hãy viết...\""
+    ],
+    "core": true
+  },
+  "th4-6": {
+    "caption": "Context (Bối cảnh & Ràng buộc)",
+    "points": [
+      "Đối tượng mục tiêu",
+      "Bạn viết cho ai? Trẻ em 5 tuổi, sinh viên đại học hay chuyên gia trong ngành?",
+      "Những điều CẤM",
+      "Nêu rõ những gì AI không được làm. Ví dụ: \"Không sử dụng thuật ngữ chuyên ngành quá khó hiểu.\"",
+      "Thông tin nền",
+      "Cung cấp dữ liệu đầu vào cần thiết. \"Dựa trên bài báo cáo đính kèm này, hãy...\""
+    ],
+    "core": true
+  },
+  "th4-7": {
+    "caption": "Format (Định dạng đầu ra)",
+    "points": [
+      "Đừng để AI đoán định dạng bạn muốn. Hãy chỉ định rõ ràng để tiết kiệm thời gian chỉnh sửa.",
+      "Mẹo nhỏ",
+      "\"Hãy trình bày kết quả dưới dạng bảng Markdown với các cột: Tên cảnh, Hình ảnh, Âm thanh, Lời thoại.\"",
+      "Bảng so sánh (Table)",
+      "Danh sách gạch đầu dòng (Bullet points)",
+      "Khối mã (Code block / JSON)",
+      "Kịch bản phân cảnh (Scene-by-scene script)"
+    ],
+    "core": true
+  },
+  "th4-8": {
+    "caption": "Minh họa: Trước và Sau khi tối ưu",
+    "points": [
+      "Trước (Prompt yếu)",
+      "\"Viết cho tôi một kịch bản video về cà phê.\"",
+      "Kết quả: Chung chung, thiếu điểm nhấn, không rõ độ dài hay phong cách.",
+      "Sau (Prompt chuẩn)",
+      "\"Đóng vai một Barista chuyên nghiệp (Persona). Hãy viết kịch bản video TikTok 60 giây (Format) hướng dẫn cách pha cà phê tại nhà (Task). Đối tượng là người trẻ bận rộn, giọng văn hài hước, năng động (Context).\""
+    ],
+    "core": true
+  },
+  "th4-9": {
+    "caption": "Sức mạnh của",
+    "points": [
+      "Sự Chi Tiết",
+      "Một prompt tốt giống như một câu thần chú chính xác. Nó biến đổi kết quả từ \"tạm được\" thành \"xuất sắc\". Sự khác biệt nằm ở độ chính xác của ngữ cảnh bạn cung cấp."
+    ],
+    "core": true
+  },
+  "th4-10": {
+    "caption": "Cuộc chiến AI",
+    "points": [
+      "Gemini vs. ChatGPT",
+      "Lựa chọn công cụ phù hợp cho từng giai đoạn sáng tạo"
+    ],
+    "core": true
+  },
+  "th4-11": {
+    "caption": "Hai Gã Khổng Lồ",
+    "points": [
+      "Trong khi ChatGPT là người tiên phong với khả năng ngôn ngữ tự nhiên mượt mà, Gemini lại là kẻ thách thức đáng gờm với sức mạnh xử lý đa phương thức và tích hợp sâu vào hệ sinh thái Google."
+    ],
+    "core": true
+  },
+  "th4-12": {
+    "caption": "Google Gemini: Sức mạnh Hệ sinh thái",
+    "points": [
+      "Hệ sinh thái Google",
+      "Tích hợp trực tiếp với Google Docs, Gmail, Drive. Dễ dàng xuất kịch bản ra Docs hoặc Sheets chỉ với một cú nhấp chuột.",
+      "Cửa sổ ngữ cảnh lớn",
+      "Khả năng xử lý lượng thông tin khổng lồ (lên đến 1-2 triệu token). Phù hợp để phân tích toàn bộ cuốn sách hoặc kịch bản phim dài.",
+      "Dữ liệu thời gian thực",
+      "Kết nối mạnh mẽ với Google Search, giúp thông tin luôn được cập nhật mới nhất, không bị lỗi thời.",
+      "Đa phương thức (Multimodal)",
+      "Hiểu và phân tích hình ảnh, video, âm thanh đầu vào tốt hơn."
+    ],
+    "core": true
+  },
+  "th4-13": {
+    "caption": "ChatGPT: Bậc thầy Ngôn ngữ",
+    "points": [
+      "Lý luận Logic (Reasoning)",
+      "Các mô hình như o1-preview có khả năng \"suy nghĩ\" trước khi trả lời, giải quyết các cấu trúc kịch bản phức tạp và logic cốt truyện.",
+      "Sáng tạo Văn học",
+      "Giọng văn thường được đánh giá là tự nhiên, bay bổng và \"người\" hơn trong các tác vụ viết lách sáng tạo.",
+      "Tuân thủ chỉ dẫn",
+      "Khả năng bám sát System Instructions (Chỉ dẫn hệ thống) rất tốt, giúp duy trì Persona xuyên suốt cuộc hội thoại dài.",
+      "Custom GPTs",
+      "Tạo ra các trợ lý ảo chuyên biệt cho từng loại kịch bản (ví dụ: GPT chuyên viết hài kịch, GPT chuyên viết Horror)."
+    ],
+    "core": true
+  },
+  "th4-14": {
+    "caption": "Bảng so sánh trực quan",
+    "points": [],
+    "core": true
+  },
+  "th4-15": {
+    "caption": "Chiến lược kết hợp (Hybrid)",
+    "points": [
+      "Giai đoạn 1: Nghiên cứu (Dùng Gemini)",
+      "Sử dụng Gemini để tìm kiếm thông tin mới nhất, tóm tắt các bài báo cáo dài, phân tích video YouTube để lấy ý tưởng xu hướng.",
+      "Giai đoạn 2: Viết & Tinh chỉnh (Dùng ChatGPT)",
+      "Đưa dữ liệu đã nghiên cứu vào ChatGPT. Yêu cầu nó xây dựng cấu trúc kịch bản, viết lời thoại và tinh chỉnh giọng văn sắc sảo."
+    ],
+    "core": true
+  },
+  "th4-16": {
+    "caption": "Quy trình viết kịch bản",
+    "points": [
+      "với AI",
+      "Từ ý tưởng sơ khai đến tác phẩm hoàn chỉnh"
+    ],
+    "core": true
+  },
+  "th4-17": {
+    "caption": "Quy trình 4 Bước",
+    "points": [
+      "AI không chỉ viết thay bạn. Nó là người bạn đồng hành trong từng bước của quá trình sáng tạo: Từ lúc lóe lên ý tưởng cho đến khi trau chuốt câu từ cuối cùng."
+    ],
+    "core": true
+  },
+  "th4-18": {
+    "caption": "Bước 1 & 2: Ý tưởng và Dàn ý",
+    "points": [
+      "1. Brainstorming (Tìm ý tưởng)",
+      "Prompt: \"Hãy đưa ra 10 ý tưởng video ngắn độc đáo về chủ đề [X] theo phong cách gây tò mò (Curiosity Gap).\"",
+      "Mục tiêu: Mở rộng vùng suy nghĩ, tìm những góc nhìn lạ.",
+      "2. Outlining (Lập dàn ý)",
+      "Prompt: \"Từ ý tưởng số 3, hãy lập dàn ý chi tiết gồm 3 phần: Mở đầu (Hook), Thân bài (Value), Kết thúc (CTA).\"",
+      "Mục tiêu: Đảm bảo cấu trúc logic trước khi viết chi tiết."
+    ],
+    "core": true
+  },
+  "th4-19": {
+    "caption": "Bước 3: Viết Nội Dung (Drafting)",
+    "points": [
+      "Đây là lúc áp dụng công thức R-T-C-F.",
+      "Yêu cầu AI viết chi tiết từng phân cảnh. Đừng cố viết một lúc cả kịch bản dài, hãy chia nhỏ: \"Hãy viết phân cảnh 1: Giới thiệu nhân vật...\"",
+      "Mẹo: Yêu cầu AI thêm các chỉ dẫn về hình ảnh (Visual cues) và âm thanh (SFX)."
+    ],
+    "core": true
+  },
+  "th4-20": {
+    "caption": "Bước 4: Tinh chỉnh (Refinement)",
+    "points": [
+      "AI thường viết văn phong hơi \"robot\" hoặc quá trang trọng. Đây là lúc con người can thiệp.",
+      "Đánh bóng",
+      "Thêm cảm xúc: \"Hãy viết lại đoạn này với giọng văn châm biếm/hài hước hơn.\"",
+      "Rút gọn: \"Làm cho câu thoại ngắn gọn hơn, dưới 15 từ mỗi câu.\"",
+      "Tăng tính tương tác: \"Thêm các câu hỏi tu từ để giữ chân người xem.\""
+    ],
+    "core": true
+  },
+  "th4-21": {
+    "caption": "Hình ảnh hóa Kịch bản",
+    "points": [
+      "Prompt cho Midjourney/DALL-E",
+      "Sử dụng AI để tạo Storyboard minh họa cho kịch bản.",
+      "/imagine prompt: cinematic shot, wide angle, a futuristic city with flying cars, cyberpunk style, neon lights --ar 16:9",
+      "Mô tả cảnh quay",
+      "Yêu cầu ChatGPT viết mô tả hình ảnh chi tiết để đưa vào các công cụ tạo video AI như Sora, Runway Gen-2."
+    ],
+    "core": true
+  },
+  "th4-22": {
+    "caption": "Tư duy Đồng sáng tạo",
+    "points": [
+      "(Co-Creation)",
+      "AI không phải thợ viết thuê, AI là đối tác"
+    ],
+    "core": true
+  },
+  "th4-23": {
+    "caption": "Copilot vs. Autopilot",
+    "points": [
+      "Đừng bật chế độ \"Autopilot\" (Giao khoán toàn bộ). Hãy bật chế độ \"Copilot\" (Cùng lái).",
+      "Sự kết hợp giữa Sáng tạo của con người và Tốc độ của AI mới tạo ra những tác phẩm đột phá."
+    ],
+    "core": true
+  },
+  "th4-24": {
+    "caption": "AI là Nhà phản biện (Critique Partner)",
+    "points": [
+      "Kỹ thuật \"Red Teaming\"",
+      "Yêu cầu AI đóng vai một nhà phê bình khó tính.",
+      "Prompt: \"Hãy đóng vai một nhà phê bình phim. Hãy chỉ ra 3 lỗi logic trong kịch bản này và đề xuất cách sửa.\"",
+      "Phân tích lỗ hổng",
+      "AI có thể nhìn thấy những điểm thiếu sót mà bạn bỏ qua, ví dụ như nhịp điệu quá chậm hoặc thông điệp chưa rõ ràng."
+    ],
+    "core": true
+  },
+  "th4-25": {
+    "caption": "Vòng lặp phản hồi (Iterative Loops)",
+    "points": [
+      "Draft 1",
+      "AI tạo bản nháp thô từ ý tưởng.",
+      "Feedback",
+      "Bạn đọc và đưa ra nhận xét cụ thể.",
+      "Refine",
+      "AI viết lại dựa trên feedback.",
+      "Final",
+      "Bạn chỉnh sửa lần cuối (Human touch)."
+    ],
+    "core": true
+  },
+  "th4-26": {
+    "caption": "Yếu tố con người: Điều AI không có",
+    "points": [
+      "Sự thấu cảm",
+      "Khả năng hiểu nỗi đau và cảm xúc sâu sắc của khán giả.",
+      "Trải nghiệm sống",
+      "Những câu chuyện thật, những vấp ngã cá nhân mà AI không bao giờ trải qua.",
+      "Bản sắc riêng",
+      "Giọng nói và phong cách độc bản (Signature Voice) của chính bạn."
+    ],
+    "core": true
+  },
+  "th4-27": {
+    "caption": "Thực Hành Ngay",
+    "points": [
+      "Thử thách: Viết một prompt để tạo kịch bản video giới thiệu bản thân.",
+      "Hãy nhớ áp dụng công thức:",
+      "Persona + Task + Context + Format"
+    ],
+    "core": true
+  },
+  "th4-28": {
+    "caption": "Hỏi & Đáp",
+    "points": [],
+    "core": false
+  },
+  "th4-29": {
+    "caption": "Image Sources",
+    "points": [],
+    "core": false
+  },
+  "th4-30": {
+    "caption": "Image Sources",
+    "points": [],
+    "core": false
+  },
+  "th5-1": {
+    "caption": "Sáng tạo hình ảnh & video",
+    "points": [
+      "với Nano Banana và Veo",
+      "Khám phá sức mạnh của Generative AI thế hệ mới từ Google"
+    ],
+    "core": false
+  },
+  "th5-2": {
+    "caption": "Phần 1: Nguyên lý & Công cụ",
+    "points": [
+      "Phần 2: Đạo đức & Thực hành",
+      "Cơ chế Text-to-Image & Tham số",
+      "Nano Banana: Tạo ảnh siêu thực",
+      "Veo: Kiến tạo video 1080p",
+      "Deepfake & Bản quyền tác giả",
+      "Quy trình làm việc (Workflow)",
+      "Demo thực hành từ A-Z",
+      "Nội dung chính"
+    ],
+    "core": true
+  },
+  "th5-3": {
+    "caption": "Từ Nhiễu đến Ảnh",
+    "points": [
+      "Mô hình AI (như Nano Banana) hoạt động dựa trên nguyên lý Diffusion (khuếch tán).",
+      "Nó bắt đầu từ một \"bức tranh\" hoàn toàn là nhiễu hạt (noise), sau đó dần dần loại bỏ nhiễu dựa trên mô tả văn bản (prompt) để \"điêu khắc\" ra hình ảnh rõ nét.",
+      "AI không \"cắt dán\" ảnh có sẵn, mà là vẽ mới từng pixel.",
+      "Nguyên lý Text-to-Image: Diffusion"
+    ],
+    "core": true
+  },
+  "th5-4": {
+    "caption": "Chủ thể là trọng tâm của bức ảnh. Mô tả càng chi tiết, AI càng hiểu rõ ý định của bạn",
+    "points": [
+      "Prompt Tốt = Kết Quả Tốt",
+      "\"Một phi hành gia già nua đang uống cà phê trong quán bar Cyberpunk...\"",
+      "Danh từ cụ thể: Thay vì \"con mèo\", hãy dùng \"mèo Anh lông ngắn màu xám\".",
+      "Hành động: \"Đang nằm ngủ\", \"đang chạy nhảy\", \"đang nhìn vào ống kính\".",
+      "Trang phục/Phụ kiện: \"Đeo kính phi công\", \"mặc áo vest neon\".",
+      "Tham số 1: Chủ thể (Subject)"
+    ],
+    "core": true
+  },
+  "th5-5": {
+    "caption": "Photorealistic",
+    "points": [
+      "Ảnh chụp thực tế, 4K, 8K, chi tiết cao, giống như chụp bằng máy DSLR.",
+      "Digital Art",
+      "3D Render, Cyberpunk, Watercolor, Oil Painting, Anime style.",
+      "Illustration",
+      "Vector art, Line art, Flat design, Sketch, Minimalist.",
+      "Tham số 2: Phong cách nghệ thuật (Style)"
+    ],
+    "core": true
+  },
+  "th5-6": {
+    "caption": "Ánh sáng quyết định cảm xúc (mood) của bức ảnh",
+    "points": [
+      "Golden Hour: Ánh sáng vàng ấm áp, lãng mạn.",
+      "Cinematic Lighting: Ánh sáng tương phản cao, kịch tính.",
+      "Neon/Cyberpunk: Ánh sáng nhân tạo, màu sắc rực rỡ.",
+      "Studio Lighting: Ánh sáng đều, rõ nét, chuyên nghiệp.",
+      "Tham số 3: Ánh sáng (Lighting)"
+    ],
+    "core": true
+  },
+  "th5-7": {
+    "caption": "Góc máy thay đổi cách người xem cảm nhận về chủ thể",
+    "points": [
+      "Low Angle (Góc thấp): Tạo cảm giác chủ thể quyền lực, to lớn.",
+      "High Angle (Góc cao): Làm chủ thể trông nhỏ bé, yếu đuối.",
+      "Eye Level: Góc nhìn trung tính, chân thực.",
+      "Bird's Eye View: Góc nhìn toàn cảnh từ trên cao.",
+      "Macro: Cận cảnh chi tiết nhỏ.",
+      "Tham số 4: Góc máy (Camera Angle)"
+    ],
+    "core": true
+  },
+  "th5-8": {
+    "caption": "1:1 (Square)",
+    "points": [
+      "Phổ biến cho Instagram, Avatar. Bố cục cân đối, tập trung vào trung tâm.",
+      "9:16 (Portrait)",
+      "TikTok, Reels, Shorts. Phù hợp xem trên điện thoại, chủ thể dọc.",
+      "16:9 (Landscape)",
+      "Youtube, Slide thuyết trình, Điện ảnh. Phù hợp phong cảnh, bối cảnh rộng.",
+      "Tham số 5: Tỷ lệ khung hình (Aspect Ratio)"
+    ],
+    "core": true
+  },
+  "th5-9": {
+    "caption": "Nano Banana",
+    "points": [
+      "Công cụ tạo ảnh AI thế hệ mới từ Google"
+    ],
+    "core": true
+  },
+  "th5-10": {
+    "caption": "Sức mạnh từ Gemini 3 Pro",
+    "points": [
+      "Nano Banana (hay Nano Banana Pro) là mô hình tạo ảnh tiên tiến nhất của Google, được xây dựng trên nền tảng Gemini 3.",
+      "Nó không chỉ hiểu từ khóa đơn lẻ mà còn hiểu ngữ cảnh sâu sắc, văn hóa và các khái niệm trừu tượng.",
+      "Điểm nổi bật: Tốc độ nhanh, tích hợp sẵn trong hệ sinh thái Google Workspace.",
+      "Nano Banana là gì?"
+    ],
+    "core": true
+  },
+  "th5-11": {
+    "caption": "Xử lý văn bản (Text Rendering)",
+    "points": [
+      "Khắc phục điểm yếu lớn nhất của AI đời cũ. Nano Banana có thể viết chữ chính xác lên bảng hiệu, áo thun, poster mà không bị lỗi chính tả hay ký tự lạ.",
+      "Độ phân giải 4K",
+      "Hỗ trợ xuất ảnh native ở độ phân giải 2K và 4K, mang lại độ sắc nét chi tiết cho in ấn và trình chiếu chuyên nghiệp.",
+      "Tính năng nổi bật"
+    ],
+    "core": true
+  },
+  "th5-12": {
+    "caption": "Chỉnh sửa chi tiết",
+    "points": [
+      "Cho phép thay đổi độ sâu trường ảnh (DOF), tiêu cự và màu sắc (Color Grading) ngay trong prompt.",
+      "Multi-Image Blending",
+      "Kết hợp tối đa 14 ảnh đầu vào để tham chiếu bố cục, phong cách hoặc nhân vật.",
+      "Real-time Data",
+      "Kết nối với Google Search để lấy dữ liệu thời gian thực (ví dụ: \"vẽ cảnh tháp Eiffel thời tiết hiện tại\").",
+      "Kiểm soát nâng cao"
+    ],
+    "core": true
+  },
+  "th5-13": {
+    "caption": "Chi tiết giải phẫu",
+    "points": [
+      "Dù đã cải thiện, AI đôi khi vẫn gặp khó khăn với ngón tay (thừa/thiếu ngón), bàn chân hoặc các tư thế yoga phức tạp.",
+      "Tính nhất quán (Consistency)",
+      "Rất khó để tạo ra cùng một nhân vật trong 10 bức ảnh khác nhau với trang phục và khuôn mặt y hệt 100% nếu không dùng công cụ chuyên sâu.",
+      "Giới hạn hiện tại (Image AI)"
+    ],
+    "core": true
+  },
+  "th5-14": {
+    "caption": "Mô hình tạo video đỉnh cao của Google DeepMind",
+    "points": [],
+    "core": false
+  },
+  "th5-15": {
+    "caption": "Video chất lượng điện ảnh",
+    "points": [
+      "Veo là mô hình video generative có khả năng tạo ra video 1080p với độ dài hơn 60 giây.",
+      "Nó hiểu sâu sắc về vật lý, chuyển động của chất lỏng, ánh sáng và bóng đổ trong không gian 3D.",
+      "Được các nhà làm phim Hollywood thử nghiệm và đánh giá cao.",
+      "Veo là gì?"
+    ],
+    "core": true
+  },
+  "th5-16": {
+    "caption": "1080p HDR",
+    "points": [
+      "Chất lượng hình ảnh sắc nét, dải động cao, không bị mờ nhòe như các thế hệ AI video đầu tiên.",
+      "Native Audio",
+      "Tự động tạo âm thanh, tiếng động môi trường và thậm chí là lời thoại khớp với hình ảnh video.",
+      "Vật lý chân thực",
+      "Mô phỏng trọng lực, quán tính chính xác. Nước chảy, tóc bay, vải chuyển động mượt mà.",
+      "Tính năng của Veo"
+    ],
+    "core": true
+  },
+  "th5-17": {
+    "caption": "Text-to-Video",
+    "points": [
+      "Nhập mô tả văn bản, Veo tạo ra video từ con số 0.",
+      "Image-to-Video",
+      "Biến ảnh tĩnh (từ Nano Banana) thành video động. Giúp kiểm soát nhân vật tốt hơn.",
+      "Video Extension",
+      "Mở rộng video clip có sẵn hoặc dự đoán frame tiếp theo.",
+      "Các chế độ tạo video"
+    ],
+    "core": true
+  },
+  "th5-18": {
+    "caption": "Thời lượng: Dù đã dài hơn nhưng vẫn giới hạn (thường dưới 1-2 phút cho một lần tạo)",
+    "points": [
+      "Video AI hiện tại phù hợp nhất cho các cảnh B-roll, video ngắn, MV ca nhạc hoặc minh họa ý tưởng hơn là phim điện ảnh dài tập.",
+      "Thời lượng: Dù đã dài hơn nhưng vẫn giới hạn (thường dưới 1-2 phút cho một lần tạo).",
+      "Biến dạng (Morphing): Các vật thể đôi khi bị biến hình kỳ lạ khi di chuyển nhanh.",
+      "Continuity: Khó giữ tính liên tục của bối cảnh nếu cắt ghép nhiều clip khác nhau.",
+      "Tài nguyên: Cần năng lực tính toán khổng lồ, thời gian render lâu hơn ảnh.",
+      "Giới hạn hiện tại (Video AI)"
+    ],
+    "core": true
+  },
+  "th5-19": {
+    "caption": "Rủi ro tiềm ẩn",
+    "points": [
+      "Khả năng tạo ảnh/video siêu thực của Nano Banana và Veo có thể bị lạm dụng để tạo tin giả, giả mạo người nổi tiếng hoặc lừa đảo.",
+      "Tác động: Mất niềm tin vào truyền thông, rủi ro chính trị và an ninh mạng.",
+      "Đạo đức: Vấn nạn Deepfake"
+    ],
+    "core": true
+  },
+  "th5-20": {
+    "caption": "\"Ai là tác giả của một bức tranh do máy vẽ?\"",
+    "points": [
+      "Vấn đề pháp lý chưa có hồi kết",
+      "Dữ liệu huấn luyện AI thường lấy từ internet mà chưa có sự đồng ý rõ ràng của nghệ sĩ gốc. Mỹ và EU đang xây dựng khung pháp lý (AI Act) để quản lý việc này.",
+      "Bản quyền & Tác giả"
+    ],
+    "core": true
+  },
+  "th5-21": {
+    "caption": "Giải pháp từ Google: SynthID",
+    "points": [
+      "Mọi ảnh và video tạo ra bởi Nano Banana và Veo đều được nhúng SynthID - một loại watermarking kỹ thuật số vô hình.",
+      "Nó giúp các công cụ phát hiện xác định được nội dung này là do AI tạo ra, ngay cả khi ảnh bị cắt, chỉnh màu hay nén.",
+      "Lời khuyên: Luôn minh bạch nhãn \"AI Generated\" khi chia sẻ.",
+      "Sử dụng có trách nhiệm"
+    ],
+    "core": true
+  },
+  "th5-22": {
+    "caption": "Xây dựng video từ ý tưởng đến hiện thực",
+    "points": [
+      "Xây dựng video từ ý tưởng đến hiện thực"
+    ],
+    "core": true
+  },
+  "th5-23": {
+    "caption": "B1: Kịch bản",
+    "points": [
+      "Dùng Gemini soạn ý tưởng & Prompt",
+      "B2: Tạo ảnh",
+      "Dùng Nano Banana tạo Key Visual",
+      "B3: Tạo Video",
+      "Dùng Veo animate các ảnh tĩnh",
+      "B4: Hậu kỳ",
+      "Cắt ghép, thêm nhạc & lời bình",
+      "Quy trình (Workflow)"
+    ],
+    "core": true
+  },
+  "th5-24": {
+    "caption": "Ra lệnh cho AI",
+    "points": [
+      "Đừng bắt đầu từ con số 0. Hãy nhờ Gemini:",
+      "\"Hãy viết cho tôi kịch bản video ngắn 30s quảng cáo nước hoa Cyberpunk. Mô tả chi tiết từng cảnh quay để tôi nạp vào Nano Banana.\"",
+      "Kết quả mong đợi",
+      "Cảnh 1: Thành phố Neo-Tokyo mưa (Wide shot).",
+      "Cảnh 2: Nhân vật nữ cầm chai nước hoa phát sáng (Close-up).",
+      "Cảnh 3: Chai nước hoa xoay giữa không trung (Product shot).",
+      "Bước 1: Kịch bản & Prompt"
+    ],
+    "core": true
+  },
+  "th5-25": {
+    "caption": "Dùng Nano Banana",
+    "points": [
+      "Sử dụng các prompt từ bước 1 để tạo ảnh.",
+      "Mẹo: Dùng cùng một \"Seed\" hoặc dùng tính năng \"Character Reference\" của Nano Banana để đảm bảo nhân vật chính trông giống nhau ở các cảnh khác nhau.",
+      "Tạo dư nhiều phương án (Variations) để lựa chọn.",
+      "Bước 2: Tạo tài nguyên hình ảnh"
+    ],
+    "core": true
+  },
+  "th5-26": {
+    "caption": "Image-to-Video",
+    "points": [
+      "Upload ảnh đã chọn vào Veo.",
+      "Thêm prompt chuyển động: \"Slow motion camera pan right, rain falling, neon lights flickering.\"",
+      "Veo sẽ giữ nguyên bố cục và chi tiết của ảnh gốc, chỉ thêm chuyển động vật lý vào.",
+      "Bước 3: Thổi hồn bằng Veo"
+    ],
+    "core": true
+  },
+  "th5-27": {
+    "caption": "Ghép nối",
+    "points": [
+      "Sử dụng phần mềm edit (như Google Vids, CapCut, Premiere).",
+      "Ghép các đoạn clip 4-8s từ Veo lại.",
+      "Thêm nhạc nền (AI music hoặc nhạc bản quyền).",
+      "Thêm lồng tiếng (Voiceover) từ AI text-to-speech.",
+      "Xuất file cuối cùng.",
+      "Bước 4: Hậu kỳ & Hoàn thiện"
+    ],
+    "core": true
+  },
+  "th5-28": {
+    "caption": "Sản phẩm cuối cùng",
+    "points": [
+      "Sự kết hợp hoàn hảo giữa sáng tạo con người và sức mạnh AI."
+    ],
+    "core": true
+  },
+  "th5-29": {
+    "caption": "Hỏi & Đáp",
+    "points": [
+      "Hãy bắt đầu sáng tạo với Nano Banana & Veo ngay hôm nay!"
+    ],
+    "core": false
+  },
+  "th5-30": {
+    "caption": "https://miro.medium.com/1*GaZY6DFlzsTA7tBLWmXSIw.png",
+    "points": [
+      "Image Sources"
+    ],
+    "core": false
+  },
+  "th5-31": {
+    "caption": "https://www.brookings.edu/wp-content/uploads/2024/01/ai-fingerprint-stockpic.jpg?quality=75",
+    "points": [
+      "Image Sources"
+    ],
+    "core": false
+  },
+  "th6-1": {
+    "caption": "AI NEXT GEN",
+    "points": [
+      "AI Agent:",
+      "Từ Chatbot đến",
+      "Trợ lý hành động",
+      "Khám phá bước tiến hoá tiếp theo của Trí tuệ nhân tạo"
+    ],
+    "core": false
+  },
+  "th6-2": {
+    "caption": "Nội dung chính",
+    "points": [
+      "LLM vs. AI Agent",
+      "Phân biệt giữa mô hình ngôn ngữ và tác nhân hành động.",
+      "Cấu trúc Agent",
+      "Giải phẫu các thành phần cốt lõi: Nhận thức, Lập kế hoạch, Công cụ.",
+      "Gemini Gems",
+      "Công cụ tạo và tùy chỉnh AI Agent mạnh mẽ từ Google.",
+      "Thực hành",
+      "Lên ý tưởng xây dựng một trợ lý học tập thông minh."
+    ],
+    "core": true
+  },
+  "th6-3": {
+    "caption": "Sự tiến hóa của AI",
+    "points": [
+      "Sự tiến hóa của AI",
+      "Từ việc chỉ \"biết\" (Chatbot) đến khả năng \"làm\" (Agent)"
+    ],
+    "core": true
+  },
+  "th6-4": {
+    "caption": "LLM: \"Bộ não\" uyên bác",
+    "points": [
+      "Bản chất: Là mô hình xác suất, dự đoán từ tiếp theo dựa trên dữ liệu đã học.",
+      "Sức mạnh: Xử lý ngôn ngữ, tóm tắt, dịch thuật, sáng tạo nội dung.",
+      "Hạn chế:",
+      "\"Bị cô lập\": Không thể tương tác trực tiếp với thế giới bên ngoài.",
+      "Giới hạn kiến thức (Knowledge Cutoff).",
+      "Thụ động: Chỉ trả lời khi được hỏi."
+    ],
+    "core": true
+  },
+  "th6-5": {
+    "caption": "AI Agent: \"Bộ não + Chân tay\"",
+    "points": [
+      "Định nghĩa: Hệ thống AI có khả năng tự chủ (autonomy) để đạt được mục tiêu cụ thể.",
+      "Năng lực cốt lõi:",
+      "Sử dụng công cụ: Gọi API, duyệt web, chạy code.",
+      "Lập kế hoạch: Tự chia nhỏ vấn đề thành các bước.",
+      "Hành động: Thực thi tác vụ thay vì chỉ đưa ra lời khuyên."
+    ],
+    "core": true
+  },
+  "th6-6": {
+    "caption": "So sánh trực quan",
+    "points": [],
+    "core": true
+  },
+  "th6-7": {
+    "caption": "Ví dụ so sánh",
+    "points": [
+      "LLM là Thư viện",
+      "Bạn hỏi: \"Làm sao để nướng bánh?\"",
+      "LLM trả lời: Đưa cho bạn công thức nướng bánh chi tiết.",
+      "\"Đây là kiến thức bạn cần.\"",
+      "Agent là Quản gia",
+      "Bạn yêu cầu: \"Hãy nướng bánh cho tôi.\"",
+      "Agent hành động: Kiểm tra tủ lạnh, đặt mua nguyên liệu thiếu, bật lò nướng.",
+      "\"Tôi đã hoàn thành việc đó cho bạn.\""
+    ],
+    "core": true
+  },
+  "th6-8": {
+    "caption": "Giải phẫu một Agent",
+    "points": [
+      "Giải phẫu một Agent",
+      "Cơ chế hoạt động bên trong \"hộp đen\""
+    ],
+    "core": true
+  },
+  "th6-9": {
+    "caption": "Vòng lặp nhận thức (The Loop)",
+    "points": [
+      "1. Nhận thức (Perception)",
+      "Tiếp nhận thông tin từ môi trường (Văn bản, Hình ảnh, Âm thanh).",
+      "2. Bộ não (Brain)",
+      "Lập kế hoạch, suy luận (Reasoning) và ra quyết định sử dụng công cụ.",
+      "3. Hành động (Action)",
+      "Thực thi thông qua Công cụ (Tools) hoặc API.",
+      "4. Bộ nhớ (Memory)",
+      "Lưu trữ ngữ cảnh và kết quả để học hỏi cho lần sau."
+    ],
+    "core": true
+  },
+  "th6-10": {
+    "caption": "Lập kế hoạch (Planning)",
+    "points": [
+      "Chain of Thought (CoT): Tự suy nghĩ từng bước một trước khi hành động.",
+      "Decomposition: Chia nhỏ một mục tiêu lớn (VD: \"Lập trình game\") thành các tác vụ nhỏ (Viết cốt truyện -> Thiết kế nhân vật -> Code).",
+      "Self-Reflection: Tự đánh giá kế hoạch của chính mình và điều chỉnh nếu gặp lỗi."
+    ],
+    "core": true
+  },
+  "th6-11": {
+    "caption": "Công cụ (Tools) - Cánh tay nối dài",
+    "points": [
+      "Agent không chỉ nói suông, nó sử dụng các công cụ kỹ thuật số:",
+      "Web Search: Google Search để lấy thông tin thời gian thực.",
+      "Code Interpreter: Chạy Python để tính toán phức tạp hoặc vẽ biểu đồ.",
+      "API Integrations: Kết nối với Gmail, Calendar, Slack, CRM.",
+      "File System: Đọc/Ghi file, xử lý tài liệu."
+    ],
+    "core": true
+  },
+  "th6-12": {
+    "caption": "Bộ nhớ (Memory)",
+    "points": [
+      "Bộ nhớ ngắn hạn",
+      "(Short-term Memory)",
+      "Là ngữ cảnh của cuộc hội thoại hiện tại (Context Window).",
+      "Giúp Agent nhớ bạn vừa nói gì 5 phút trước.",
+      "Bộ nhớ dài hạn",
+      "(Long-term Memory)",
+      "Sử dụng Vector Database (RAG) để lưu trữ thông tin vĩnh viễn.",
+      "Giúp Agent nhớ sở thích của bạn từ tuần trước hoặc truy xuất tài liệu công ty."
+    ],
+    "core": true
+  },
+  "th6-13": {
+    "caption": "Lợi ích & Ứng dụng",
+    "points": [
+      "Lợi ích & Ứng dụng",
+      "AI Agent đang thay đổi cách chúng ta làm việc như thế nào?"
+    ],
+    "core": true
+  },
+  "th6-14": {
+    "caption": "Trợ lý cá nhân toàn năng",
+    "points": [
+      "Bài toán: Lập kế hoạch du lịch.",
+      "Bước 1: Tìm vé máy bay giá rẻ nhất cho ngày đã chọn.",
+      "Bước 2: Đặt phòng khách sạn gần trung tâm.",
+      "Bước 3: Lên lịch trình tham quan dựa trên sở thích và thời tiết dự báo.",
+      "Bước 4: Thêm tất cả vào Google Calendar của bạn."
+    ],
+    "core": true
+  },
+  "th6-15": {
+    "caption": "Lập trình & Phân tích dữ liệu",
+    "points": [
+      "analyze_data",
+      "# AI Agent Logic",
+      "return",
+      "# Agent executing...",
+      "> Reading CSV... Done.",
+      "> Fixing missing values... Done.",
+      "> Generating chart.png... Done.",
+      "Devin / GitHub Copilot",
+      "Tự động phát hiện lỗi (bug), viết test case và đề xuất code sửa lỗi (Pull Request) mà không cần con người can thiệp.",
+      "Data Analyst Agent",
+      "Nhận file Excel thô -> Tự làm sạch dữ liệu -> Chạy mô hình thống kê -> Vẽ biểu đồ xu hướng -> Xuất báo cáo PDF."
+    ],
+    "core": true
+  },
+  "th6-16": {
+    "caption": "Thách thức hiện tại",
+    "points": [
+      "Vòng lặp vô tận",
+      "Agent có thể bị kẹt trong một vòng lặp logic mà không tìm được lối ra (Infinite Loops).",
+      "Hallucination",
+      "Nếu \"Bộ não\" sai, hành động sẽ sai. Agent có thể thực hiện những hành động gây hại dựa trên thông tin sai lệch.",
+      "Chi phí",
+      "Mỗi bước suy luận và hành động đều tốn token, chi phí vận hành Agent cao hơn nhiều so với Chatbot."
+    ],
+    "core": true
+  },
+  "th6-17": {
+    "caption": "Gemini Gems",
+    "points": [
+      "Công cụ tạo AI Agent cá nhân hóa"
+    ],
+    "core": true
+  },
+  "th6-18": {
+    "caption": "Gemini Gems là gì",
+    "points": [
+      "Gems là các phiên bản tùy chỉnh của Gemini, được thiết kế để trở thành chuyên gia trong các lĩnh vực cụ thể.",
+      "Writing Editor Gem",
+      "Coding Guru Gem",
+      "Workout Planner Gem",
+      "Không cần biết Code: Tạo Agent chỉ bằng ngôn ngữ tự nhiên.",
+      "Chuyên môn hóa: Đóng vai Coding Partner, Writing Coach, hay Career Guide.",
+      "Lưu trữ ngữ cảnh: Gems nhớ các hướng dẫn (Instructions) của bạn vĩnh viễn, không cần nhắc lại mỗi lần chat."
+    ],
+    "core": true
+  },
+  "th6-19": {
+    "caption": "Thực hành: Agent Học Tập",
+    "points": [
+      "Hãy tưởng tượng chúng ta tạo ra một Gem tên là \"Gia sư IELTS\".",
+      "Bước 1: Xác định vai trò (Persona)",
+      "\"Bạn là một giám khảo IELTS kỳ cựu với 15 năm kinh nghiệm, nghiêm khắc nhưng tận tâm.\"",
+      "Bước 2: Xác định Nhiệm vụ (Goal)",
+      "\"Nhiệm vụ của bạn là chấm bài Writing Task 2, chỉ ra lỗi ngữ pháp, từ vựng và chấm điểm theo barem chính thức.\""
+    ],
+    "core": true
+  },
+  "th6-20": {
+    "caption": "Thiết lập Chỉ dẫn (Instructions)",
+    "points": [
+      "Prompt mẫu cho Gems:",
+      "1. Luôn bắt đầu bằng việc nhận xét tổng quan về tính mạch lạc (Coherence).",
+      "2. Liệt kê danh sách các lỗi ngữ pháp và phiên bản sửa lại.",
+      "3. Đề xuất 3 từ vựng C1 nâng cao để thay thế cho các từ đơn giản trong bài.",
+      "4. Tuyệt đối không viết lại toàn bộ bài văn hộ học sinh, chỉ đưa ra gợi ý.",
+      "5. Kết thúc bằng một câu hỏi gợi mở để học sinh tự suy nghĩ thêm.",
+      "Tại sao cần chi tiết?",
+      "Một Agent tốt cần có Ràng buộc (Constraints).",
+      "Nếu không có chỉ dẫn số 4, Agent có thể làm bài hộ học sinh thay vì dạy họ cách làm -> Sai mục đích của \"Gia sư\"."
+    ],
+    "core": true
+  },
+  "th6-21": {
+    "caption": "Tương lai: Multi-Agent Systems",
+    "points": [
+      "Chatbot đơn lẻ",
+      "Hỏi đáp 1-1 đơn giản.",
+      "Single Agent",
+      "Sử dụng công cụ để thực hiện tác vụ.",
+      "Multi-Agent",
+      "Các Agent (Coder, Designer, Manager) phối hợp làm việc nhóm.",
+      "Trí tuệ nhân tạo tổng quát tự chủ hoàn toàn."
+    ],
+    "core": true
+  },
+  "th6-22": {
+    "caption": "Hỏi & Đáp",
+    "points": [],
+    "core": false
+  },
+  "th6-23": {
+    "caption": "Image Sources",
+    "points": [],
+    "core": false
+  },
+  "th6-24": {
+    "caption": "Image Sources",
+    "points": [],
+    "core": false
+  }
+}

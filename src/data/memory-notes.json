@@ -1,0 +1,264 @@
+{
+  "lt1": [
+    {
+      "slide": 9,
+      "title": "Nghĩa hẹp và nghĩa rộng",
+      "detail": "Nghĩa hẹp tập trung vào mua bán hàng hóa, dịch vụ qua phương tiện điện tử. Nghĩa rộng còn xét việc xử lý và truyền dữ liệu, quảng cáo, bán hàng và phân phối."
+    },
+    {
+      "slide": 11,
+      "title": "Hai góc nhìn MSDP và IMBSA",
+      "detail": "MSDP gồm Marketing, Sales, Distribution và Payment. IMBSA dùng góc nhìn quản lý qua Infrastructure, Message, Basic Rules, Specific Rules và Application."
+    },
+    {
+      "slide": 30,
+      "title": "Đọc mô hình theo hai bên giao dịch",
+      "detail": "B, C và G lần lượt chỉ doanh nghiệp, người tiêu dùng và chính phủ. Slide 31–36 triển khai B2B, B2C, C2C, B2G, C2B và C2G bằng định nghĩa cùng ví dụ."
+    },
+    {
+      "slide": 41,
+      "title": "Bán đa kênh cần sự liền mạch",
+      "detail": "Omnichannel liên kết các điểm tiếp xúc trực tuyến và truyền thống để khách có trải nghiệm nhất quán giữa các kênh."
+    },
+    {
+      "slide": 51,
+      "title": "Điều kiện triển khai",
+      "detail": "Slide 51–53 nhóm các điều kiện từ hạ tầng, thanh toán và pháp lý đến giao vận, nguồn nhân lực, thị trường và hỗ trợ của nhà nước."
+    }
+  ],
+  "lt2": [
+    {
+      "slide": 9,
+      "title": "Ba tầng IoT",
+      "detail": "Perception thu dữ liệu từ thiết bị và cảm biến. Network truyền dữ liệu. Application cung cấp dịch vụ mà người dùng tương tác."
+    },
+    {
+      "slide": 22,
+      "title": "Bốn đặc trưng Big Data trong slide",
+      "detail": "Khối lượng, đa dạng, tốc độ và giá trị. Hãy gắn mỗi đặc trưng với một khía cạnh khác nhau của tập dữ liệu."
+    },
+    {
+      "slide": 38,
+      "title": "Từ giao dịch tới chuỗi khối",
+      "detail": "Giao dịch được đưa vào khối, gửi tới mạng và xác thực. Khối hợp lệ được bổ sung vào chuỗi và các nút lưu trạng thái cập nhật."
+    },
+    {
+      "slide": 50,
+      "title": "AI tạo sinh",
+      "detail": "Nhóm công cụ này dùng mẫu đã học để tạo đầu ra mới, như văn bản, hình ảnh và các dạng nội dung khác. Slide sau tách ứng dụng khỏi các rủi ro cần xem xét."
+    },
+    {
+      "slide": 64,
+      "title": "VR và AR",
+      "detail": "Thực tế ảo đưa người dùng vào môi trường mô phỏng. Thực tế tăng cường bổ sung lớp nội dung số vào góc nhìn thế giới thực."
+    }
+  ],
+  "lt3": [
+    {
+      "slide": 22,
+      "title": "Năng lực cốt lõi của chương trình",
+      "detail": "Slide kết nối kiến thức kinh tế, CNTT, quản trị kinh doanh với hệ thống TMĐT, thanh toán, chuỗi cung ứng, chiến lược và quản trị rủi ro."
+    },
+    {
+      "slide": 25,
+      "title": "Đọc khung theo từng khối",
+      "detail": "Khung được trình bày theo đại cương, cơ sở ngành, bổ trợ, chuyên ngành và thực tập hoặc tốt nghiệp. Đọc giá trị từng dòng ngay trên bảng để tránh nhầm giữa số bắt buộc và tự chọn."
+    },
+    {
+      "slide": 33,
+      "title": "Phân biệt học phần và điều kiện tốt nghiệp",
+      "detail": "Điều kiện làm đồ án hoặc khóa luận nằm ở mục riêng. Khi ôn, tách quy định này khỏi danh sách học phần và tổng tín chỉ."
+    },
+    {
+      "slide": 35,
+      "title": "Nền tảng, chuyên sâu, ứng dụng",
+      "detail": "Sơ đồ qua các năm đi từ kiến thức nền tảng tới chuyên sâu và ứng dụng thực tế, sau đó nối vào mục tiêu nghề nghiệp."
+    },
+    {
+      "slide": 39,
+      "title": "Kế hoạch chia theo năm và kỳ",
+      "detail": "Slide 39 nêu cấu trúc năm học và tải tín chỉ dự kiến. Các slide tiếp theo cho biết tên môn và số tín chỉ ở từng kỳ."
+    }
+  ],
+  "lt4": [
+    {
+      "slide": 9,
+      "title": "Tự học có quy trình",
+      "detail": "Xác định mục tiêu, lập kế hoạch, quản lý thời gian, chọn lọc tài liệu và kiểm tra lại kiến thức là các bước slide khuyến nghị."
+    },
+    {
+      "slide": 24,
+      "title": "Giữ dấu vết của tài liệu",
+      "detail": "Ghi nguồn khi thu thập và đọc tài liệu giúp tìm lại bằng chứng và tránh nhầm nguồn khi trích dẫn."
+    },
+    {
+      "slide": 35,
+      "title": "AIDA khi thuyết trình",
+      "detail": "Attention thu hút chú ý, Interest tạo hứng thú, Desire khơi gợi mong muốn, Action hướng tới hành động."
+    },
+    {
+      "slide": 58,
+      "title": "Nhóm hoạt động hiệu quả",
+      "detail": "Đối chiếu các tiêu chí trong slide về mục tiêu, phân công, giao tiếp và phối hợp để thấy nhóm cần điều chỉnh khâu nào."
+    },
+    {
+      "slide": 68,
+      "title": "Bắt đầu bằng nguyên nhân",
+      "detail": "Bài bỏ giỏ hàng minh họa việc kiểm tra dữ liệu và xác định điểm gây bỏ giỏ trước khi chọn giải pháp cho quy trình thanh toán."
+    }
+  ],
+  "lt5": [
+    {
+      "slide": 7,
+      "title": "Liêm chính học thuật",
+      "detail": "Trung thực trong bài làm, ghi nguồn và tôn trọng sở hữu trí tuệ là các nguyên tắc cần nhớ khi dùng bài viết, ý tưởng hoặc dữ liệu của người khác."
+    },
+    {
+      "slide": 9,
+      "title": "Vụ Diederik Stapel",
+      "detail": "Tài liệu mô tả việc tạo và báo cáo dữ liệu giả để phù hợp với giả thuyết. Đây là ví dụ về vi phạm tính trung thực trong nghiên cứu."
+    },
+    {
+      "slide": 15,
+      "title": "Ứng xử với khách và đối tác",
+      "detail": "Cung cấp thông tin trung thực, tôn trọng đối tác, có trách nhiệm với phàn nàn và giữ những cam kết đã đưa ra."
+    },
+    {
+      "slide": 16,
+      "title": "Công nghệ đi kèm trách nhiệm",
+      "detail": "Bảo mật thông tin, quyền riêng tư và an ninh dữ liệu là các yếu tố liên quan trực tiếp đến đạo đức kinh doanh trực tuyến."
+    }
+  ],
+  "th1": [
+    {
+      "slide": 3,
+      "title": "Tạo sinh tạo đầu ra mới",
+      "detail": "Slide liệt kê văn bản, hình ảnh, âm thanh và video là các dạng nội dung mà GenAI có thể tạo."
+    },
+    {
+      "slide": 4,
+      "title": "Phân biệt phân loại và tạo sinh",
+      "detail": "Discriminative AI tìm cách phân loại hoặc dự đoán đầu ra. Generative AI tạo nội dung dựa trên các đặc điểm đã học."
+    },
+    {
+      "slide": 7,
+      "title": "Đọc họ mô hình theo cách dùng",
+      "detail": "Bảng trong buổi học phân biệt các phiên bản Gemini theo kích thước, môi trường hoạt động và nhiệm vụ phù hợp."
+    },
+    {
+      "slide": 15,
+      "title": "Kiểm tra ảo giác",
+      "detail": "Buổi học nhấn mạnh việc xác thực nguồn và số liệu bất kể đầu ra của mô hình có vẻ mạch lạc đến đâu."
+    }
+  ],
+  "th2": [
+    {
+      "slide": 2,
+      "title": "Google Labs là nơi thử nghiệm",
+      "detail": "Khái niệm sandbox trong slide giúp hiểu vì sao công cụ được thử sớm, lấy phản hồi rồi tiếp tục cải tiến."
+    },
+    {
+      "slide": 6,
+      "title": "Whisk phối tham chiếu",
+      "detail": "Mô tả trên slide cho thấy các tham chiếu chủ thể, bối cảnh và phong cách được dùng để tạo ý tưởng hình ảnh."
+    },
+    {
+      "slide": 9,
+      "title": "Audio Overview gắn với tài liệu nguồn",
+      "detail": "Tính năng chuyển tài liệu thành nội dung nghe theo dạng cuộc trò chuyện, dùng để xem nhanh các ý lớn hoặc ôn lại."
+    },
+    {
+      "slide": 20,
+      "title": "Test & Learn",
+      "detail": "Thử nhanh, xem kết quả, phản hồi và điều chỉnh. Buổi học dùng thực nghiệm để minh họa cách thu được thông tin từ một lần thử."
+    }
+  ],
+  "th3": [
+    {
+      "slide": 10,
+      "title": "Nhớ ba bước RAG",
+      "detail": "Retrieval tìm đoạn liên quan, Augmentation đưa đoạn đó vào ngữ cảnh, Generation tạo câu trả lời dựa trên ngữ cảnh."
+    },
+    {
+      "slide": 14,
+      "title": "Nạp nguồn trước khi hỏi",
+      "detail": "Bước Ingestion đưa tài liệu vào hệ thống để các câu hỏi và trích dẫn có nội dung để đối chiếu."
+    },
+    {
+      "slide": 23,
+      "title": "Trích dẫn là điểm bắt đầu kiểm chứng",
+      "detail": "Mở trích dẫn, xem đoạn gốc và kiểm tra nó có thực sự hỗ trợ câu trả lời hay không."
+    },
+    {
+      "slide": 25,
+      "title": "Tìm chứng cứ trái chiều",
+      "detail": "Khi xem xét giả thuyết, hãy nhận diện thiên kiến xác nhận và chủ động tìm dữ liệu thách thức nhận định ban đầu."
+    }
+  ],
+  "th4": [
+    {
+      "slide": 3,
+      "title": "Bốn phần của prompt",
+      "detail": "Persona xác định vai trò, Task nêu đầu việc, Context cung cấp bối cảnh và Format chỉ rõ dạng đầu ra."
+    },
+    {
+      "slide": 6,
+      "title": "Bối cảnh làm rõ đối tượng",
+      "detail": "Nêu người xem, mục tiêu và các giới hạn triển khai để nội dung đầu ra phù hợp tình huống sử dụng."
+    },
+    {
+      "slide": 17,
+      "title": "Quy trình từ ý tưởng tới chỉnh sửa",
+      "detail": "Bốn bước trong buổi học gồm ý tưởng, dàn ý, viết nháp và tinh chỉnh."
+    },
+    {
+      "slide": 24,
+      "title": "AI có thể đóng vai phản biện",
+      "detail": "Dùng chế độ phản biện để tìm điểm yếu của bản nháp, rồi tự đánh giá phản hồi và quyết định sửa nội dung nào."
+    }
+  ],
+  "th5": [
+    {
+      "slide": 6,
+      "title": "Ánh sáng làm đổi cảm giác",
+      "detail": "Slide đối chiếu các hiệu ứng ánh sáng, trong đó Golden Hour mang tông vàng ấm. Ánh sáng là một tham số có thể chỉ định trong prompt."
+    },
+    {
+      "slide": 8,
+      "title": "Chọn tỷ lệ theo nơi dùng",
+      "detail": "1:1 là khung vuông, 9:16 là khung dọc cho video ngắn, 16:9 là khung ngang."
+    },
+    {
+      "slide": 17,
+      "title": "Hai cách khởi tạo video",
+      "detail": "Text-to-video bắt đầu từ mô tả chữ. Image-to-video dùng ảnh tham chiếu để định hình khung cảnh và chủ thể."
+    },
+    {
+      "slide": 21,
+      "title": "SynthID hỗ trợ nhận diện",
+      "detail": "Bài học giới thiệu SynthID như dấu nhận diện kỹ thuật số cho nội dung AI và đặt nó trong nhóm vấn đề trách nhiệm khi chia sẻ."
+    }
+  ],
+  "th6": [
+    {
+      "slide": 5,
+      "title": "Agent có mục tiêu và khả năng hành động",
+      "detail": "Slide mô tả Agent bằng tính tự chủ hướng đến mục tiêu. Công cụ cho phép thực thi tác vụ ngoài việc đưa ra câu trả lời."
+    },
+    {
+      "slide": 9,
+      "title": "Bốn khâu của vòng lặp",
+      "detail": "Nhận thức nhận đầu vào, bộ não lập kế hoạch, công cụ thực hiện hành động và bộ nhớ lưu ngữ cảnh hoặc kết quả."
+    },
+    {
+      "slide": 10,
+      "title": "Chia nhỏ nhiệm vụ",
+      "detail": "Decomposition tách mục tiêu lớn thành việc con. Self-Reflection dùng để đánh giá lại kế hoạch và điều chỉnh khi có lỗi."
+    },
+    {
+      "slide": 16,
+      "title": "Ba giới hạn cần nhớ",
+      "detail": "Vòng lặp vô tận, ảo giác và chi phí là ba thách thức được nêu trong slide. Một đầu ra sai có thể kéo theo hành động sai."
+    }
+  ]
+}

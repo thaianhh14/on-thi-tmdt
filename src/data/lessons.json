@@ -1,0 +1,536 @@
+{
+  "lt1": {
+    "title": "Tổng quan về thương mại điện tử",
+    "description": "Khái niệm, mô hình giao dịch, lợi ích và xu hướng phát triển.",
+    "sections": [
+      {
+        "start": 1,
+        "end": 8,
+        "title": "Học phần và tiến trình phát triển",
+        "points": [
+          "Học phần giới thiệu nền tảng của ngành, công nghệ, chương trình đào tạo, kỹ năng và đạo đức.",
+          "Mục tiêu, tài liệu, nhiệm vụ sinh viên và cách đánh giá trình bày ở các slide đầu.",
+          "Các giai đoạn phát triển cho thấy TMĐT chuyển từ hiện diện trên web đến tích hợp sâu hơn với hoạt động kinh doanh."
+        ]
+      },
+      {
+        "start": 9,
+        "end": 16,
+        "title": "Khái niệm và phạm vi TMĐT",
+        "points": [
+          "Nghĩa hẹp tập trung vào giao dịch mua bán trực tuyến. Nghĩa rộng bao gồm việc trao đổi thông tin và thực hiện các hoạt động thương mại bằng phương tiện điện tử.",
+          "Một giao dịch có thể điện tử hóa một phần hoặc toàn bộ quy trình. Theo góc độ doanh nghiệp, MSDP gồm Marketing, Sales, Distribution và Payment.",
+          "Theo góc độ quản lý, IMBSA gồm hạ tầng, thông điệp, quy tắc cơ bản, quy tắc riêng và ứng dụng."
+        ]
+      },
+      {
+        "start": 17,
+        "end": 28,
+        "title": "So sánh với thương mại truyền thống",
+        "points": [
+          "So sánh theo công nghệ, phạm vi thị trường, cơ sở hạ tầng, trải nghiệm, quảng cáo, thanh toán và hậu mãi.",
+          "Luồng mua trực tuyến thường đi từ tìm kiếm, xem thông tin, so sánh, đặt mua đến nhận hàng và chăm sóc sau bán.",
+          "Cửa hàng trực tiếp thuận lợi cho việc kiểm tra sản phẩm tại chỗ. Kênh số giúp truy cập từ xa và hỗ trợ theo dõi đơn hàng."
+        ]
+      },
+      {
+        "start": 29,
+        "end": 36,
+        "title": "Các mô hình giao dịch",
+        "points": [
+          "Nhận diện mô hình bằng vai trò của từng bên. B2B là doanh nghiệp với doanh nghiệp, B2C là doanh nghiệp với người tiêu dùng và C2C là giữa người tiêu dùng.",
+          "C2B mô tả cá nhân cung cấp giá trị cho doanh nghiệp. B2G là doanh nghiệp cung cấp hàng hóa hoặc dịch vụ cho chính phủ. C2G là cá nhân tương tác trực tuyến với cơ quan nhà nước.",
+          "Sơ đồ tổng quan cũng minh họa D2C, trong đó thương hiệu bán trực tiếp cho người tiêu dùng. Hãy xác định người bán và người mua trong giao dịch cụ thể."
+        ]
+      },
+      {
+        "start": 37,
+        "end": 46,
+        "title": "Xu hướng phát triển",
+        "points": [
+          "Mobile commerce tối ưu mua hàng trên thiết bị di động. Social commerce đưa hoạt động mua sắm vào mạng xã hội. Omnichannel kết nối cửa hàng, website và các kênh khác để khách chuyển kênh liền mạch.",
+          "Các xu hướng còn gồm giao hàng nhanh và linh hoạt, thanh toán số, VR/AR, phát triển bền vững và tự động hóa kho hoặc giao nhận.",
+          "Khi phân tích một xu hướng, liên hệ công nghệ, điều kiện triển khai và tác động đến hành vi mua."
+        ]
+      },
+      {
+        "start": 47,
+        "end": 53,
+        "title": "Lợi ích, tác động và điều kiện phát triển",
+        "points": [
+          "Người tiêu dùng có thể mua thuận tiện và so sánh nhiều lựa chọn. Doanh nghiệp có thể mở rộng thị trường và tối ưu hoạt động.",
+          "Các rủi ro gồm chất lượng hàng hóa, gian lận, dữ liệu cá nhân và khó khăn hậu mãi.",
+          "Mạng, thanh toán, bảo mật, giao vận, pháp lý, lòng tin thị trường và hỗ trợ chính sách cần phối hợp."
+        ]
+      },
+      {
+        "start": 54,
+        "end": 56,
+        "title": "Cơ hội nghề nghiệp",
+        "points": [
+          "Có thể làm ở doanh nghiệp cung cấp giải pháp, đơn vị kinh doanh trực tuyến hoặc bộ phận vận hành và tiếp thị số.",
+          "Với bài tập dự báo xu hướng, nêu giả định, dẫn chứng và tác động đến các nhóm liên quan."
+        ]
+      }
+    ]
+  },
+  "lt2": {
+    "title": "Công nghệ trong thương mại điện tử",
+    "description": "IoT, dữ liệu lớn, Blockchain, AI và thực tế ảo trong kinh doanh số.",
+    "sections": [
+      {
+        "start": 3,
+        "end": 18,
+        "title": "Internet of Things (IoT)",
+        "points": [
+          "IoT kết nối thiết bị vật lý có cảm biến, phần mềm và khả năng trao đổi dữ liệu qua mạng.",
+          "Luồng điển hình gồm thu dữ liệu, truyền tải, xử lý rồi hiển thị hoặc kích hoạt hành động. Cần phân biệt tầng cảm nhận, kết nối và xử lý trong kiến trúc.",
+          "Trong TMĐT, có thể theo dõi tồn kho, điều kiện bảo quản và vận chuyển. Cân nhắc bảo mật, khả năng tương thích, chi phí và vận hành."
+        ]
+      },
+      {
+        "start": 19,
+        "end": 34,
+        "title": "Dữ liệu lớn (Big Data)",
+        "points": [
+          "Slide nêu bốn đặc trưng: Volume (khối lượng), Variety (đa dạng), Velocity (tốc độ) và Value (giá trị). Dữ liệu có thể đến từ giao dịch, hành vi duyệt web hoặc thiết bị.",
+          "Ứng dụng phân nhóm khách hàng, gợi ý sản phẩm, dự báo nhu cầu hoặc phát hiện bất thường.",
+          "Dữ liệu nhiều chỉ tạo giá trị khi kiểm soát chất lượng, quyền riêng tư và chi phí xử lý. Các ví dụ Google trong slide minh họa cách ứng dụng dữ liệu."
+        ]
+      },
+      {
+        "start": 35,
+        "end": 44,
+        "title": "Blockchain",
+        "points": [
+          "Các khối chứa bản ghi và liên kết bằng hàm băm. Các bên tham gia xác thực cập nhật theo cơ chế của mạng.",
+          "Tính khó sửa và khả năng kiểm tra lịch sử hỗ trợ truy xuất nguồn gốc và đối soát.",
+          "Ứng dụng gồm kiểm chứng chuỗi cung ứng, xác thực hàng hóa, thanh toán và hợp đồng thông minh. Chất lượng dữ liệu đầu vào vẫn phải kiểm soát."
+        ]
+      },
+      {
+        "start": 45,
+        "end": 57,
+        "title": "AI và AI tạo sinh",
+        "points": [
+          "AI hỗ trợ dự đoán, nhận diện, hiểu ngôn ngữ và tự động hóa. AI tạo sinh tạo đầu ra mới như văn bản, hình ảnh và âm thanh.",
+          "Ứng dụng TMĐT gồm gợi ý, trợ lý hỗ trợ khách, soạn mô tả sản phẩm và sáng tạo nội dung tiếp thị.",
+          "Kiểm tra ảo giác, thiên lệch, quyền riêng tư, sở hữu trí tuệ và tác động đến công việc. Giữ con người kiểm duyệt nội dung quan trọng."
+        ]
+      },
+      {
+        "start": 58,
+        "end": 70,
+        "title": "Thực tế ảo và tăng cường",
+        "points": [
+          "VR tạo môi trường mô phỏng. Phân biệt trải nghiệm không nhập vai, bán nhập vai và hoàn toàn nhập vai.",
+          "AR bổ sung thông tin hoặc vật thể số vào môi trường thật. Thử đồ hoặc xem đồ nội thất qua camera là ví dụ dễ nhận diện.",
+          "Showroom ảo, xem sản phẩm và trải nghiệm nhập vai có thể hỗ trợ quyết định mua. Cân nhắc chi phí dựng nội dung và khả năng tiếp cận."
+        ]
+      }
+    ]
+  },
+  "lt3": {
+    "title": "Chương trình đào tạo TMĐT",
+    "description": "Khoa, chuẩn đầu ra và lộ trình học gắn với vị trí nghề nghiệp.",
+    "sections": [
+      {
+        "start": 3,
+        "end": 15,
+        "title": "Khoa Công nghệ số liên ngành",
+        "points": [
+          "Tìm hiểu khoa, ngành TMĐT, đội ngũ, câu lạc bộ học thuật và hợp tác doanh nghiệp theo bộ slide.",
+          "Tận dụng các hoạt động học thuật để làm dự án và kết nối nghề nghiệp. Thông tin tổ chức, nhân sự phản ánh thời điểm của tài liệu."
+        ]
+      },
+      {
+        "start": 16,
+        "end": 24,
+        "title": "Mục tiêu và chuẩn đầu ra",
+        "points": [
+          "Phân biệt mục tiêu đào tạo với chuẩn đầu ra. Chuẩn đầu ra mô tả kiến thức, kỹ năng, mức tự chủ và trách nhiệm người học cần thể hiện.",
+          "Dùng nhu cầu tuyển dụng và các vị trí việc làm trong slide để liên hệ từng chuẩn với sản phẩm hoặc năng lực cụ thể.",
+          "Liên hệ kiến thức kinh doanh, công nghệ và phân tích dữ liệu với năng lực triển khai TMĐT."
+        ]
+      },
+      {
+        "start": 25,
+        "end": 32,
+        "title": "Khung đào tạo",
+        "points": [
+          "Slide chia chương trình thành đại cương, cơ sở ngành, bổ trợ, chuyên ngành và thực tập hoặc tốt nghiệp.",
+          "Các bảng gốc ghi từng học phần, tín chỉ và nhóm bắt buộc hoặc tự chọn. Dùng bảng của đúng khóa khi lập kế hoạch cá nhân.",
+          "Slide 25 ghi tổng 134 tín chỉ, trong khi năm khối liệt kê trên slide cộng thành 133. Đối chiếu chương trình của đúng khóa nếu cần dùng tổng tín chỉ."
+        ]
+      },
+      {
+        "start": 33,
+        "end": 34,
+        "title": "Tốt nghiệp và thang điểm",
+        "points": [
+          "Đọc riêng điều kiện làm đồ án hoặc khóa luận và cách đánh giá ở hai slide nguồn.",
+          "Phân biệt yêu cầu hoàn thành của chương trình với lựa chọn học phần theo từng kỳ."
+        ]
+      },
+      {
+        "start": 35,
+        "end": 38,
+        "title": "Học theo mục tiêu nghề nghiệp",
+        "points": [
+          "Lộ trình đi từ kiến thức nền tảng, chuyên sâu đến ứng dụng thực tế.",
+          "Chọn hướng công việc, xác định năng lực còn thiếu và tìm dự án, học phần, hoặc vị trí thực tập phù hợp."
+        ]
+      },
+      {
+        "start": 39,
+        "end": 43,
+        "title": "Kế hoạch học tập dự kiến",
+        "points": [
+          "Đối chiếu bảng năm I–IV trong tài liệu khi ôn phần lộ trình.",
+          "Kế hoạch dự kiến giúp theo dõi thứ tự đầu vào, tải tín chỉ và mốc thực tập. Quy định áp dụng cho từng khóa cần đối chiếu với nhà trường."
+        ]
+      }
+    ]
+  },
+  "lt4": {
+    "title": "Kỹ năng trong ngành TMĐT",
+    "description": "Tự nghiên cứu, giao tiếp, làm việc nhóm và giải quyết vấn đề.",
+    "sections": [
+      {
+        "start": 3,
+        "end": 26,
+        "title": "Tự học và tự nghiên cứu",
+        "points": [
+          "Tự học cần mục tiêu, kế hoạch, chọn nguồn và tự đánh giá. Nghiên cứu cần câu hỏi, thu thập bằng chứng, phân tích và trình bày kết quả.",
+          "Dùng sơ đồ tư duy để nhóm chủ đề và tìm các quan hệ. Khi tra cứu, điều chỉnh từ khóa, lọc và đánh giá độ tin cậy nguồn.",
+          "Ghi lại tác giả, thời điểm, nguồn và nhận xét khi tìm tài liệu để trích dẫn và kiểm tra lại được."
+        ]
+      },
+      {
+        "start": 27,
+        "end": 45,
+        "title": "Giao tiếp và thuyết trình",
+        "points": [
+          "Chọn cách giao tiếp theo đối tượng và tình huống. Kết hợp lắng nghe, phản hồi và tín hiệu phi ngôn ngữ.",
+          "AIDA gồm Attention, Interest, Desire và Action. Bài thuyết trình thường có mở bài, thân bài và kết luận hoặc lời mời hành động.",
+          "Luyện trước, tổ chức minh họa, quản lý thời gian và chuẩn bị trả lời câu hỏi."
+        ]
+      },
+      {
+        "start": 46,
+        "end": 60,
+        "title": "Làm việc độc lập và theo nhóm",
+        "points": [
+          "Làm độc lập cần chủ động, thời gian biểu và trách nhiệm cá nhân. Làm nhóm cần mục tiêu chung, phân vai và đồng bộ tiến độ.",
+          "Nhóm có thể tận dụng chuyên môn khác nhau nhưng gặp mơ hồ trách nhiệm hoặc xung đột. Đặt tiêu chí thành công và cách phản hồi sớm.",
+          "Các công cụ quản lý công việc hỗ trợ theo dõi. Chất lượng phối hợp phụ thuộc cách nhóm thực hiện cam kết."
+        ]
+      },
+      {
+        "start": 61,
+        "end": 70,
+        "title": "Tư duy phản biện và giải quyết vấn đề",
+        "points": [
+          "Phân biệt dữ kiện với giả định, kiểm tra độ tin cậy và cân nhắc góc nhìn khác trước khi kết luận.",
+          "Với tình huống giảm giá, so sánh doanh số, biên lợi nhuận và tác động dài hạn. Với bỏ giỏ hàng, bắt đầu bằng dữ liệu để tìm bước có vấn đề.",
+          "Đề xuất phương án, triển khai thử nghiệm và đo kết quả theo tiêu chí đã chọn."
+        ]
+      }
+    ]
+  },
+  "lt5": {
+    "title": "Đạo đức học đường và nghề nghiệp",
+    "description": "Liêm chính học thuật, bảo mật và trách nhiệm với khách hàng.",
+    "sections": [
+      {
+        "start": 3,
+        "end": 5,
+        "title": "Đạo đức và chuẩn mực",
+        "points": [
+          "Đạo đức là hệ thống chuẩn mực và giá trị định hướng hành vi trong cộng đồng.",
+          "Khi phân tích một quyết định, xác định trách nhiệm cá nhân, ảnh hưởng với bên khác và mức độ công bằng."
+        ]
+      },
+      {
+        "start": 6,
+        "end": 9,
+        "title": "Đạo đức giảng đường",
+        "points": [
+          "Tự làm bài, ghi công và trích nguồn đúng. Không bịa dữ liệu, đạo văn hoặc gian lận.",
+          "Tôn trọng người học khác và quy tắc lớp học. Vụ Diederik Stapel trong slide minh họa hậu quả khi làm giả dữ liệu nghiên cứu."
+        ]
+      },
+      {
+        "start": 10,
+        "end": 16,
+        "title": "Đạo đức nghề nghiệp trong TMĐT",
+        "points": [
+          "Thể hiện sự trung thực về giá, nội dung quảng cáo, sản phẩm, đánh giá và điều kiện đổi trả.",
+          "Chỉ thu thập và dùng dữ liệu phục vụ mục đích rõ, bảo vệ thông tin và đối xử công bằng với người mua và đối tác.",
+          "Chính sách, văn hóa, lãnh đạo, nhân viên và công nghệ cùng tác động đến hành vi đạo đức."
+        ]
+      },
+      {
+        "start": 17,
+        "end": 26,
+        "title": "Vai trò và bộ quy tắc ứng xử",
+        "points": [
+          "Vận dụng đạo đức vào bán hàng, vận hành, tiếp thị, chăm sóc khách, dữ liệu và hợp tác với đối tác.",
+          "Viết quy tắc rõ ràng và có cách thực hiện, đào tạo, tiếp nhận phản ánh cùng cơ chế rà soát."
+        ]
+      },
+      {
+        "start": 27,
+        "end": 28,
+        "title": "Phân tích tình huống",
+        "points": [
+          "Khi có dấu hiệu dùng lại nội dung học thuật, kiểm tra nguồn và thực hiện quy trình báo cáo phù hợp.",
+          "Khi nhận khiếu nại về hàng hỏng hoặc sai mô tả, lắng nghe, ghi nhận, đối chiếu và xử lý theo chính sách minh bạch."
+        ]
+      }
+    ]
+  },
+  "th1": {
+    "title": "Generative AI và Gemini",
+    "description": "AI tạo sinh, hệ sinh thái Gemini và cách làm việc có kiểm chứng.",
+    "sections": [
+      {
+        "start": 2,
+        "end": 5,
+        "title": "Từ phân loại đến tạo sinh",
+        "points": [
+          "AI tạo sinh tạo nội dung mới dựa vào dữ liệu đã học. Mô hình phân biệt thường nhận diện, dự đoán hoặc phân loại dữ liệu đầu vào.",
+          "Có thể dùng AI để gợi ý ý tưởng, tóm tắt và tăng năng suất. Đánh giá chất lượng của từng đầu ra."
+        ]
+      },
+      {
+        "start": 6,
+        "end": 12,
+        "title": "Hệ sinh thái Gemini",
+        "points": [
+          "Bộ slide so sánh họ mô hình và giao diện, gói sử dụng, tích hợp Google Workspace tại thời điểm dạy.",
+          "Gemini Nano minh họa hướng tối ưu chạy trên thiết bị. Hiểu vai trò của kiến trúc và quyền truy cập trước khi chọn công cụ."
+        ]
+      },
+      {
+        "start": 13,
+        "end": 19,
+        "title": "Tư duy Copilot và kiểm tra",
+        "points": [
+          "Người dùng đặt mục tiêu, cung cấp ngữ cảnh, đánh giá và chịu trách nhiệm về kết quả.",
+          "Xác thực số liệu, trích dẫn và nguồn chính. Thử bằng bài tập hỏi nối tiếp để điều chỉnh kết quả theo nhu cầu."
+        ]
+      }
+    ]
+  },
+  "th2": {
+    "title": "Sáng tạo với Google Labs",
+    "description": "Khám phá công cụ thử nghiệm và phương pháp Test & Learn.",
+    "sections": [
+      {
+        "start": 2,
+        "end": 5,
+        "title": "Labs như môi trường thử nghiệm",
+        "points": [
+          "Google Labs trong slide là nơi thử sản phẩm mới và thu phản hồi sớm.",
+          "Công cụ thử nghiệm có thể thay đổi. Dùng thử cho giả thuyết hoặc ý tưởng cụ thể rồi ghi lại cách làm hiệu quả."
+        ]
+      },
+      {
+        "start": 6,
+        "end": 14,
+        "title": "Chọn công cụ theo mục tiêu",
+        "points": [
+          "Whisk kết hợp tham chiếu để khám phá hình ảnh. NotebookLM làm việc với tài liệu và có Audio Overview.",
+          "MusicFX minh họa tạo nhạc, GenType tạo kiểu chữ, Food Mood tạo ý tưởng công thức. Say What You See luyện mô tả hình, Mixboard giúp dựng moodboard."
+        ]
+      },
+      {
+        "start": 15,
+        "end": 23,
+        "title": "Test & Learn trong thực hành",
+        "points": [
+          "Dùng công cụ để tạo nhanh nhiều phương án, chọn theo tiêu chí, nhận phản hồi rồi thử lại.",
+          "Bài tập 5-Minute Remix rèn thử nghiệm ý tưởng trong thời gian ngắn. Lưu những gì học được từ kết quả và cả lần thử thất bại."
+        ]
+      }
+    ]
+  },
+  "th3": {
+    "title": "NotebookLM và tư duy phản biện",
+    "description": "Đọc tài liệu theo nguồn, RAG và kiểm chứng câu trả lời.",
+    "sections": [
+      {
+        "start": 3,
+        "end": 7,
+        "title": "Giới hạn của mô hình ngôn ngữ",
+        "points": [
+          "Một câu trả lời trôi chảy có thể sai dữ kiện hoặc bịa trích dẫn. Mô hình sinh văn bản theo xác suất.",
+          "Trong học thuật, xác nhận luận điểm, con số và xuất xứ trước khi sử dụng, nhất là khi hệ quả của việc sai cao."
+        ]
+      },
+      {
+        "start": 8,
+        "end": 12,
+        "title": "NotebookLM, RAG và Source-First",
+        "points": [
+          "RAG truy xuất thông tin liên quan rồi đưa thông tin đó vào ngữ cảnh để mô hình tạo câu trả lời.",
+          "NotebookLM hướng tới bộ tài liệu do người dùng cung cấp và gắn liên kết nguồn. Độ tin cậy phụ thuộc nguồn và cách kiểm tra của người dùng."
+        ]
+      },
+      {
+        "start": 13,
+        "end": 20,
+        "title": "Quy trình làm việc với tài liệu",
+        "points": [
+          "Nạp nguồn có chất lượng, hỏi phạm vi rõ ràng, so sánh tài liệu, đọc trích dẫn và lưu ghi chú.",
+          "Audio Overview hỗ trợ ôn nghe. Ghi chú, cộng tác và tính đa phương thức phục vụ việc tổng hợp kết quả."
+        ]
+      },
+      {
+        "start": 21,
+        "end": 28,
+        "title": "Human-in-the-loop và kiểm chứng",
+        "points": [
+          "Mở trích dẫn, đọc đoạn gốc trong ngữ cảnh và đối chiếu một nguồn độc lập khi cần.",
+          "Tìm luận cứ trái chiều để giảm thiên kiến xác nhận. Con người đưa ra kết luận cuối cùng."
+        ]
+      }
+    ]
+  },
+  "th4": {
+    "title": "Prompt Engineering và viết kịch bản",
+    "description": "Cấu trúc prompt, viết theo vòng lặp và đồng sáng tạo với AI.",
+    "sections": [
+      {
+        "start": 2,
+        "end": 9,
+        "title": "Cấu trúc Persona, Task, Context, Format",
+        "points": [
+          "Persona đặt vai trò, Task nêu tác vụ, Context mô tả bối cảnh và ràng buộc, Format quy định đầu ra.",
+          "Dùng yêu cầu cụ thể, mô tả đối tượng và cung cấp ví dụ nếu định dạng phức tạp."
+        ]
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "title": "Chọn và phối hợp công cụ",
+        "points": [
+          "Bộ slide minh họa dùng công cụ theo sở trường, chẳng hạn nghiên cứu rồi chuyển sang biến kết quả thành bản viết.",
+          "Dùng cùng tiêu chí để kiểm tra chất lượng và kiểm chứng dữ kiện khi chuyển giữa các công cụ."
+        ]
+      },
+      {
+        "start": 16,
+        "end": 21,
+        "title": "Viết kịch bản theo bốn bước",
+        "points": [
+          "Bắt đầu từ ý tưởng, lập dàn ý, viết bản nháp và tinh chỉnh.",
+          "Tách yêu cầu từng cảnh. Nếu cần hình minh họa, chuyển cảnh thành mô tả shot, chủ thể và bối cảnh."
+        ]
+      },
+      {
+        "start": 22,
+        "end": 27,
+        "title": "Đồng sáng tạo và phản biện",
+        "points": [
+          "Dùng AI gợi ý và tìm điểm yếu. Con người chỉnh giọng văn, góc nhìn, mục đích và sự phù hợp với người xem.",
+          "Lặp bản nháp, phản hồi và chỉnh sửa. Đối chiếu sản phẩm cuối với mục tiêu ngay trước khi dùng."
+        ]
+      }
+    ]
+  },
+  "th5": {
+    "title": "Tạo hình và video với Nano Banana và Veo",
+    "description": "Viết prompt hình ảnh, chuyển cảnh thành video và kiểm tra nguồn gốc.",
+    "sections": [
+      {
+        "start": 2,
+        "end": 8,
+        "title": "Mô tả ảnh có chủ đích",
+        "points": [
+          "Bài học giới thiệu khuếch tán qua ý tưởng từ nhiễu đến hình ảnh để minh họa sinh ảnh.",
+          "Trong prompt, mô tả chủ thể, phong cách, ánh sáng, góc máy và tỷ lệ khung hình theo mục tiêu."
+        ]
+      },
+      {
+        "start": 9,
+        "end": 13,
+        "title": "Tạo và chỉnh ảnh",
+        "points": [
+          "Nano Banana trong slide minh họa việc tạo và chỉnh ảnh bằng yêu cầu tự nhiên.",
+          "Phóng to kiểm tra giải phẫu, chữ, chi tiết và tính nhất quán. Các mô tả phiên bản trong slide mang tính thời điểm."
+        ]
+      },
+      {
+        "start": 14,
+        "end": 18,
+        "title": "Tạo video",
+        "points": [
+          "Text-to-video bắt đầu từ lời mô tả. Image-to-video dùng ảnh làm tham chiếu cho cảnh chuyển động.",
+          "Nêu chuyển động chủ thể và camera, dùng cảnh ngắn phù hợp và kiểm tra chất lượng giữa các khung."
+        ]
+      },
+      {
+        "start": 19,
+        "end": 21,
+        "title": "Đạo đức nội dung tổng hợp",
+        "points": [
+          "Cân nhắc nguy cơ giả mạo, thông tin sai, quyền sử dụng hình và quyền của người xuất hiện.",
+          "SynthID được giới thiệu như dấu nhận diện kỹ thuật số. Đánh giá bối cảnh và trách nhiệm trước khi chia sẻ."
+        ]
+      },
+      {
+        "start": 22,
+        "end": 28,
+        "title": "Bài thực hành từ kịch bản đến video",
+        "points": [
+          "Soạn ý tưởng và chia shot, tạo ảnh cho từng shot, chuyển ảnh sang video rồi biên tập.",
+          "Đối chiếu tính nhất quán của chủ thể và câu chuyện trước khi xuất bản."
+        ]
+      }
+    ]
+  },
+  "th6": {
+    "title": "AI Agent và trợ lý hành động",
+    "description": "Vòng lặp, lập kế hoạch, công cụ, bộ nhớ và giới hạn của agent.",
+    "sections": [
+      {
+        "start": 3,
+        "end": 7,
+        "title": "LLM và tác nhân",
+        "points": [
+          "LLM sinh đầu ra từ ngữ cảnh. Một hệ thống agent tổ chức mô hình với mục tiêu, kế hoạch và khả năng gọi công cụ hoặc tác động đến môi trường.",
+          "Cùng yêu cầu lập lịch, chatbot có thể đề xuất còn agent được cấp quyền phù hợp có thể kiểm tra lịch và tạo sự kiện."
+        ]
+      },
+      {
+        "start": 8,
+        "end": 12,
+        "title": "Các thành phần của agent",
+        "points": [
+          "Agent nhận thông tin, suy luận hoặc lập kế hoạch, hành động và quan sát kết quả để cập nhật bước tiếp theo.",
+          "Công cụ cho phép truy xuất hoặc thực hiện thao tác. Bộ nhớ ngắn hạn giữ ngữ cảnh hiện tại và bộ nhớ dài hạn hỗ trợ truy hồi."
+        ]
+      },
+      {
+        "start": 13,
+        "end": 16,
+        "title": "Ứng dụng và giới hạn",
+        "points": [
+          "Ví dụ gồm lập kế hoạch, phân tích dữ liệu và hỗ trợ tác vụ lặp lại.",
+          "Kiểm soát quyền truy cập, lỗi lặp, chi phí và chất lượng. Đặt điều kiện dừng và bước kiểm tra trước hành động quan trọng."
+        ]
+      },
+      {
+        "start": 17,
+        "end": 21,
+        "title": "Gemini Gems và hệ nhiều agent",
+        "points": [
+          "Gems trong bài minh họa trợ lý tùy chỉnh với vai trò, phạm vi và nguyên tắc trả lời.",
+          "Multi-agent chia việc cho nhiều tác nhân. Cần xác định vai trò rõ, tiêu chí đánh giá và cách phối hợp."
+        ]
+      }
+    ]
+  }
+}

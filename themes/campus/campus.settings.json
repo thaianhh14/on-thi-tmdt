@@ -1,0 +1,26 @@
+{
+  "name": "campus",
+  "like": "neutral",
+  "mode": "both",
+  "settings": [
+    {
+      "thing": "accent",
+      "value": "#842337",
+      "source": "dial"
+    },
+    {
+      "thing": "background-color",
+      "value": "var(--color-accent-muted)",
+      "source": "property",
+      "on": "side-nav-item",
+      "state": "selected"
+    },
+    {
+      "thing": "corners",
+      "value": "round",
+      "source": "dial"
+    }
+  ],
+  "lifted": [],
+  "palette": "1c1048c9c08ee37861bf78e059a0a2004e97e654815ccdb43847b29e887644be"
+}

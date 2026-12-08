@@ -1,0 +1,50 @@
+{
+  "lt1-13": [
+    "Ảnh chụp giao diện eBay, minh họa việc tìm kiếm sản phẩm, duyệt danh mục và tiếp cận người bán trên sàn."
+  ],
+  "lt1-14": [
+    "Ảnh chụp giao diện Amazon, minh họa danh mục, tìm kiếm và gợi ý cá nhân hóa trong bán lẻ trực tuyến."
+  ],
+  "lt1-15": [
+    "Ảnh chụp giao diện PayPal, minh họa dịch vụ gửi, nhận tiền và thanh toán trực tuyến."
+  ],
+  "lt1-16": [
+    "Sơ đồ hạ tầng và ứng dụng TMĐT. Ứng dụng minh họa gồm chính phủ điện tử, mua sắm điện tử, sàn B2B, thương mại di động, đấu giá và ngân hàng trực tuyến."
+  ],
+  "lt1-30": [
+    "Sơ đồ các mô hình B2B, B2C, C2B, C2C, D2C và B2G. Xác định người bán và người mua để phân biệt."
+  ],
+  "lt2-5": [
+    "Luồng dữ liệu IoT: cảm biến hoặc thiết bị thu dữ liệu, kết nối gửi dữ liệu lên hệ thống, xử lý tạo thông tin, giao diện đưa kết quả tới người dùng."
+  ],
+  "lt2-30": [
+    "Sơ đồ đánh giá khả năng bán hàng quốc tế: mức phù hợp sản phẩm và thị trường, mức sẵn sàng của cửa hàng D2C, logistics và bản địa hóa."
+  ],
+  "lt2-38": [
+    "Sơ đồ chuỗi khối: giao dịch tạo dữ liệu cho khối, các nút nhận và xác thực, khối được bổ sung vào chuỗi theo quy tắc của mạng."
+  ],
+  "lt2-51": [
+    "Sơ đồ Vertex AI Studio minh họa lựa chọn mô hình và các khả năng như gọi công cụ, hỗ trợ kiểm tra trích dẫn và tùy biến."
+  ],
+  "lt2-60": [
+    "Dòng thời gian VR minh họa nhiều thế hệ thiết bị, từ Sword of Damocles, Virtuality và Nintendo Virtual Boy đến Oculus Rift, Google Cardboard, Samsung Gear VR và video 360 độ."
+  ],
+  "lt3-18": [
+    "Biểu đồ thể hiện doanh thu và tốc độ tăng trưởng TMĐT B2C tại Việt Nam giai đoạn 2018–2023. Đọc giá trị cụ thể trên đồ thị và giữ đúng mốc thời gian."
+  ],
+  "lt3-19": [
+    "Biểu đồ minh họa tỷ trọng công việc mới đăng tuyển theo các nhóm sàn gồm Shopee, Tokopedia, Bukalapak, JDID và nhóm còn lại."
+  ],
+  "lt3-20": [
+    "Sơ đồ nhu cầu tuyển dụng minh họa kỹ năng khai thác ứng dụng công nghệ và quản trị website hoặc sàn giao dịch TMĐT."
+  ],
+  "lt4-29": [
+    "Các đặc trưng của giao tiếp trong sơ đồ gồm tính xã hội, tính lịch sử, tính chủ thể, tính nhận thức và tự nhận thức, tính truyền cảm."
+  ],
+  "lt4-30": [
+    "Phân loại giao tiếp theo tính chất tiếp xúc, mục đích giao tiếp, đối tượng tham gia và nghề nghiệp."
+  ],
+  "th3-6": [
+    "Biểu đồ so sánh minh họa rủi ro ảo giác theo lĩnh vực, từ viết sáng tạo và lập trình cơ bản đến tư vấn y khoa và pháp lý. Các lĩnh vực đòi hỏi độ chính xác cao cần kiểm chứng chặt."
+  ]
+}

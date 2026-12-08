@@ -1,0 +1,52 @@
+{
+  "questions": 1250,
+  "flashcards": 658,
+  "slides": 388,
+  "questionSlides": 388,
+  "decks": {
+    "lt1": {
+      "questions": 187,
+      "flashcards": 91
+    },
+    "lt2": {
+      "questions": 173,
+      "flashcards": 110
+    },
+    "lt3": {
+      "questions": 134,
+      "flashcards": 77
+    },
+    "lt4": {
+      "questions": 237,
+      "flashcards": 135
+    },
+    "lt5": {
+      "questions": 97,
+      "flashcards": 40
+    },
+    "th1": {
+      "questions": 50,
+      "flashcards": 25
+    },
+    "th2": {
+      "questions": 60,
+      "flashcards": 27
+    },
+    "th3": {
+      "questions": 76,
+      "flashcards": 39
+    },
+    "th4": {
+      "questions": 74,
+      "flashcards": 39
+    },
+    "th5": {
+      "questions": 93,
+      "flashcards": 39
+    },
+    "th6": {
+      "questions": 69,
+      "flashcards": 36
+    }
+  }
+}
