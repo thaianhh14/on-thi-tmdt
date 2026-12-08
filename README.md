@@ -20,7 +20,7 @@ Nếu khôi phục từ bản sao Git, chạy `git clone "Ôn thi TMĐT - Git ba
 ## Các chế độ ôn
 
 - **Luyện trắc nghiệm** có 1.250 câu. Luyện từng câu hiện đáp án và đoạn slide liên quan ngay. Thi thử hiện điểm sau khi nộp.
-- **Flashcard** có 658 thẻ theo slide. Sinh viên có thể lưu thẻ vào bộ riêng và đánh dấu đã thuộc hoặc cần ôn lại.
+- **Flashcard** có 663 thẻ theo slide. Sinh viên có thể lưu thẻ vào bộ riêng và đánh dấu đã thuộc hoặc cần ôn lại.
 - **Tạo bộ đề** cho phép trộn ngẫu nhiên hoặc chọn từng câu có dẫn nguồn. Bộ đề cũ lưu từ phiên bản trước có thể mở để chọn lại câu hỏi.
 - **Tiến độ** ghi bài đã đánh dấu, vị trí vừa học và tối đa 50 lượt làm đề gần nhất. Dữ liệu nằm trong trình duyệt và không đồng bộ giữa thiết bị.
 
